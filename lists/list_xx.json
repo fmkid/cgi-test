@@ -385,6 +385,11 @@
         "ep_id": "mexiquense_tv_op2"
     },
     {
+        "_id": "http://streamingcws10.com:1935/telemetrika/videotelemetrika/playlist.m3u8",
+        "name": "AGU: Presumiendo Mexico",
+        "ep_id": "agu_presumiendo_mexico"
+    },
+    {
         "_id": "http://streamingcws10.com:1935/telemetrika3/videotelemetrika3/.m3u8",
         "name": "AGU: Canal 26",
         "ep_id": "agu_canal_26"
@@ -453,11 +458,6 @@
         "_id": "https://5ca9af4645e15.streamlock.net/rtv/videortv/playlist.m3u8",
         "name": "VER: TVMAS Veracruz",
         "ep_id": "ver_tvmas_veracruz"
-    },
-    {
-        "_id": "https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8",
-        "name": "Antena TV",
-        "ep_id": "antena_tv"
     },
     {
         "_id": "https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8",
@@ -540,11 +540,6 @@
         "ep_id": "presumiendo_mexico"
     },
     {
-        "_id": "https://5e50264bd6766.streamlock.net/radtvguerrero/videoradtvguerrero/playlist.m3u8",
-        "name": "RTG",
-        "ep_id": "rtg"
-    },
-    {
         "_id": "https://5d0d1d7a6be9e.streamlock.net/sicom/canal1/playlist.m3u8",
         "name": "SET Televisión Canal 26.1",
         "ep_id": "set_television_canal_261"
@@ -623,16 +618,6 @@
         "_id": "https://vdo.tecnoservix.stream:3838/live/canal15dtplive.m3u8",
         "name": "Canal 15 DTP  | Honduras",
         "ep_id": "canal_15_dtp_honduras"
-    },
-    {
-        "_id": "http://streamlov.alsolnet.com/canal4sanjuan/live/chunklist_w1603184235.m3u8",
-        "name": "Canal 4 San Juan | Argentina",
-        "ep_id": "canal_4_san_juan_argentina"
-    },
-    {
-        "_id": "https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8",
-        "name": "Canal 6 Digital | Argentina",
-        "ep_id": "canal_6_digital_argentina"
     },
     {
         "_id": "https://v2.tustreaming.cl/chilechannel/index.m3u8",
@@ -1283,6 +1268,11 @@
         "_id": "http://arcast.net:1935/mp/mp/playlist.m3u8",
         "name": "Canal 13 La Rioja",
         "ep_id": "canal_13_la_rioja"
+    },
+    {
+        "_id": "https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8",
+        "name": "Canal 21 TV",
+        "ep_id": "canal_21_tv"
     },
     {
         "_id": "https://live-01-07-ciudad.vodgc.net/live-01-07-ciudad.vodgc.net/index.m3u8",
@@ -2000,7 +1990,7 @@
         "ep_id": "televisa_de_3_canales"
     },
     {
-        "_id": "http://181.78.8.199:8000/play/a0a3/index.m3u8",
+        "_id": "http://181.78.8.199:8000/play/a0ch/index.m3u8",
         "name": "TLC",
         "ep_id": "tlc"
     },
