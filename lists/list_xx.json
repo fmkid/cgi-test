@@ -460,6 +460,11 @@
         "ep_id": "ver_tvmas_veracruz"
     },
     {
+        "_id": "https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8",
+        "name": "Antena TV",
+        "ep_id": "antena_tv"
+    },
+    {
         "_id": "https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8",
         "name": "Canal 22 Nacional",
         "ep_id": "canal_22_nacional"
@@ -540,6 +545,11 @@
         "ep_id": "presumiendo_mexico"
     },
     {
+        "_id": "https://5e50264bd6766.streamlock.net/radtvguerrero/videoradtvguerrero/playlist.m3u8",
+        "name": "RTG",
+        "ep_id": "rtg"
+    },
+    {
         "_id": "https://5d0d1d7a6be9e.streamlock.net/sicom/canal1/playlist.m3u8",
         "name": "SET Televisión Canal 26.1",
         "ep_id": "set_television_canal_261"
@@ -610,6 +620,11 @@
         "ep_id": "vision_television"
     },
     {
+        "_id": "https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8",
+        "name": "Bayres TV | Argentina",
+        "ep_id": "bayres_tv_argentina"
+    },
+    {
         "_id": "https://76af1d7e277b46a58a41c188c3ea4117.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/Samsung-es_BjgtjmePeliculasGratis/playlist.m3u8",
         "name": "Bjgtjme | Argentina",
         "ep_id": "bjgtjme_argentina"
@@ -618,6 +633,16 @@
         "_id": "https://vdo.tecnoservix.stream:3838/live/canal15dtplive.m3u8",
         "name": "Canal 15 DTP  | Honduras",
         "ep_id": "canal_15_dtp_honduras"
+    },
+    {
+        "_id": "http://streamlov.alsolnet.com/canal4sanjuan/live/chunklist_w1603184235.m3u8",
+        "name": "Canal 4 San Juan | Argentina",
+        "ep_id": "canal_4_san_juan_argentina"
+    },
+    {
+        "_id": "https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8",
+        "name": "Canal 6 Digital | Argentina",
+        "ep_id": "canal_6_digital_argentina"
     },
     {
         "_id": "https://v2.tustreaming.cl/chilechannel/index.m3u8",
@@ -1345,11 +1370,6 @@
         "ep_id": "urban_mix"
     },
     {
-        "_id": "https://tuvideoonline.com.ar:3332/live/xlevelmedialive.m3u8",
-        "name": "X Level Media",
-        "ep_id": "x_level_media"
-    },
-    {
         "_id": "http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD",
         "name": "Disney Jr. Latin America South",
         "ep_id": "disney_jr_latin_america_south"
@@ -1360,19 +1380,14 @@
         "ep_id": "tyc_sports_usa"
     },
     {
-        "_id": "https://videohd.live:19360/8008/8008.m3u8",
-        "name": "TIV Television",
-        "ep_id": "tiv_television"
-    },
-    {
         "_id": "https://v2.tustreaming.cl/atacamanoticias/index.m3u8",
         "name": "Atacama Noticias",
         "ep_id": "atacama_noticias"
     },
     {
-        "_id": "https://v1.tustreaming.cl/aysentv/index.m3u8",
-        "name": "Aysen TV",
-        "ep_id": "aysen_tv"
+        "_id": "https://video.juntostvchile.cl:8879/hls/web-jntv.m3u8",
+        "name": "Juntos TV",
+        "ep_id": "juntos_tv"
     },
     {
         "_id": "https://5ff3d9babae13.streamlock.net/8028/8028/playlist.m3u8",
@@ -1418,11 +1433,6 @@
         "_id": "http://190.60.39.221:8000/play/a08k/index.m3u8",
         "name": "Tlnovelas",
         "ep_id": "tlnovelas"
-    },
-    {
-        "_id": "http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8",
-        "name": "Telefe HD",
-        "ep_id": "telefe_hd"
     },
     {
         "_id": "https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8",
