@@ -485,11 +485,6 @@
         "ep_id": "canal_44_ciudad_juarez"
     },
     {
-        "_id": "https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8",
-        "name": "Canal 5 TV Cozumel",
-        "ep_id": "canal_5_tv_cozumel"
-    },
-    {
         "_id": "https://60417ddeaf0d9.streamlock.net/srtc/smil:srtc.smil/playlist.m3u8",
         "name": "Canal Parlamento del Congreso de Jalisco",
         "ep_id": "canal_parlamento_del_congreso_de_jalisco"
@@ -675,11 +670,6 @@
         "ep_id": "dreiko_tv_panama"
     },
     {
-        "_id": "https://kali.vdopanel.com:3957/stream/play.m3u8",
-        "name": "El Magic | Argentina",
-        "ep_id": "el_magic_argentina"
-    },
-    {
         "_id": "http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8",
         "name": "Extrema TV | Costa Rica",
         "ep_id": "extrema_tv_costa_rica"
@@ -800,16 +790,6 @@
         "ep_id": "telesur_hd_costa_rica"
     },
     {
-        "_id": "http://api.toonamiaftermath.com:3000/est/playlist.m3u8",
-        "name": "Toonami Aftermath East",
-        "ep_id": "toonami_aftermath_east"
-    },
-    {
-        "_id": "http://api.toonamiaftermath.com:3000/pst/playlist.m3u8",
-        "name": "Toonami Aftermath West",
-        "ep_id": "toonami_aftermath_west"
-    },
-    {
         "_id": "https://cloudvideo.servers10.com:8081/8198/index.m3u8",
         "name": "Voice Over Radio TV | Costa Rica",
         "ep_id": "voice_over_radio_tv_costa_rica"
@@ -898,11 +878,6 @@
         "_id": "https://jmp2.uk/stvp-USBA3700002JF",
         "name": "ET",
         "ep_id": "et"
-    },
-    {
-        "_id": "https://jmp2.uk/stvp-USBB800001O7",
-        "name": "PBS Digital Studios",
-        "ep_id": "pbs_digital_studios"
     },
     {
         "_id": "https://jmp2.uk/stvp-USBD3300013KV",
@@ -1008,11 +983,6 @@
         "_id": "https://jmp2.uk/stvp-ESBD190000137",
         "name": "CNN Headlines",
         "ep_id": "cnn_headlines"
-    },
-    {
-        "_id": "https://jmp2.uk/stvp-ES2300004XW",
-        "name": "Al Jazeera",
-        "ep_id": "al_jazeera"
     },
     {
         "_id": "https://jmp2.uk/stvp-ES3400004SS",
@@ -1378,6 +1348,11 @@
         "_id": "http://45.170.130.224:8000/play/a020/index.m3u8",
         "name": "TyC Sports USA",
         "ep_id": "tyc_sports_usa"
+    },
+    {
+        "_id": "https://videohd.live:19360/8008/8008.m3u8",
+        "name": "TIV Television",
+        "ep_id": "tiv_television"
     },
     {
         "_id": "https://v2.tustreaming.cl/atacamanoticias/index.m3u8",
@@ -2178,11 +2153,6 @@
         "_id": "http://media.boni-records.com/index.m3u8",
         "name": "Music Channel",
         "ep_id": "music_channel"
-    },
-    {
-        "_id": "https://FFFFFFF110156200.tvustream.com/ryfy.m3u8",
-        "name": "Stryk TV",
-        "ep_id": "stryk_tv"
     },
     {
         "_id": "https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8",
