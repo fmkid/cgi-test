@@ -485,6 +485,11 @@
         "ep_id": "canal_44_ciudad_juarez"
     },
     {
+        "_id": "https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8",
+        "name": "Canal 5 TV Cozumel",
+        "ep_id": "canal_5_tv_cozumel"
+    },
+    {
         "_id": "https://60417ddeaf0d9.streamlock.net/srtc/smil:srtc.smil/playlist.m3u8",
         "name": "Canal Parlamento del Congreso de Jalisco",
         "ep_id": "canal_parlamento_del_congreso_de_jalisco"
@@ -788,6 +793,16 @@
         "_id": "https://s1.tvdatta.com:3582/live/telesurlive.m3u8",
         "name": "TeleSUR HD | Costa Rica",
         "ep_id": "telesur_hd_costa_rica"
+    },
+    {
+        "_id": "http://api.toonamiaftermath.com:3000/est/playlist.m3u8",
+        "name": "Toonami Aftermath East",
+        "ep_id": "toonami_aftermath_east"
+    },
+    {
+        "_id": "http://api.toonamiaftermath.com:3000/pst/playlist.m3u8",
+        "name": "Toonami Aftermath West",
+        "ep_id": "toonami_aftermath_west"
     },
     {
         "_id": "https://cloudvideo.servers10.com:8081/8198/index.m3u8",
