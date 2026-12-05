@@ -260,6 +260,26 @@
         "ep_id": "radio_88_stereo_cr"
     },
     {
+        "_id": "https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8",
+        "name": "VM Latino CR",
+        "ep_id": "vm_latino_cr"
+    },
+    {
+        "_id": "https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8",
+        "name": "Soy Plancha TV CR",
+        "ep_id": "soy_plancha_tv_cr"
+    },
+    {
+        "_id": "https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8",
+        "name": "Vintage Music CR",
+        "ep_id": "vintage_music_cr"
+    },
+    {
+        "_id": "https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8",
+        "name": "Urbano TV CR",
+        "ep_id": "urbano_tv_cr"
+    },
+    {
         "_id": "http://k4.usastreams.com/videotour/videotour/playlist.m3u8",
         "name": "Video Tour Channel CR",
         "ep_id": "video_tour_channel_cr"
@@ -613,11 +633,6 @@
         "_id": "https://vdo.tecnoservix.stream:3838/live/canal15dtplive.m3u8",
         "name": "Canal 15 DTP  | Honduras",
         "ep_id": "canal_15_dtp_honduras"
-    },
-    {
-        "_id": "http://streamlov.alsolnet.com/canal4sanjuan/live/chunklist_w1603184235.m3u8",
-        "name": "Canal 4 San Juan | Argentina",
-        "ep_id": "canal_4_san_juan_argentina"
     },
     {
         "_id": "https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8",
@@ -1240,6 +1255,11 @@
         "ep_id": "cgtn"
     },
     {
+        "_id": "http://www.coninfo.net:1935/tvcinco/live1/playlist.m3u8",
+        "name": "5TV Corrientes",
+        "ep_id": "5tv_corrientes"
+    },
+    {
         "_id": "https://iptv.ixfo.com.ar:30443/live/C4POS/playlist.m3u8",
         "name": "Canal 4 Posadas",
         "ep_id": "canal_4_posadas"
@@ -1293,11 +1313,6 @@
         "_id": "https://w2.manasat.com/tvmana-ar/smil:tvmana-ar.smil/playlist.m3u8",
         "name": "TV Maná Argentina",
         "ep_id": "tv_mana_argentina"
-    },
-    {
-        "_id": "https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8",
-        "name": "24/7 Canal de Noticias",
-        "ep_id": "247_canal_de_noticias"
     },
     {
         "_id": "http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8",
@@ -1370,11 +1385,6 @@
         "ep_id": "u_los_lagos_tv"
     },
     {
-        "_id": "https://tls-cl.cdnz.cl/umag2/live/playlist.m3u8",
-        "name": "UMAGTV 2",
-        "ep_id": "umagtv_2"
-    },
-    {
         "_id": "https://v2.tustreaming.cl/utv/index.m3u8",
         "name": "UTV",
         "ep_id": "utv"
@@ -1388,11 +1398,6 @@
         "_id": "http://45.185.163.75:8000/play/a0gv/index.m3u8",
         "name": "Etc TV op2 | Chile",
         "ep_id": "etc_tv_op2_chile"
-    },
-    {
-        "_id": "http://190.60.39.221:8000/play/a08k/index.m3u8",
-        "name": "Tlnovelas",
-        "ep_id": "tlnovelas"
     },
     {
         "_id": "https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8",
@@ -1483,6 +1488,16 @@
         "_id": "http://181.78.8.199:8000/play/a08s/index.m3u8",
         "name": "CARACOL LOCAL",
         "ep_id": "caracol_local"
+    },
+    {
+        "_id": "http://181.78.8.199:8000/play/a095/index.m3u8",
+        "name": "CARTOON NETWORK ENVIADO",
+        "ep_id": "cartoon_network_enviado"
+    },
+    {
+        "_id": "http://181.78.8.199:8000/play/a09f/index.m3u8",
+        "name": "CARTOONITO ENVIADO",
+        "ep_id": "cartoonito_enviado"
     },
     {
         "_id": "http://181.78.8.199:8000/play/a09p/index.m3u8",
@@ -1740,6 +1755,11 @@
         "ep_id": "history2_interno"
     },
     {
+        "_id": "http://181.78.8.199:8000/play/a081/index.m3u8",
+        "name": "HTV SRT EN",
+        "ep_id": "htv_srt_en"
+    },
+    {
         "_id": "http://181.78.8.199:8000/play/a0cq/index.m3u8",
         "name": "History2",
         "ep_id": "history2"
@@ -1875,6 +1895,11 @@
         "ep_id": "sony_muvies"
     },
     {
+        "_id": "http://181.78.8.199:8000/play/a096/index.m3u8",
+        "name": "SPACE SRT EN",
+        "ep_id": "space_srt_en"
+    },
+    {
         "_id": "http://181.78.8.199:8000/play/a0cl/index.m3u8",
         "name": "SYFY",
         "ep_id": "syfy"
@@ -1920,11 +1945,6 @@
         "ep_id": "telenovelas"
     },
     {
-        "_id": "http://181.78.8.199:8000/play/a09j/index.m3u8",
-        "name": "TELEVEN",
-        "ep_id": "televen"
-    },
-    {
         "_id": "http://181.78.8.199:8000/play/a0ak/index.m3u8",
         "name": "TELEVISA 1",
         "ep_id": "televisa_1"
@@ -1953,6 +1973,21 @@
         "_id": "http://181.78.8.199:8000/play/a09h/index.m3u8",
         "name": "TNT Novelas HD",
         "ep_id": "tnt_novelas_hd"
+    },
+    {
+        "_id": "http://181.78.8.199:8000/play/a098/index.m3u8",
+        "name": "TNT SERIES SRT EN",
+        "ep_id": "tnt_series_srt_en"
+    },
+    {
+        "_id": "http://181.78.8.199:8000/play/a097/index.m3u8",
+        "name": "TNT SRT EN",
+        "ep_id": "tnt_srt_en"
+    },
+    {
+        "_id": "http://181.78.8.199:8000/play/a09g/index.m3u8",
+        "name": "TOONCAST ENVIADO",
+        "ep_id": "tooncast_enviado"
     },
     {
         "_id": "http://181.78.8.199:8000/play/a0ci/index.m3u8",
@@ -2028,6 +2063,11 @@
         "_id": "http://181.78.8.199:8000/play/a0c9/index.m3u8",
         "name": "starchannel",
         "ep_id": "starchannel"
+    },
+    {
+        "_id": "http://181.78.8.199:8000/play/a0cg/index.m3u8",
+        "name": "telemundo",
+        "ep_id": "telemundo"
     },
     {
         "_id": "http://181.78.8.199:8000/play/a0cb/index.m3u8",
