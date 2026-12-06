@@ -465,6 +465,11 @@
         "ep_id": "antena_tv"
     },
     {
+        "_id": "https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8",
+        "name": "Canal 10 Durango",
+        "ep_id": "canal_10_durango"
+    },
+    {
         "_id": "https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8",
         "name": "Canal 22 Nacional",
         "ep_id": "canal_22_nacional"
@@ -620,9 +625,54 @@
         "ep_id": "vision_television"
     },
     {
+        "_id": "https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=W3bEnerG33k2026",
+        "name": "EnerGeek Retro | Chile",
+        "ep_id": "energeek_retro_chile"
+    },
+    {
+        "_id": "https://cl-2.backend.energeek.cl/bkp/egretro/mobile/index.m3u8?token=W3bEnerG33k2026",
+        "name": "EnerGeek Retro op2 | Chile",
+        "ep_id": "energeek_retro_op2_chile"
+    },
+    {
+        "_id": "https://cl-2.backend.energeek.cl/bkp/egradioweb/index.m3u8?token=W3bEnerG33k2026",
+        "name": "Energeek Radio TV | Chile",
+        "ep_id": "energeek_radio_tv_chile"
+    },
+    {
+        "_id": "https://cl-2.backend.energeek.cl/bkp/egradio/mobile/index.m3u8?token=W3bEnerG33k2026",
+        "name": "Energeek Radio TV op2 | Chile",
+        "ep_id": "energeek_radio_tv_op2_chile"
+    },
+    {
+        "_id": "https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=W3bEnerG33k2026",
+        "name": "Fanpop TV | Chile",
+        "ep_id": "fanpop_tv_chile"
+    },
+    {
+        "_id": "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=W3bEnerG33k2026",
+        "name": "Fanpop TV op2 | Chile",
+        "ep_id": "fanpop_tv_op2_chile"
+    },
+    {
+        "_id": "http://animezonetv.com/hls/stream.m3u8",
+        "name": "Anime Zone TV | Republica Dominicana",
+        "ep_id": "anime_zone_tv_republica_dominicana"
+    },
+    {
+        "_id": "http://animezonetv.net/hls/stream.m3u8",
+        "name": "Anime Zone TV op2 | Republica Dominicana",
+        "ep_id": "anime_zone_tv_op2_republica_dominicana"
+    },
+    {
         "_id": "https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8",
         "name": "Bayres TV | Argentina",
         "ep_id": "bayres_tv_argentina"
+    },
+    {
+        "_id": "https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8",
+        "name": "Best Clasicos | Costa Rica",
+        "ep_id": "best_clasicos_costa_rica"
     },
     {
         "_id": "https://76af1d7e277b46a58a41c188c3ea4117.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/Samsung-es_BjgtjmePeliculasGratis/playlist.m3u8",
@@ -670,6 +720,11 @@
         "ep_id": "dreiko_tv_panama"
     },
     {
+        "_id": "https://kali.vdopanel.com:3365/stream/play.m3u8",
+        "name": "El Magic | Argentina",
+        "ep_id": "el_magic_argentina"
+    },
+    {
         "_id": "http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8",
         "name": "Extrema TV | Costa Rica",
         "ep_id": "extrema_tv_costa_rica"
@@ -715,9 +770,14 @@
         "ep_id": "kpop_tv_play_brasil"
     },
     {
-        "_id": "https://videohd.live:19360/8076/8076.m3u8",
-        "name": "Norte Informativo TV | Costa Rica",
-        "ep_id": "norte_informativo_tv_costa_rica"
+        "_id": "http://146.19.49.197:81/live/loco.m3u8",
+        "name": "Locomotion  | Republica Dominicana",
+        "ep_id": "locomotion_republica_dominicana"
+    },
+    {
+        "_id": "https://tv.streamcasthd.com:3031/live/neoxtvlive.m3u8",
+        "name": "Neox | Argentina",
+        "ep_id": "neox_argentina"
     },
     {
         "_id": "https://lightning-now70s-samsungnz.amagi.tv/playlist720p.m3u8",
@@ -733,6 +793,11 @@
         "_id": "https://lightning-now90s-samsungnz.amagi.tv/playlist720p.m3u8",
         "name": "Now Rock",
         "ep_id": "now_rock"
+    },
+    {
+        "_id": "https://mediagruptv.stream:8081/opinionsur/index.m3u8",
+        "name": "Opinion Sur Cine | Chile",
+        "ep_id": "opinion_sur_cine_chile"
     },
     {
         "_id": "https://cnn.hostlagarto.com/orbittv/tracks-v1a1/mono.m3u8",
@@ -753,6 +818,21 @@
         "_id": "http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8",
         "name": "Retro Music Tv | Checoslovaquia",
         "ep_id": "retro_music_tv_checoslovaquia"
+    },
+    {
+        "_id": "https://srt01.logicahost.com.br/senal1/index.m3u8",
+        "name": "Retro Plus Tv | Chile",
+        "ep_id": "retro_plus_tv_chile"
+    },
+    {
+        "_id": "https://srt01.logicahost.com.br/senal2/index.m3u8",
+        "name": "Retro Plus Tv 2 TV | Chile",
+        "ep_id": "retro_plus_tv_2_tv_chile"
+    },
+    {
+        "_id": "https://srt01.logicahost.com.br/senal3/index.m3u8",
+        "name": "Retro Plus Tv 3 | Chile",
+        "ep_id": "retro_plus_tv_3_chile"
     },
     {
         "_id": "https://v1.tustreaming.cl/sabortv/index.m3u8",
@@ -883,11 +963,6 @@
         "_id": "https://jmp2.uk/stvp-USBA3700002JF",
         "name": "ET",
         "ep_id": "et"
-    },
-    {
-        "_id": "https://jmp2.uk/stvp-USBD3300013KV",
-        "name": "Sensical Jr",
-        "ep_id": "sensical_jr"
     },
     {
         "_id": "https://jmp2.uk/stvp-USBA3800001E0",
@@ -1315,6 +1390,11 @@
         "ep_id": "tv_mana_argentina"
     },
     {
+        "_id": "https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8",
+        "name": "24/7 Canal de Noticias",
+        "ep_id": "247_canal_de_noticias"
+    },
+    {
         "_id": "http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8",
         "name": "Canal 9 Resistencia",
         "ep_id": "canal_9_resistencia"
@@ -1350,19 +1430,9 @@
         "ep_id": "tyc_sports_usa"
     },
     {
-        "_id": "https://videohd.live:19360/8008/8008.m3u8",
-        "name": "TIV Television",
-        "ep_id": "tiv_television"
-    },
-    {
         "_id": "https://v2.tustreaming.cl/atacamanoticias/index.m3u8",
         "name": "Atacama Noticias",
         "ep_id": "atacama_noticias"
-    },
-    {
-        "_id": "https://video.juntostvchile.cl:8879/hls/web-jntv.m3u8",
-        "name": "Juntos TV",
-        "ep_id": "juntos_tv"
     },
     {
         "_id": "https://5ff3d9babae13.streamlock.net/8028/8028/playlist.m3u8",
@@ -1400,9 +1470,9 @@
         "ep_id": "etc_tv_op2_chile"
     },
     {
-        "_id": "https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8",
-        "name": "Best Clasicos",
-        "ep_id": "best_clasicos"
+        "_id": "https://acceso.mediosdecostarica.com:3417/hybrid/play.m3u8",
+        "name": "Canal 10 CR",
+        "ep_id": "canal_10_cr"
     },
     {
         "_id": "https://streaming013.gestec-video.com/hls/negociostv.m3u8",
@@ -1943,6 +2013,11 @@
         "_id": "http://181.78.8.199:8000/play/a0ar/index.m3u8",
         "name": "TELENOVELAS",
         "ep_id": "telenovelas"
+    },
+    {
+        "_id": "http://181.78.8.199:8000/play/a09j/index.m3u8",
+        "name": "TELEVEN",
+        "ep_id": "televen"
     },
     {
         "_id": "http://181.78.8.199:8000/play/a0ak/index.m3u8",
