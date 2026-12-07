@@ -15,8 +15,8 @@
         "region": "IT"
     },
     {
-        "_id": "5db218801b411c00090a6dc2",
-        "name": "2006 Live Stream Test",
+        "_id": "5a03d844d3e90a0dffb9c856",
+        "name": "2001 Live Stream Test",
         "region": "ANY"
     },
     {
@@ -70,12 +70,7 @@
         "region": "ANY"
     },
     {
-        "_id": "63e2c290c111bc0008ecb584",
-        "name": "2019 Live Stream Test",
-        "region": "ANY"
-    },
-    {
-        "_id": "686cffbf3ffa5e0c91cdcfb3",
+        "_id": "699c15a9f0b71f2e2eec4393",
         "name": "21 Jump Street",
         "region": "ANY"
     },
@@ -122,11 +117,6 @@
     {
         "_id": "679ac64a15d6eb000817c692",
         "name": "3006 Live Stream Test",
-        "region": "ANY"
-    },
-    {
-        "_id": "679ac66797782f0008ffede1",
-        "name": "3007 Live Stream Test",
         "region": "ANY"
     },
     {
@@ -330,8 +320,8 @@
         "region": "AU"
     },
     {
-        "_id": "6346935b94aa8c0007c5b7a2",
-        "name": "48 Hours",
+        "_id": "69afed76958a20b22a4e3d1b",
+        "name": "48 hours",
         "region": "ANY"
     },
     {
@@ -385,16 +375,6 @@
         "region": "US"
     },
     {
-        "_id": "6728ca75529ac9000830ab14",
-        "name": "7th Heaven",
-        "region": "ANY"
-    },
-    {
-        "_id": "6728c9c85534bb0008b320a4",
-        "name": "7th Heaven",
-        "region": "ANY"
-    },
-    {
         "_id": "6a56ae45c868f8fd9818d59a",
         "name": "7th Heaven",
         "region": "ANY"
@@ -413,6 +393,11 @@
         "_id": "6452c814939a590008567a3b",
         "name": "90's Kids",
         "region": "US"
+    },
+    {
+        "_id": "6a315581df0b6d462c18397e",
+        "name": "90s Hit Comedy",
+        "region": "ANY"
     },
     {
         "_id": "6452c77ed3fdde00080eb3a8",
@@ -453,6 +438,11 @@
         "_id": "6000a5a9e767980007b497ca",
         "name": "A&E Crime 360",
         "region": "US"
+    },
+    {
+        "_id": "http://138.121.15.230:9002/A&E/index.m3u8",
+        "name": "A&E Latin America",
+        "region": "XX"
     },
     {
         "_id": "6aab1ec6f2eaa8924745678e",
@@ -505,16 +495,6 @@
         "region": "GB"
     },
     {
-        "_id": "65004605110545000842035d",
-        "name": "Action",
-        "region": "ANY"
-    },
-    {
-        "_id": "61c1e270489a9c000874d209",
-        "name": "Action",
-        "region": "ANY"
-    },
-    {
         "_id": "6a065830853a01a827f6dd65",
         "name": "Action Drama",
         "region": "US"
@@ -540,11 +520,6 @@
         "region": "BR"
     },
     {
-        "_id": "64305eab82a18e0008a16bb7",
-        "name": "Ad Ops Test Channel 2",
-        "region": "ANY"
-    },
-    {
         "_id": "https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8?PlaylistM3UCL",
         "name": "ADN 40",
         "region": "XX"
@@ -565,24 +540,19 @@
         "region": "BR"
     },
     {
-        "_id": "61b793ccf571b80007b7a610",
-        "name": "Adrenalina Pura TV",
-        "region": "LA"
-    },
-    {
         "_id": "61b790b985706b00072cb797",
         "name": "Adrenalina Pura TV",
         "region": "BR"
     },
     {
+        "_id": "61b793ccf571b80007b7a610",
+        "name": "Adrenalina Pura TV",
+        "region": "LA"
+    },
+    {
         "_id": "65bcf7b7d77d450008b3c495",
         "name": "Adult Animation",
         "region": "AU"
-    },
-    {
-        "_id": "67f68bd2135aeda9ddf0ef54",
-        "name": "Adult Animation",
-        "region": "ANY"
     },
     {
         "_id": "69d7ebb726eeec84158e28cb",
@@ -600,11 +570,6 @@
         "region": "IT"
     },
     {
-        "_id": "6915e0eda570568f53435398",
-        "name": "Afterwork TV",
-        "region": "ANY"
-    },
-    {
         "_id": "http://streamingcws10.com:1935/telemetrika3/videotelemetrika3/.m3u8",
         "name": "AGU: Canal 26",
         "region": "XX"
@@ -618,11 +583,6 @@
         "_id": "6812206e1b3e3be031a5c363",
         "name": "Águila Roja",
         "region": "ES"
-    },
-    {
-        "_id": "69690c6ea1b03f531587d2c2",
-        "name": "Akiba Anime",
-        "region": "ANY"
     },
     {
         "_id": "68ba0910e1d03fec7d5c084f",
@@ -643,6 +603,11 @@
         "_id": "661f8f01801af800083d9d81",
         "name": "Alberto Sordi",
         "region": "IT"
+    },
+    {
+        "_id": "https://streamunoapp.com:3149/live/alegretvlive.m3u8",
+        "name": "Alegre TV RD",
+        "region": "XX"
     },
     {
         "_id": "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8",
@@ -705,19 +670,24 @@
         "region": "US"
     },
     {
+        "_id": "https://stream.haislin.com/ls_j3BOKxBbUJ/index.m3u8",
+        "name": "Altanto TV",
+        "region": "XX"
+    },
+    {
         "_id": "69eaa34817801c84fca05d94",
         "name": "Always Funny",
         "region": "US"
     },
     {
-        "_id": "69f84eec9465b98649a769ac",
-        "name": "Amalies verden",
-        "region": "ANY"
-    },
-    {
         "_id": "682456eb31bbd3e002d8c06b",
         "name": "AMC Reality",
         "region": "GB"
+    },
+    {
+        "_id": "http://45.171.64.30:6060/play/a005/index.m3u8",
+        "name": "AMC Series Latin America",
+        "region": "XX"
     },
     {
         "_id": "https://live.gideo.video/americateve2/master.m3u8",
@@ -743,11 +713,6 @@
         "_id": "686cd84603ad75cfd132d672",
         "name": "America's Next Top Model",
         "region": "ES"
-    },
-    {
-        "_id": "69f84e53d37cdd39e2f212e9",
-        "name": "America's Next Top Model",
-        "region": "ANY"
     },
     {
         "_id": "5e84f54a82f05300080e6746",
@@ -820,14 +785,14 @@
         "region": "ES"
     },
     {
+        "_id": "https://live.amelbatv.co:81/anctvlive/index.m3u8",
+        "name": "ANC Television",
+        "region": "XX"
+    },
+    {
         "_id": "6887a8fd8e92b5e0a7244e88",
         "name": "Ancient Aliens",
         "region": "US"
-    },
-    {
-        "_id": "6525426e81f942000833d131",
-        "name": "Andersens Julehemmelighed",
-        "region": "ANY"
     },
     {
         "_id": "66c638726838ee00085ac20d",
@@ -850,13 +815,13 @@
         "region": "ANY"
     },
     {
-        "_id": "6178156e54712100072d6b2b",
+        "_id": "617807a1a3a6160007f615e4",
         "name": "Andromeda",
         "region": "ANY"
     },
     {
-        "_id": "655ca57e4261ca00080b3a04",
-        "name": "Anger Management",
+        "_id": "6178156e54712100072d6b2b",
+        "name": "Andromeda",
         "region": "ANY"
     },
     {
@@ -905,11 +870,6 @@
         "region": "GB"
     },
     {
-        "_id": "5d767ae7b456c8cf265ce922",
-        "name": "Animals",
-        "region": "ANY"
-    },
-    {
         "_id": "612f761008a9e50007984ba0",
         "name": "Animation",
         "region": "GB"
@@ -930,11 +890,6 @@
         "region": "US"
     },
     {
-        "_id": "5dcde17bf6591d0009839e02",
-        "name": "Anime",
-        "region": "LA"
-    },
-    {
         "_id": "65b90daed77d450008a43345",
         "name": "Anime",
         "region": "IT"
@@ -948,6 +903,16 @@
         "_id": "608035b8d8705f0007260287",
         "name": "Anime",
         "region": "ES"
+    },
+    {
+        "_id": "5dcde17bf6591d0009839e02",
+        "name": "Anime",
+        "region": "LA"
+    },
+    {
+        "_id": "68d25b620a0f3829b116bb6f",
+        "name": "Anime",
+        "region": "ANY"
     },
     {
         "_id": "604b79c558393100078faeef",
@@ -972,6 +937,16 @@
     {
         "_id": "http://animezonetv.com/hls/stream.m3u8",
         "name": "Anime Zone TV | Republica Dominicana",
+        "region": "XX"
+    },
+    {
+        "_id": "https://video1.azulstream.com:8081/antenaseistv/index.m3u8",
+        "name": "Antena Seis TV",
+        "region": "XX"
+    },
+    {
+        "_id": "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
+        "name": "Antena SUR",
         "region": "XX"
     },
     {
@@ -1000,23 +975,18 @@
         "region": "GB"
     },
     {
-        "_id": "6364f6cd308d210007b5eee9",
-        "name": "Antiques Road Trip",
-        "region": "ANY"
-    },
-    {
         "_id": "5ce44810b421747ae467b7cd",
         "name": "Antiques Roadshow UK",
         "region": "US"
     },
     {
-        "_id": "645d1abbe1979c0008779d5a",
-        "name": "Archivos Extraterrestres",
-        "region": "LA"
+        "_id": "https://streamtv2.elitecomunicacion.cloud:3628/live/arabitv2025live.m3u8",
+        "name": "Arabi TV",
+        "region": "XX"
     },
     {
-        "_id": "5efb8c19b2678b000780d032",
-        "name": "Archivos Forenses",
+        "_id": "645d1abbe1979c0008779d5a",
+        "name": "Archivos Extraterrestres",
         "region": "LA"
     },
     {
@@ -1025,7 +995,17 @@
         "region": "ES"
     },
     {
+        "_id": "5efb8c19b2678b000780d032",
+        "name": "Archivos Forenses",
+        "region": "LA"
+    },
+    {
         "_id": "61c091c39863900007ac9e8f",
+        "name": "Are You The One?",
+        "region": "ANY"
+    },
+    {
+        "_id": "61c1db8ed6d97900076ea15c",
         "name": "Are You The One?",
         "region": "ANY"
     },
@@ -1055,14 +1035,19 @@
         "region": "XX"
     },
     {
+        "_id": "http://190.93.224.42/ATV-SUR/index.m3u8",
+        "name": "ATV Sur",
+        "region": "XX"
+    },
+    {
+        "_id": "http://45.171.108.253:8888/ATV/index.m3u8",
+        "name": "ATV+",
+        "region": "XX"
+    },
+    {
         "_id": "62ac50e92c48f900071444c9",
         "name": "Auction Hunters",
         "region": "GB"
-    },
-    {
-        "_id": "62da7380478a5b0007e610d9",
-        "name": "Auction Hunters",
-        "region": "ANY"
     },
     {
         "_id": "62da73c4ec46c000070f4cb1",
@@ -1075,9 +1060,19 @@
         "region": "ANY"
     },
     {
+        "_id": "https://master.tucableip.com/audiokisstv/index.m3u8",
+        "name": "Audiokiss",
+        "region": "XX"
+    },
+    {
         "_id": "64805611dc7a7600088e8557",
         "name": "Aussie Drama Pop-Up",
         "region": "AU"
+    },
+    {
+        "_id": "https://live.obslivestream.com/autenticatvmux/index.m3u8",
+        "name": "Autentica Television",
+        "region": "XX"
     },
     {
         "_id": "5f760c3d41aa2d0007bfde19",
@@ -1125,6 +1120,21 @@
         "region": "LA"
     },
     {
+        "_id": "http://45.70.201.81:8000/play/a010/index.m3u8",
+        "name": "AVI Rewind",
+        "region": "XX"
+    },
+    {
+        "_id": "https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/playlist.m3u8",
+        "name": "Avivamiento TV",
+        "region": "XX"
+    },
+    {
+        "_id": "62bc1784120ba80007935aaa",
+        "name": "Awkward",
+        "region": "ANY"
+    },
+    {
         "_id": "682e43b21295f98347710917",
         "name": "AWSN",
         "region": "US"
@@ -1150,9 +1160,24 @@
         "region": "XX"
     },
     {
+        "_id": "http://138.121.15.230:9002/AXN/index.m3u8",
+        "name": "AXN Latin America",
+        "region": "XX"
+    },
+    {
+        "_id": "http://181.78.12.119:16123/play/ch46/index.m3u8",
+        "name": "AXN Latin America South",
+        "region": "XX"
+    },
+    {
         "_id": "63f7e3f9dff38e00082a57af",
         "name": "AYM Sports 3",
         "region": "LA"
+    },
+    {
+        "_id": "http://187.245.231.226:8000/play/a0uz/index.m3u8",
+        "name": "Azteca 7",
+        "region": "XX"
     },
     {
         "_id": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4827",
@@ -1165,14 +1190,14 @@
         "region": "LA"
     },
     {
-        "_id": "646cce4d1593940008a33f09",
-        "name": "Azteca Internacional",
-        "region": "LA"
-    },
-    {
         "_id": "https://dujft6o2exhah.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-0lvc4h1b07aou/mun.m3u8",
         "name": "Azteca Internacional",
         "region": "XX"
+    },
+    {
+        "_id": "646cce4d1593940008a33f09",
+        "name": "Azteca Internacional",
+        "region": "LA"
     },
     {
         "_id": "https://azt-mun.otteravision.com/azt/mun/mun.m3u8",
@@ -1195,11 +1220,6 @@
         "region": "US"
     },
     {
-        "_id": "619d5e6a093e7c0007489211",
-        "name": "Baby Shark TV",
-        "region": "LA"
-    },
-    {
         "_id": "63da6bcd60bc8f0008a5d364",
         "name": "Baby Shark TV",
         "region": "BR"
@@ -1208,6 +1228,11 @@
         "_id": "https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/playlist.m3u8?ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.app_bundle=com.rakuten.tv&ads.app_store_url=rakuten.tv&ads.app_version=&ads.brand_name=&ads.content_categories=IAB1&ads.content_genre=children%2Canimation&ads.content_livestream=0&ads.device_lmt=1&ads.device_make=&ads.device_model=&ads.device_type=web&ads.device_year=&ads.env=prod&ads.gam_correlator=&ads.gdpr_consent=&ads.ifa_type=&ads.inv_partner_domain=rakuten.tv&ads.ip=149.102.236.246&ads.market=es&ads.network_name=RakutenTV&ads.nonce=&ads.os_language=&ads.placement=1&ads.player_height=&ads.player_width=&ads.pod_type=playerpage_midroll&ads.ppid=&ads.prodq=1&ads.rating=7&ads.rtv_content_id=3619&ads.rtv_content_language=en&ads.rtvid=271859&ads.streaming_id=ba96603e-52c8-42ed-a5b9-48d8092c56dd&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.user_type=visitor&ads.wurl_channel_id=696",
         "name": "Baby Shark TV",
         "region": "XX"
+    },
+    {
+        "_id": "619d5e6a093e7c0007489211",
+        "name": "Baby Shark TV",
+        "region": "LA"
     },
     {
         "_id": "http://181.78.8.199:8000/play/a08d/index.m3u8",
@@ -1250,9 +1275,9 @@
         "region": "ES"
     },
     {
-        "_id": "67a52c8397782f00081879aa",
-        "name": "Barça 24H",
-        "region": "LA"
+        "_id": "686e7499e0ecf0e0cc25dbe3",
+        "name": "Barbie & Friends",
+        "region": "ANY"
     },
     {
         "_id": "6888ee858f4a4aa11feb9430",
@@ -1263,6 +1288,11 @@
         "_id": "6793ac47f5c74bff95d18a99",
         "name": "Barça 24H",
         "region": "ES"
+    },
+    {
+        "_id": "67a52c8397782f00081879aa",
+        "name": "Barça 24H",
+        "region": "LA"
     },
     {
         "_id": "69d7ebff029c431826bd328e",
@@ -1280,7 +1310,12 @@
         "region": "US"
     },
     {
-        "_id": "6ab522786b103956d0f17468",
+        "_id": "6ab51f92c349e6a78be67b5f",
+        "name": "BBC Earth",
+        "region": "ANY"
+    },
+    {
+        "_id": "6ab522dd6d62a56d3b848238",
         "name": "BBC Lifestyle",
         "region": "ANY"
     },
@@ -1300,11 +1335,6 @@
         "region": "ES"
     },
     {
-        "_id": "60d35a74c63c3c0008df6a90",
-        "name": "BBC Series",
-        "region": "ANY"
-    },
-    {
         "_id": "6202357dea93940007d723ca",
         "name": "BBC Top Gear",
         "region": "ANY"
@@ -1320,17 +1350,12 @@
         "region": "ANY"
     },
     {
-        "_id": "6512d36ca765070008836eac",
-        "name": "Beauty and the Beast",
-        "region": "ANY"
-    },
-    {
-        "_id": "6486e8328e3c0a0008e5686c",
+        "_id": "6486e8b48e3c0a0008e56914",
         "name": "Beavis and Butt-Head",
         "region": "ANY"
     },
     {
-        "_id": "6486e8b48e3c0a0008e56914",
+        "_id": "6486e8984cfc2c0008b6844e",
         "name": "Beavis and Butt-Head",
         "region": "ANY"
     },
@@ -1343,6 +1368,11 @@
         "_id": "5ebc8688f3697d00072f7cf8",
         "name": "Bellator MMA",
         "region": "US"
+    },
+    {
+        "_id": "https://s.emisoras.tv:8081/bendicionchannel/index.m3u8",
+        "name": "Bendicion Channel",
+        "region": "XX"
     },
     {
         "_id": "https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8",
@@ -1365,12 +1395,22 @@
         "region": "GB"
     },
     {
+        "_id": "69d7a0c04b31808da262933f",
+        "name": "Best of Magnus Midtbø",
+        "region": "ANY"
+    },
+    {
         "_id": "69d7a0e814c021370234de18",
         "name": "Best of Magnus Midtbø",
         "region": "ANY"
     },
     {
         "_id": "632afdf820e83e000710ea12",
+        "name": "Best of MTV",
+        "region": "ANY"
+    },
+    {
+        "_id": "632aff5e44111b00076ad9b1",
         "name": "Best of MTV",
         "region": "ANY"
     },
@@ -1382,6 +1422,11 @@
     {
         "_id": "65e97cd118036500082ed0ce",
         "name": "Best of Paradise Hotel: Skolveckan",
+        "region": "ANY"
+    },
+    {
+        "_id": "62beb692cda2b10007d5fd76",
+        "name": "Best of The Drew Barrymore Show",
         "region": "ANY"
     },
     {
@@ -1460,14 +1505,14 @@
         "region": "US"
     },
     {
+        "_id": "60afb576053df900076fa2f0",
+        "name": "Beverly Hills 90210",
+        "region": "ANY"
+    },
+    {
         "_id": "633dc392e0282400071b0d39",
         "name": "Beyblade",
         "region": "BR"
-    },
-    {
-        "_id": "664c8ba33d173b00080ef0c8",
-        "name": "Beyblade",
-        "region": "ANY"
     },
     {
         "_id": "611f85396abc84000738417b",
@@ -1502,11 +1547,6 @@
     {
         "_id": "64a766a794635e0008626601",
         "name": "Big Brother Camera 4",
-        "region": "ANY"
-    },
-    {
-        "_id": "663e09e4b18d700008e48dcf",
-        "name": "BIG BROTHER CLASSIC",
         "region": "ANY"
     },
     {
@@ -1595,19 +1635,14 @@
         "region": "US"
     },
     {
-        "_id": "6a15f7770ed14e790bab6449",
-        "name": "Blue Bloods",
-        "region": "LA"
-    },
-    {
         "_id": "69fcc8cfb83300b380051794",
         "name": "Blue Bloods",
         "region": "BR"
     },
     {
-        "_id": "67ff7dd84906b1acfad97330",
-        "name": "Blue Mountain State",
-        "region": "ANY"
+        "_id": "6a15f7770ed14e790bab6449",
+        "name": "Blue Bloods",
+        "region": "LA"
     },
     {
         "_id": "666c9c60a7efd40008f552f0",
@@ -1630,13 +1665,13 @@
         "region": "LA"
     },
     {
-        "_id": "6a0f0de3e022927e1cf74c71",
+        "_id": "6a0f0dfb201df02a8b75e56f",
         "name": "Body Bags",
         "region": "ANY"
     },
     {
-        "_id": "63c6a27a4faf1c0007b48f7b",
-        "name": "Boligkøb i blinde",
+        "_id": "6a0f0de3e022927e1cf74c71",
+        "name": "Body Bags",
         "region": "ANY"
     },
     {
@@ -1660,14 +1695,14 @@
         "region": "US"
     },
     {
-        "_id": "656f37f257fe4a000884dfee",
-        "name": "Boruto: Naruto Next Generations",
-        "region": "LA"
-    },
-    {
         "_id": "656f389c3944b60008e5bdab",
         "name": "Boruto: Naruto Next Generations",
         "region": "BR"
+    },
+    {
+        "_id": "656f37f257fe4a000884dfee",
+        "name": "Boruto: Naruto Next Generations",
+        "region": "LA"
     },
     {
         "_id": "632b62b3982d0d000755a2be",
@@ -1693,16 +1728,6 @@
         "_id": "6549310a53fc97000838fcc9",
         "name": "Bravo Vault",
         "region": "US"
-    },
-    {
-        "_id": "5fc9252a8b311c0008a71f39",
-        "name": "BRAZIL AD Test 1 - VMA PTBR",
-        "region": "ANY"
-    },
-    {
-        "_id": "5fc925ccd168c800075933be",
-        "name": "BRAZIL AD Test 2 - Esportes - Libertadores Femenina",
-        "region": "ANY"
     },
     {
         "_id": "5fc926464964130008999362",
@@ -1735,6 +1760,11 @@
         "region": "GB"
     },
     {
+        "_id": "65e6d1a118036500082911d6",
+        "name": "Broad City",
+        "region": "ANY"
+    },
+    {
         "_id": "65cba73611ced700082123bc",
         "name": "Broad City",
         "region": "ANY"
@@ -1745,18 +1775,13 @@
         "region": "LA"
     },
     {
-        "_id": "64be7398e4391c0008cdedfe",
-        "name": "Bud & Terence",
+        "_id": "6964b9e19bf57be1537fc7d7",
+        "name": "Bull",
         "region": "ANY"
     },
     {
-        "_id": "65b916ec3af63d00084c5841",
-        "name": "Bud & Terence",
-        "region": "ANY"
-    },
-    {
-        "_id": "65b917d333ea860008598a05",
-        "name": "Bud & Terence",
+        "_id": "6964b9b97d2afdec4f9390f6",
+        "name": "Bull",
         "region": "ANY"
     },
     {
@@ -1765,8 +1790,13 @@
         "region": "ANY"
     },
     {
-        "_id": "660d5f2a635c75000828855f",
-        "name": "Buskis",
+        "_id": "62fb9c4539183b00076a3875",
+        "name": "Busted at the Border",
+        "region": "ANY"
+    },
+    {
+        "_id": "63c6a7544faf1c0007b496d7",
+        "name": "Buying Blind Denmark",
         "region": "ANY"
     },
     {
@@ -1790,6 +1820,11 @@
         "region": "XX"
     },
     {
+        "_id": "http://181.78.211.244:8005/play/a09u/index.m3u8",
+        "name": "Cablenoticias",
+        "region": "XX"
+    },
+    {
         "_id": "656e2a10954b020008ed167c",
         "name": "Caçadores de Óvnis",
         "region": "BR"
@@ -1800,19 +1835,9 @@
         "region": "GB"
     },
     {
-        "_id": "69f850c9ff3691f8e655373d",
-        "name": "Cagney & Lacey",
-        "region": "ANY"
-    },
-    {
         "_id": "https://jmp2.uk/stvp-ES4800002OZ",
         "name": "Caillou",
         "region": "XX"
-    },
-    {
-        "_id": "69776f2b2c00406316a01945",
-        "name": "Call My Agent!",
-        "region": "ANY"
     },
     {
         "_id": "6a7c73738a40fc87bcbac99e",
@@ -1842,6 +1867,11 @@
     {
         "_id": "https://vdo.tecnoservix.stream:3838/live/canal15dtplive.m3u8",
         "name": "Canal 15 DTP  | Honduras",
+        "region": "XX"
+    },
+    {
+        "_id": "https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/chunks.m3u8",
+        "name": "CANAL 21 POSADAS",
         "region": "XX"
     },
     {
@@ -1880,6 +1910,11 @@
         "region": "XX"
     },
     {
+        "_id": "http://45.5.118.152:8000/play/a03i/index.m3u8",
+        "name": "Canal 5  XET-TDT",
+        "region": "XX"
+    },
+    {
         "_id": "https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8",
         "name": "Canal 5 TV Cozumel",
         "region": "XX"
@@ -1892,6 +1927,16 @@
     {
         "_id": "https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8",
         "name": "Canal 6 Digital | Argentina",
+        "region": "XX"
+    },
+    {
+        "_id": "https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8",
+        "name": "Canal 8 C&C Producciones",
+        "region": "XX"
+    },
+    {
+        "_id": "https://live.obslivestream.com/canal8/index.m3u8",
+        "name": "Canal 8 Catacaos",
         "region": "XX"
     },
     {
@@ -1910,6 +1955,21 @@
         "region": "XX"
     },
     {
+        "_id": "https://stream.canaldelsol.com/sol26/live_1080.m3u8",
+        "name": "Canal del Sol",
+        "region": "XX"
+    },
+    {
+        "_id": "https://s.emisoras.tv:8081/dtv/index.m3u8",
+        "name": "Canal DTV",
+        "region": "XX"
+    },
+    {
+        "_id": "https://v2.tustreaming.cl/canallocalcl/index.m3u8",
+        "name": "Canal Local",
+        "region": "XX"
+    },
+    {
         "_id": "https://60417ddeaf0d9.streamlock.net/srtc/smil:srtc.smil/playlist.m3u8",
         "name": "Canal Parlamento del Congreso de Jalisco",
         "region": "XX"
@@ -1923,6 +1983,11 @@
         "_id": "64b9370b409629000802d32b",
         "name": "Canal UOL",
         "region": "BR"
+    },
+    {
+        "_id": "https://canalda.rgradio.net:3084/live/canaldalive.m3u8",
+        "name": "Canalda 26 HD",
+        "region": "XX"
     },
     {
         "_id": "http://181.78.8.199:8000/play/a0cx/index.m3u8",
@@ -1955,8 +2020,18 @@
         "region": "XX"
     },
     {
+        "_id": "http://181.78.14.26:4000/play/a00d/index.m3u8",
+        "name": "Caracol HD2",
+        "region": "XX"
+    },
+    {
         "_id": "http://181.78.8.199:8000/play/a08s/index.m3u8",
         "name": "CARACOL LOCAL",
+        "region": "XX"
+    },
+    {
+        "_id": "http://138.121.15.230:9002/CARACOL/index.m3u8",
+        "name": "Caracol TV",
         "region": "XX"
     },
     {
@@ -1971,11 +2046,6 @@
     },
     {
         "_id": "66a7aac9d512590008ab2dcb",
-        "name": "Caroline in the City",
-        "region": "ANY"
-    },
-    {
-        "_id": "66a7aa44cd0d31000843942b",
         "name": "Caroline in the City",
         "region": "ANY"
     },
@@ -2035,11 +2105,6 @@
         "region": "ANY"
     },
     {
-        "_id": "5f8eb66537867f0007146953",
-        "name": "CATFISH TV",
-        "region": "ANY"
-    },
-    {
         "_id": "6335a6b6e6f7a600076e589e",
         "name": "Cazasubastas",
         "region": "ES"
@@ -2050,18 +2115,13 @@
         "region": "XX"
     },
     {
-        "_id": "6aaaec5abd51830177e9a185",
-        "name": "CBC News Edmonton",
+        "_id": "66a8f01914a2bb00084dd86c",
+        "name": "CBC News British Columbia",
         "region": "ANY"
     },
     {
-        "_id": "6aaaec76496b635ad6da73f5",
-        "name": "CBC News NL",
-        "region": "ANY"
-    },
-    {
-        "_id": "6aaaec237a9bc501c300c9e6",
-        "name": "CBC News Nova Scotia",
+        "_id": "6aaaec805532ad5708651be3",
+        "name": "CBC News North",
         "region": "ANY"
     },
     {
@@ -2070,23 +2130,8 @@
         "region": "ANY"
     },
     {
-        "_id": "6aaaec898ce7aa0932094d4e",
-        "name": "CBC News PEI",
-        "region": "ANY"
-    },
-    {
-        "_id": "6aaaec640c9f5239c2f17359",
-        "name": "CBC News Saskatchewan",
-        "region": "ANY"
-    },
-    {
         "_id": "6536721dbfbaec00088687c0",
         "name": "CBC News Toronto",
-        "region": "ANY"
-    },
-    {
-        "_id": "6aaaec94611342bebfd49e9e",
-        "name": "CBC News Windsor",
         "region": "ANY"
     },
     {
@@ -2192,7 +2237,7 @@
     {
         "_id": "60cb6df2b2ad610008cd5bea",
         "name": "CBS News Sacramento",
-        "region": "CA"
+        "region": "US"
     },
     {
         "_id": "5eceb0d4065c240007688ec6",
@@ -2240,6 +2285,11 @@
         "region": "XX"
     },
     {
+        "_id": "60afbad343e3840007164348",
+        "name": "Chaos City",
+        "region": "ANY"
+    },
+    {
         "_id": "68c8202f5ec82769fdfcd0a2",
         "name": "Chaos on Cam",
         "region": "GB"
@@ -2247,6 +2297,16 @@
     {
         "_id": "65e977a618036500082ec972",
         "name": "Chappelle's Show",
+        "region": "ANY"
+    },
+    {
+        "_id": "65e9783b0d456100082d9e05",
+        "name": "Chappelle's Show",
+        "region": "ANY"
+    },
+    {
+        "_id": "60dc6937b450ad0007377e48",
+        "name": "Charlotte aux Fraises",
         "region": "ANY"
     },
     {
@@ -2265,22 +2325,17 @@
         "region": "BR"
     },
     {
-        "_id": "61c1dda0fe470d00080f85b8",
-        "name": "Charterfeber",
-        "region": "ANY"
-    },
-    {
         "_id": "627d355aa95efd00077afcc7",
         "name": "Cheaters",
         "region": "US"
     },
     {
-        "_id": "651e67763fd33c0008f07170",
+        "_id": "651e6607575f660008d2cb7f",
         "name": "Cheaters",
         "region": "ANY"
     },
     {
-        "_id": "651e6607575f660008d2cb7f",
+        "_id": "6582f7d612d5ee00089a663d",
         "name": "Cheaters",
         "region": "ANY"
     },
@@ -2293,6 +2348,11 @@
         "_id": "6a28827ef4a627f3b07df1ea",
         "name": "Cheers",
         "region": "US"
+    },
+    {
+        "_id": "642e9575af2bd900088527dd",
+        "name": "Cheers",
+        "region": "ANY"
     },
     {
         "_id": "63e389dcc111bc0008ee5b8c",
@@ -2355,11 +2415,6 @@
         "region": "IT"
     },
     {
-        "_id": "5dc29179c928a600093a7747",
-        "name": "Christmas",
-        "region": "ANY"
-    },
-    {
         "_id": "62fb6d4308f5ec0007453c09",
         "name": "Christmas 365",
         "region": "ANY"
@@ -2375,9 +2430,9 @@
         "region": "IT"
     },
     {
-        "_id": "5dcb62e63d4d8f0009f36881",
-        "name": "Cine Acción",
-        "region": "LA"
+        "_id": "6823648580b2665220d9e69a",
+        "name": "Ciné 666 by Pluto TV",
+        "region": "ANY"
     },
     {
         "_id": "5f1ac2591dd8880007bb7d6d",
@@ -2388,6 +2443,16 @@
         "_id": "64f5a87ad661bb000814db89",
         "name": "Cine Acción",
         "region": "ES"
+    },
+    {
+        "_id": "5dcb62e63d4d8f0009f36881",
+        "name": "Cine Acción",
+        "region": "LA"
+    },
+    {
+        "_id": "5f8ed1ff5c39700007e2204a",
+        "name": "Ciné Action by Pluto TV",
+        "region": "ANY"
     },
     {
         "_id": "5d8d164d92e97a5e107638d2",
@@ -2405,24 +2470,14 @@
         "region": "US"
     },
     {
-        "_id": "65a69ef53af63d000825e0ee",
-        "name": "Ciné Catastrophe by Pluto TV",
-        "region": "ANY"
-    },
-    {
-        "_id": "6a31608fac88749b9cb85dd8",
-        "name": "Ciné Charme by Pluto TV",
-        "region": "ANY"
+        "_id": "61373bb45168fe000773eecd",
+        "name": "Cine Clásico",
+        "region": "ES"
     },
     {
         "_id": "609059dc63be6e0007b4eca6",
         "name": "Cine Clásico",
         "region": "LA"
-    },
-    {
-        "_id": "61373bb45168fe000773eecd",
-        "name": "Cine Clásico",
-        "region": "ES"
     },
     {
         "_id": "5fa1612a669ba0000702017b",
@@ -2435,11 +2490,6 @@
         "region": "US"
     },
     {
-        "_id": "5dcdde78f080d900098550e4",
-        "name": "Cine Comedia",
-        "region": "LA"
-    },
-    {
         "_id": "5f12101f0b12f00007844c7c",
         "name": "Cine Comédia",
         "region": "BR"
@@ -2448,6 +2498,11 @@
         "_id": "5f1ac8099c49f600076579b2",
         "name": "Cine Comedia",
         "region": "ES"
+    },
+    {
+        "_id": "5dcdde78f080d900098550e4",
+        "name": "Cine Comedia",
+        "region": "LA"
     },
     {
         "_id": "62545ed3dab4380007582f7c",
@@ -2470,11 +2525,6 @@
         "region": "ES"
     },
     {
-        "_id": "5dcddfcb229eff00091b6bdf",
-        "name": "Cine Drama",
-        "region": "LA"
-    },
-    {
         "_id": "5f1210d14ae1f80007bafb1d",
         "name": "Cine Drama",
         "region": "BR"
@@ -2483,6 +2533,11 @@
         "_id": "5f1ac947dcd00d0007937c08",
         "name": "Cine Drama",
         "region": "ES"
+    },
+    {
+        "_id": "5dcddfcb229eff00091b6bdf",
+        "name": "Cine Drama",
+        "region": "LA"
     },
     {
         "_id": "5cf96b1c4f1ca3f0629f4bf0",
@@ -2495,14 +2550,14 @@
         "region": "XX"
     },
     {
-        "_id": "5dcde437229eff00091b6c30",
-        "name": "Cine Estelar",
-        "region": "LA"
-    },
-    {
         "_id": "5f1ac1f1b66c76000790ef27",
         "name": "Cine Estelar",
         "region": "ES"
+    },
+    {
+        "_id": "5dcde437229eff00091b6c30",
+        "name": "Cine Estelar",
+        "region": "LA"
     },
     {
         "_id": "5f59f50cc36a94000749fd3f",
@@ -2515,14 +2570,14 @@
         "region": "XX"
     },
     {
-        "_id": "5dd6ddb30a1d8a000908ed4c",
-        "name": "Cine Familia",
-        "region": "LA"
-    },
-    {
         "_id": "5f171f032cd22e0007f17f3d",
         "name": "Cine Família",
         "region": "BR"
+    },
+    {
+        "_id": "5dd6ddb30a1d8a000908ed4c",
+        "name": "Cine Familia",
+        "region": "LA"
     },
     {
         "_id": "http://181.78.8.199:8000/play/a09p/index.m3u8",
@@ -2570,6 +2625,11 @@
         "region": "US"
     },
     {
+        "_id": "6ab275faa311e7c50eac1243",
+        "name": "Cine Peplum",
+        "region": "ANY"
+    },
+    {
         "_id": "5cf968040ab7d8f181e6a68b",
         "name": "Cine Premiere",
         "region": "US"
@@ -2580,14 +2640,14 @@
         "region": "XX"
     },
     {
-        "_id": "5dd7ea2aeab5230009986735",
-        "name": "Cine Romance",
-        "region": "LA"
-    },
-    {
         "_id": "5f171f988ab9780007fa95ea",
         "name": "Cine Romance",
         "region": "BR"
+    },
+    {
+        "_id": "5dd7ea2aeab5230009986735",
+        "name": "Cine Romance",
+        "region": "LA"
     },
     {
         "_id": "5f1ac9a2d3611d0007a844bb",
@@ -2615,19 +2675,24 @@
         "region": "US"
     },
     {
-        "_id": "5dcddf1ed95e740009fef7ab",
-        "name": "Cine Terror",
-        "region": "LA"
-    },
-    {
         "_id": "5f12111c9e6c2c00078ef3bb",
         "name": "Cine Terror",
         "region": "BR"
     },
     {
+        "_id": "5dcddf1ed95e740009fef7ab",
+        "name": "Cine Terror",
+        "region": "LA"
+    },
+    {
         "_id": "6a5520365badf45d3088b8d8",
         "name": "Cine Trapalhões",
         "region": "BR"
+    },
+    {
+        "_id": "https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8",
+        "name": "Cine Western",
+        "region": "XX"
     },
     {
         "_id": "http://181.78.8.199:8000/play/a0bz/index.m3u8",
@@ -2637,6 +2702,11 @@
     {
         "_id": "http://181.78.8.199:8000/play/a094/index.m3u8",
         "name": "Cinecanal HD",
+        "region": "XX"
+    },
+    {
+        "_id": "http://138.121.15.230:9002/CINECANAL/index.m3u8",
+        "name": "Cinecanal Pacific",
         "region": "XX"
     },
     {
@@ -2653,6 +2723,21 @@
         "_id": "671754d8e482950008962aaf",
         "name": "Cinema Poliziottesco",
         "region": "IT"
+    },
+    {
+        "_id": "http://152.231.29.139:8000/play/a0bc/index.m3u8",
+        "name": "Cinemax",
+        "region": "XX"
+    },
+    {
+        "_id": "https://streaming.onnethn.com/CINEMAX/playlist.m3u8",
+        "name": "Cinemax Latin America",
+        "region": "XX"
+    },
+    {
+        "_id": "http://38.65.175.84:8000/play/a093/index.m3u8",
+        "name": "Cinemax Latin America HD",
+        "region": "XX"
     },
     {
         "_id": "699f405a0c8827936bd287bf",
@@ -2672,6 +2757,11 @@
     {
         "_id": "http://181.78.8.199:8000/play/a0eg/index.m3u8",
         "name": "CITY ENVIADO ENVIAR",
+        "region": "XX"
+    },
+    {
+        "_id": "http://138.121.15.230:9002/CITY-TV/index.m3u8",
+        "name": "Citytv Bogota",
         "region": "XX"
     },
     {
@@ -2708,11 +2798,6 @@
         "_id": "5f15e32b297f96000768f928",
         "name": "Classic TV Comedy",
         "region": "US"
-    },
-    {
-        "_id": "6a56ae15bd858f210ae007fe",
-        "name": "Classic TV Comedy",
-        "region": "ANY"
     },
     {
         "_id": "61325c4f982acd000723287e",
@@ -2765,6 +2850,11 @@
         "region": "XX"
     },
     {
+        "_id": "https://streaming.onnethn.com/CNN_ESPANOL/playlist.m3u8",
+        "name": "CNN en Espanol",
+        "region": "XX"
+    },
+    {
         "_id": "http://181.78.8.199:8000/play/a08a/index.m3u8",
         "name": "CNN ENVIADO",
         "region": "XX"
@@ -2810,6 +2900,11 @@
         "region": "BR"
     },
     {
+        "_id": "https://cdn2.invivo.bg/Codefashion_5500/index.m3u8",
+        "name": "Code Fashion TV",
+        "region": "XX"
+    },
+    {
         "_id": "5c37d6712de254456f7ec340",
         "name": "Cold Case Files by A&E",
         "region": "US"
@@ -2820,7 +2915,7 @@
         "region": "XX"
     },
     {
-        "_id": "65d724a9d8adfa00086c8ae9",
+        "_id": "65d7239066eec8000881e293",
         "name": "Come Dine with Me",
         "region": "ANY"
     },
@@ -2855,11 +2950,6 @@
         "region": "US"
     },
     {
-        "_id": "64f8a949f5b5e4000862467c",
-        "name": "Comedy Central Animation",
-        "region": "ANY"
-    },
-    {
         "_id": "5cf96dad1652631e36d43320",
         "name": "Comedy Central en español",
         "region": "US"
@@ -2870,9 +2960,9 @@
         "region": "US"
     },
     {
-        "_id": "5ffcc21a432945000762d06b",
+        "_id": "5f357e91b18f0b00073583d2",
         "name": "Comedy Central Pluto TV",
-        "region": "LA"
+        "region": "BR"
     },
     {
         "_id": "6634b769cb3ea10008e5211f",
@@ -2880,19 +2970,14 @@
         "region": "ANY"
     },
     {
-        "_id": "6641fd41b18d700008e7e2b8",
-        "name": "Comedy Central Roast",
-        "region": "ANY"
+        "_id": "609ae66b359b270007869ff1",
+        "name": "Comedy Central South Park",
+        "region": "BR"
     },
     {
         "_id": "609ae5cd48d3200007b0a98e",
         "name": "Comedy Central South Park",
         "region": "LA"
-    },
-    {
-        "_id": "609ae66b359b270007869ff1",
-        "name": "Comedy Central South Park",
-        "region": "BR"
     },
     {
         "_id": "5c363c2411c5ca053f198f97",
@@ -2935,11 +3020,6 @@
         "region": "GB"
     },
     {
-        "_id": "638e0f4832494900074481e7",
-        "name": "Confess by Nosey",
-        "region": "ANY"
-    },
-    {
         "_id": "5d4ae94ef1a1bbb350ca41bb",
         "name": "Conspiracy",
         "region": "GB"
@@ -2955,19 +3035,9 @@
         "region": "US"
     },
     {
-        "_id": "6419ab7c9189ce000865a469",
-        "name": "COPS",
-        "region": "LA"
-    },
-    {
         "_id": "661cf62d24e1d000087dae0d",
         "name": "COPS",
         "region": "GB"
-    },
-    {
-        "_id": "65eed3bb66eec80008b6954a",
-        "name": "Cops",
-        "region": "AU"
     },
     {
         "_id": "6554bd45aa9ffb00088e5589",
@@ -2975,14 +3045,24 @@
         "region": "ES"
     },
     {
-        "_id": "6aa2c3d1cb18e0ed0255f8d0",
+        "_id": "65eed3bb66eec80008b6954a",
+        "name": "Cops",
+        "region": "AU"
+    },
+    {
+        "_id": "6419ab7c9189ce000865a469",
         "name": "COPS",
-        "region": "ANY"
+        "region": "LA"
     },
     {
         "_id": "6400bc50953da40008b94668",
         "name": "COPS",
         "region": "ANY"
+    },
+    {
+        "_id": "https://tv.mediacp.eu:8081/coraltv/index.m3u8",
+        "name": "Coral TV",
+        "region": "XX"
     },
     {
         "_id": "https://jmp2.uk/stvp-ES1700003C6",
@@ -2997,6 +3077,11 @@
     {
         "_id": "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
         "name": "Cosmos TV",
+        "region": "XX"
+    },
+    {
+        "_id": "https://video0.rogohosting.com:19360/8006/8006.m3u8",
+        "name": "Costa Rica Channel",
         "region": "XX"
     },
     {
@@ -3015,17 +3100,17 @@
         "region": "US"
     },
     {
-        "_id": "63565d76232dd10007bba40c",
-        "name": "Crackling Fireplace",
-        "region": "ANY"
-    },
-    {
         "_id": "5d767790d0438aceb41d03ae",
         "name": "Crime",
         "region": "GB"
     },
     {
-        "_id": "6578848a6e4f6a0008741910",
+        "_id": "6ad9015156079f3c4aa1df01",
+        "name": "Crime 360",
+        "region": "ANY"
+    },
+    {
+        "_id": "6578875614fbe400086e319e",
         "name": "Crime 360",
         "region": "ANY"
     },
@@ -3050,16 +3135,6 @@
         "region": "US"
     },
     {
-        "_id": "6745cd272fb8a1000861264f",
-        "name": "Crime Scene Solvers",
-        "region": "ANY"
-    },
-    {
-        "_id": "64268f52b065d900085eb42b",
-        "name": "Crime Scene Solvers",
-        "region": "ANY"
-    },
-    {
         "_id": "6426a821a3ade7000800031c",
         "name": "Crime Scene Solvers",
         "region": "ANY"
@@ -3078,6 +3153,11 @@
         "_id": "66c3514421a4740008487dc7",
         "name": "Crime Time",
         "region": "AU"
+    },
+    {
+        "_id": "6703a96763292d000836b4fa",
+        "name": "Crime Up Close",
+        "region": "ANY"
     },
     {
         "_id": "5bd8371b1843b56328bac33d",
@@ -3135,6 +3215,11 @@
         "region": "US"
     },
     {
+        "_id": "6525419dc52b3600083db9c3",
+        "name": "CSI",
+        "region": "ANY"
+    },
+    {
         "_id": "604928d54a4f730007ff76bc",
         "name": "CSI en Español",
         "region": "US"
@@ -3150,14 +3235,14 @@
         "region": "US"
     },
     {
-        "_id": "63eb9255c111bc0008fe6ec4",
-        "name": "CSI: Miami",
-        "region": "LA"
-    },
-    {
         "_id": "63eb9c5351f5d000085e8d7e",
         "name": "CSI: Miami",
         "region": "BR"
+    },
+    {
+        "_id": "63eb9255c111bc0008fe6ec4",
+        "name": "CSI: Miami",
+        "region": "LA"
     },
     {
         "_id": "632b5950b515b000079e6b81",
@@ -3240,6 +3325,11 @@
         "region": "ANY"
     },
     {
+        "_id": "67d2b814fe36d6e7b1d2318a",
+        "name": "Danske klassikere",
+        "region": "ANY"
+    },
+    {
         "_id": "62d0895ebe7a970008785244",
         "name": "Daria",
         "region": "LA"
@@ -3262,6 +3352,11 @@
     {
         "_id": "691b2b690d121b44ad4a53ef",
         "name": "Dating hinter Gittern",
+        "region": "ANY"
+    },
+    {
+        "_id": "64afe50c5dc16600087f3227",
+        "name": "DAZN Heldinnen x Pluto TV",
         "region": "ANY"
     },
     {
@@ -3300,6 +3395,16 @@
         "region": "US"
     },
     {
+        "_id": "http://38.19.41.46:8081/DEPELICULA/index.m3u8",
+        "name": "De Pelicula Latin America",
+        "region": "XX"
+    },
+    {
+        "_id": "http://138.121.15.230:9002/DEPELICULA/index.m3u8",
+        "name": "De Pelicula US",
+        "region": "XX"
+    },
+    {
         "_id": "5ca1df0d50be2571e393ad31",
         "name": "Deadly Women",
         "region": "GB"
@@ -3320,14 +3425,14 @@
         "region": "ANY"
     },
     {
-        "_id": "626c2ed933a2890007e91422",
-        "name": "Death Note",
-        "region": "LA"
-    },
-    {
         "_id": "625464a945b6a200079257d1",
         "name": "Death Note",
         "region": "BR"
+    },
+    {
+        "_id": "626c2ed933a2890007e91422",
+        "name": "Death Note",
+        "region": "LA"
     },
     {
         "_id": "5c6eeb85c05dfc257e5a50c4",
@@ -3338,6 +3443,16 @@
         "_id": "67c0a90621445314490642c8",
         "name": "Degrassi VIDAA TEST",
         "region": "US"
+    },
+    {
+        "_id": "https://vdopanel.jlahozconsulting.com:3869/hybrid/play.m3u8",
+        "name": "Del Pueblo TV",
+        "region": "XX"
+    },
+    {
+        "_id": "https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8",
+        "name": "Del Rey TV",
+        "region": "XX"
     },
     {
         "_id": "68bb16ba3efb41cd971f3ce6",
@@ -3360,6 +3475,16 @@
         "region": "ANY"
     },
     {
+        "_id": "689a0ab0f4af1aaca24530ae",
+        "name": "Den gode gerning",
+        "region": "ANY"
+    },
+    {
+        "_id": "66b22714d512590008c3d573",
+        "name": "Den gule sofa med Allan Sindberg",
+        "region": "ANY"
+    },
+    {
         "_id": "http://181.78.8.199:8000/play/a0au/index.m3u8",
         "name": "DEPELICULA",
         "region": "XX"
@@ -3375,6 +3500,16 @@
         "region": "LA"
     },
     {
+        "_id": "67dc21ce5a15c0759a07ee19",
+        "name": "Der Chef",
+        "region": "ANY"
+    },
+    {
+        "_id": "68aec817c9b5923e05e43bc5",
+        "name": "Der Fahnder",
+        "region": "ANY"
+    },
+    {
         "_id": "6495af324c014a000842e923",
         "name": "Desafío Super Humanos",
         "region": "LA"
@@ -3383,6 +3518,11 @@
         "_id": "655e5c4d2c46f3000877a54b",
         "name": "Desenhos Clássicos",
         "region": "BR"
+    },
+    {
+        "_id": "6548f5ad056b97000884d5e1",
+        "name": "Det store eksperimentet",
+        "region": "ANY"
     },
     {
         "_id": "629a066860ef810008267b70",
@@ -3425,13 +3565,18 @@
         "region": "AU"
     },
     {
-        "_id": "688734b9035d6ef9c34aac16",
-        "name": "Die fliegenden Ärzte",
+        "_id": "668bf91208d5490008065ffd",
+        "name": "Diagnosis Murder",
         "region": "ANY"
     },
     {
-        "_id": "66c6fc06489bab0008b6f9da",
-        "name": "Die Nanny",
+        "_id": "668bf7dd74f5ec000817e6d1",
+        "name": "Diagnosis Murder",
+        "region": "ANY"
+    },
+    {
+        "_id": "69c2ac2b14c0213702da7a29",
+        "name": "Die glorreichen Sieben",
         "region": "ANY"
     },
     {
@@ -3465,6 +3610,11 @@
         "region": "XX"
     },
     {
+        "_id": "http://45.171.64.30:6060/play/a032/index.m3u8",
+        "name": "Discovery Channel Latin America",
+        "region": "XX"
+    },
+    {
         "_id": "http://181.78.8.199:8000/play/a071/index.m3u8",
         "name": "Discovery H&H HD",
         "region": "XX"
@@ -3485,9 +3635,24 @@
         "region": "XX"
     },
     {
+        "_id": "http://45.171.64.30:6060/play/a007/index.m3u8",
+        "name": "Discovery Science Latin America",
+        "region": "XX"
+    },
+    {
+        "_id": "http://181.224.200.5:2277/play/a0bj/index.m3u8",
+        "name": "Discovery Theater Latin America",
+        "region": "XX"
+    },
+    {
         "_id": "6400f731d200410008f9b339",
         "name": "Discovery Turbo TV",
         "region": "US"
+    },
+    {
+        "_id": "http://168.196.127.137:6001/play/a097/index.m3u8",
+        "name": "Discovery World",
+        "region": "XX"
     },
     {
         "_id": "http://181.78.8.199:8000/play/a0c2/index.m3u8",
@@ -3530,12 +3695,7 @@
         "region": "XX"
     },
     {
-        "_id": "678f8676ad083171df19ca07",
-        "name": "Ditzel & Turbomodul",
-        "region": "ANY"
-    },
-    {
-        "_id": "62e922f6675f71000736db3b",
+        "_id": "62b1e5e77d15410007f798c6",
         "name": "Doc Martin",
         "region": "ANY"
     },
@@ -3545,19 +3705,14 @@
         "region": "ES"
     },
     {
+        "_id": "6202358b9794740007133363",
+        "name": "Doctor Who",
+        "region": "ANY"
+    },
+    {
         "_id": "5ce4475cd43850831ca91ce7",
         "name": "Doctor Who Classic",
         "region": "US"
-    },
-    {
-        "_id": "678f97bc5225b515b49d99c6",
-        "name": "Doctor Who: Christmas",
-        "region": "ANY"
-    },
-    {
-        "_id": "678f96d6f5c74bff95c4abba",
-        "name": "Doctor Who: Christmas",
-        "region": "ANY"
     },
     {
         "_id": "5ddc503ac7ef120009b101a2",
@@ -3585,7 +3740,7 @@
         "region": "GB"
     },
     {
-        "_id": "65788362cbd0d60008f8729a",
+        "_id": "657886bfb9adc40008025554",
         "name": "Dog The Bounty Hunter",
         "region": "ANY"
     },
@@ -3600,8 +3755,8 @@
         "region": "US"
     },
     {
-        "_id": "66cd908a167a8b0008e97801",
-        "name": "Dokkarit",
+        "_id": "62b1e2498261390007f25c98",
+        "name": "Dokumentär",
         "region": "ANY"
     },
     {
@@ -3611,11 +3766,6 @@
     },
     {
         "_id": "67a23b899a300a00086f3371",
-        "name": "Dominance FC TV",
-        "region": "ANY"
-    },
-    {
-        "_id": "67a23b4e15d6eb000827a20d",
         "name": "Dominance FC TV",
         "region": "ANY"
     },
@@ -3660,11 +3810,6 @@
         "region": "ANY"
     },
     {
-        "_id": "68f0f71bb45f4453e05c0863",
-        "name": "Dr. Quinn, Medicine Woman",
-        "region": "ANY"
-    },
-    {
         "_id": "685a996c7c4f2ad40cb4f276",
         "name": "Dragon Ball",
         "region": "ES"
@@ -3673,6 +3818,11 @@
         "_id": "68e8fd7c3ede4398bc69af93",
         "name": "Dragon Ball Z",
         "region": "ES"
+    },
+    {
+        "_id": "65a67c494a10d800085cab06",
+        "name": "Drake & Josh",
+        "region": "ANY"
     },
     {
         "_id": "5b4e92e4694c027be6ecece1",
@@ -3720,7 +3870,7 @@
         "region": "GB"
     },
     {
-        "_id": "65788611a620e30008fe36ff",
+        "_id": "657739fcb9adc40008fe02f4",
         "name": "Duck Dynasty",
         "region": "ANY"
     },
@@ -3740,8 +3890,13 @@
         "region": "XX"
     },
     {
-        "_id": "6866525c8a412a0e95c438b4",
-        "name": "Dyn Sport Mix",
+        "_id": "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8",
+        "name": "DW Espanol",
+        "region": "XX"
+    },
+    {
+        "_id": "68f0fb155d6fb43948165d32",
+        "name": "Dynastin",
         "region": "ANY"
     },
     {
@@ -3780,13 +3935,13 @@
         "region": "CA"
     },
     {
-        "_id": "622f487722d9d400075f74dd",
-        "name": "Ein Engel auf Erden",
-        "region": "ANY"
+        "_id": "https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8",
+        "name": "Ecuavisa Guayaquil",
+        "region": "XX"
     },
     {
-        "_id": "66a244d5cd0d3100083b1e47",
-        "name": "Eine himmlische Familie",
+        "_id": "682452dbb19ce6d4a30b496c",
+        "name": "Ein Hauch von Himmel",
         "region": "ANY"
     },
     {
@@ -3810,14 +3965,14 @@
         "region": "ES"
     },
     {
-        "_id": "61099f2b40d0640007fc5aa2",
-        "name": "El Encantador de Perros",
-        "region": "LA"
-    },
-    {
         "_id": "60e45687313c5f0007bc8e94",
         "name": "El encantador de perros",
         "region": "ES"
+    },
+    {
+        "_id": "61099f2b40d0640007fc5aa2",
+        "name": "El Encantador de Perros",
+        "region": "LA"
     },
     {
         "_id": "https://kali.vdopanel.com:3365/stream/play.m3u8",
@@ -3835,19 +3990,24 @@
         "region": "XX"
     },
     {
+        "_id": "https://imagenuniversaltv.net:3439/live/elpitucolive.m3u8",
+        "name": "El Pituco TV",
+        "region": "XX"
+    },
+    {
         "_id": "66fedd65d7de140008dccd66",
         "name": "El Reino Infantil",
         "region": "US"
     },
     {
-        "_id": "5f4d3d06fb60d8000781fce8",
-        "name": "El Reino Infantil",
-        "region": "LA"
-    },
-    {
         "_id": "6523f672a6c38300088cb807",
         "name": "El Reino Infantil",
         "region": "ES"
+    },
+    {
+        "_id": "5f4d3d06fb60d8000781fce8",
+        "name": "El Reino Infantil",
+        "region": "LA"
     },
     {
         "_id": "691d1200c2185a44642f5e7c",
@@ -3865,19 +4025,19 @@
         "region": "ES"
     },
     {
-        "_id": "67ebc04855de98dc71428538",
-        "name": "Emmanuelle Filme",
-        "region": "ANY"
-    },
-    {
-        "_id": "5f23102d5e239d00074b092a",
-        "name": "Empeños a lo bestia",
-        "region": "LA"
+        "_id": "https://v1.tustreaming.cl/emociontv/index.m3u8",
+        "name": "Emocion TV",
+        "region": "XX"
     },
     {
         "_id": "60218baa464ef900073168c1",
         "name": "Empeños a lo bestia",
         "region": "ES"
+    },
+    {
+        "_id": "5f23102d5e239d00074b092a",
+        "name": "Empeños a lo bestia",
+        "region": "LA"
     },
     {
         "_id": "61922be835f3910007fc58f6",
@@ -3940,9 +4100,14 @@
         "region": "XX"
     },
     {
-        "_id": "63921a1bf76e7d0007c998a6",
-        "name": "Enquêtes de Choc",
-        "region": "ANY"
+        "_id": "https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8",
+        "name": "ENT Channel",
+        "region": "XX"
+    },
+    {
+        "_id": "https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8",
+        "name": "ENT Family",
+        "region": "XX"
     },
     {
         "_id": "http://181.78.8.199:8000/play/a0ac/index.m3u8",
@@ -3952,6 +4117,11 @@
     {
         "_id": "https://origin.dpsgo.com/ssai/event/BBp0VeP6QtOOlH8nu3bWTg/master.m3u8",
         "name": "Entretencion",
+        "region": "XX"
+    },
+    {
+        "_id": "https://soportedvb.click:3442/live/entunotvlive.m3u8",
+        "name": "Entuno TV",
         "region": "XX"
     },
     {
@@ -3970,7 +4140,7 @@
         "region": "GB"
     },
     {
-        "_id": "66d712fdabec540008ba66cd",
+        "_id": "66d71520dd2d690008ae49c1",
         "name": "Escape to the Country",
         "region": "ANY"
     },
@@ -4002,6 +4172,11 @@
     {
         "_id": "http://181.78.8.199:8000/play/a07f/index.m3u8",
         "name": "ESPN 3 HD",
+        "region": "XX"
+    },
+    {
+        "_id": "http://181.78.197.59:8000/play/a07n/index.m3u8",
+        "name": "ESPN 4",
         "region": "XX"
     },
     {
@@ -4100,11 +4275,6 @@
         "region": "XX"
     },
     {
-        "_id": "6a3e3b2aee8afbaedeebdd84",
-        "name": "Et Ton Cash",
-        "region": "ANY"
-    },
-    {
         "_id": "http://45.185.163.75:8000/play/a0gv/index.m3u8",
         "name": "Etc TV op2 | Chile",
         "region": "XX"
@@ -4135,9 +4305,9 @@
         "region": "BR"
     },
     {
-        "_id": "63a1cab19ab2df0007bf1c8b",
-        "name": "Everybody Hates Chris",
-        "region": "ANY"
+        "_id": "https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8",
+        "name": "Europa Europa",
+        "region": "XX"
     },
     {
         "_id": "64c37e47dac71b000809abab",
@@ -4170,6 +4340,11 @@
         "region": "XX"
     },
     {
+        "_id": "https://627bb251f23c7.streamlock.net:444/ExtremaTV/ExtremaTV/playlist.m3u8",
+        "name": "Extrema TV",
+        "region": "XX"
+    },
+    {
         "_id": "https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8",
         "name": "Extrema TV Kids",
         "region": "XX"
@@ -4190,19 +4365,9 @@
         "region": "IT"
     },
     {
-        "_id": "64eddce19001910008df22b8",
-        "name": "F.B.I. Files",
-        "region": "ANY"
-    },
-    {
         "_id": "554158e864526b29254ff105",
         "name": "FailArmy",
         "region": "US"
-    },
-    {
-        "_id": "5ebaccf1734aaf0007142c86",
-        "name": "FailArmy",
-        "region": "LA"
     },
     {
         "_id": "608014d19a26320007c92ab6",
@@ -4225,9 +4390,9 @@
         "region": "XX"
     },
     {
-        "_id": "61c19c8c9863900007acaa57",
-        "name": "Familien fra Bryggen",
-        "region": "ANY"
+        "_id": "5ebaccf1734aaf0007142c86",
+        "name": "FailArmy",
+        "region": "LA"
     },
     {
         "_id": "6178175dbac12b000750d6e6",
@@ -4238,11 +4403,6 @@
         "_id": "672e4d915534bb0008c50168",
         "name": "Family Feud",
         "region": "US"
-    },
-    {
-        "_id": "6a7b1e40ad0d80253c6e10ce",
-        "name": "Family Feud Canada",
-        "region": "ANY"
     },
     {
         "_id": "643f03b9d8436e0008edf021",
@@ -4260,9 +4420,9 @@
         "region": "US"
     },
     {
-        "_id": "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=W3bEnerG33k2026",
-        "name": "Fanpop TV op2 | Chile",
-        "region": "XX"
+        "_id": "62e920403bd6940007fb68b8",
+        "name": "Family Ties",
+        "region": "ANY"
     },
     {
         "_id": "https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=W3bEnerG33k2026",
@@ -4285,19 +4445,14 @@
         "region": "GB"
     },
     {
-        "_id": "699c1bd39a3f3bb4887e045e",
+        "_id": "699c1c633d27d6da460bbcae",
         "name": "Farscape",
         "region": "ANY"
     },
     {
-        "_id": "699c1b4c9c3b075ecd513139",
-        "name": "Farscape",
-        "region": "ANY"
-    },
-    {
-        "_id": "693adae77f21340ef9746f56",
-        "name": "FBI",
-        "region": "ANY"
+        "_id": "https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc5us/master.m3u8",
+        "name": "Fashion Finds",
+        "region": "XX"
     },
     {
         "_id": "5cb6f6f9a461406ffe4022cf",
@@ -4312,11 +4467,6 @@
     {
         "_id": "61814659533163000748aa04",
         "name": "FBI Files",
-        "region": "ANY"
-    },
-    {
-        "_id": "68ac5403de4a734954b5ab75",
-        "name": "FCK Løvinderne",
         "region": "ANY"
     },
     {
@@ -4345,11 +4495,6 @@
         "region": "BR"
     },
     {
-        "_id": "66997d18a1b69e00082ee85f",
-        "name": "FIFA+",
-        "region": "LA"
-    },
-    {
         "_id": "63d91d2560bc8f0008a225e4",
         "name": "FIFA+",
         "region": "GB"
@@ -4370,6 +4515,11 @@
         "region": "ES"
     },
     {
+        "_id": "66997d18a1b69e00082ee85f",
+        "name": "FIFA+",
+        "region": "LA"
+    },
+    {
         "_id": "608aa17fb9f4490007e6419a",
         "name": "Film",
         "region": "IT"
@@ -4378,6 +4528,11 @@
         "_id": "65158fe20371a8000868809a",
         "name": "Film",
         "region": "IT"
+    },
+    {
+        "_id": "61c1e1e55deef000075aed0c",
+        "name": "Film",
+        "region": "ANY"
     },
     {
         "_id": "608aa20a2e7f270007c4878d",
@@ -4495,8 +4650,8 @@
         "region": "US"
     },
     {
-        "_id": "68d277fb12bf71eaaed3e9f1",
-        "name": "Flipper",
+        "_id": "698ddedba62a37ac6f06f031",
+        "name": "Flipper: The New Adventures",
         "region": "ANY"
     },
     {
@@ -4505,18 +4660,13 @@
         "region": "ANY"
     },
     {
-        "_id": "6a67825875fd5e3828e83703",
-        "name": "FloHockey 24/7",
+        "_id": "698ddd6ec144dcc29b866133",
+        "name": "Flipper: The New Adventures",
         "region": "ANY"
     },
     {
         "_id": "6a9741eb6d62a56d3b0df487",
         "name": "FLS: Free Live Sports",
-        "region": "ANY"
-    },
-    {
-        "_id": "62a0b2aff4cf470007e47e29",
-        "name": "Fluss-Monster",
         "region": "ANY"
     },
     {
@@ -4555,24 +4705,29 @@
         "region": "XX"
     },
     {
+        "_id": "62e92392a3e6270007f562e8",
+        "name": "Forensic Files",
+        "region": "ANY"
+    },
+    {
+        "_id": "618124b2e53c8d00077b37f8",
+        "name": "Forensic Files",
+        "region": "ANY"
+    },
+    {
         "_id": "6181262dc68b92000780fed2",
         "name": "Forensic Files",
+        "region": "ANY"
+    },
+    {
+        "_id": "61c19dcefbb4b50007d242e1",
+        "name": "Forsidefruer",
         "region": "ANY"
     },
     {
         "_id": "https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8",
         "name": "FOX Live Now",
         "region": "XX"
-    },
-    {
-        "_id": "667f37af63a5f20008f4f6cd",
-        "name": "FOX LOCAL Austin",
-        "region": "ANY"
-    },
-    {
-        "_id": "667f2bc063a5f20008f4d386",
-        "name": "FOX LOCAL Chicago",
-        "region": "ANY"
     },
     {
         "_id": "667f2c0aefa2a10008e1a7fa",
@@ -4615,18 +4770,8 @@
         "region": "ANY"
     },
     {
-        "_id": "667f2bdc36a2f90008fcf40b",
-        "name": "FOX LOCAL Philadelphia",
-        "region": "ANY"
-    },
-    {
         "_id": "667f3696fc3a4600087cd1d6",
         "name": "FOX LOCAL Phoenix",
-        "region": "ANY"
-    },
-    {
-        "_id": "667f2b5cca746800086fa029",
-        "name": "FOX LOCAL San Francisco",
         "region": "ANY"
     },
     {
@@ -4670,9 +4815,19 @@
         "region": "US"
     },
     {
-        "_id": "62cebf042ffc6d0007c4e59a",
+        "_id": "6400c095498393000878a634",
         "name": "Frasier",
         "region": "ANY"
+    },
+    {
+        "_id": "6708f068a07d1a000800b403",
+        "name": "Frasiers herlige højtider",
+        "region": "ANY"
+    },
+    {
+        "_id": "https://vdopanel.jlahozconsulting.com:3706/hybrid/play.m3u8",
+        "name": "FRATA TV",
+        "region": "XX"
     },
     {
         "_id": "https://s2.tvdatta.com:3307/live/fmtvmatrizlive.m3u8",
@@ -4690,6 +4845,11 @@
         "region": "ANY"
     },
     {
+        "_id": "69afee7a3bd16a4ed071080d",
+        "name": "From Dusk Till Dawn: The Series",
+        "region": "ANY"
+    },
+    {
         "_id": "http://stream.fs1.tv:8080/hls/webstream.m3u8",
         "name": "FS1 | Austria",
         "region": "XX"
@@ -4697,6 +4857,11 @@
     {
         "_id": "https://1199970269.rsc.cdn77.org/FTF/FTF_SCTE.m3u8",
         "name": "FTF Sports",
+        "region": "XX"
+    },
+    {
+        "_id": "https://master.tucableip.com/ftvhd/index.m3u8",
+        "name": "FTV",
         "region": "XX"
     },
     {
@@ -4713,11 +4878,6 @@
         "_id": "65a6a5e90c7ff50008cb9815",
         "name": "Funny AF",
         "region": "GB"
-    },
-    {
-        "_id": "6270ea4345f5bc0007823048",
-        "name": "Fury",
-        "region": "ANY"
     },
     {
         "_id": "63c6e37e636b7e0007ccb635",
@@ -4763,6 +4923,11 @@
         "_id": "69c5100c3d2597380f0f6422",
         "name": "Gata salvaje",
         "region": "ES"
+    },
+    {
+        "_id": "https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8",
+        "name": "Gaviota TV",
+        "region": "XX"
     },
     {
         "_id": "https://5fc584f3f19c9.streamlock.net/genteopa/videogenteopa/playlist.m3u8",
@@ -4830,6 +4995,11 @@
         "region": "XX"
     },
     {
+        "_id": "https://s.emisoras.tv:8081/girasoltv/index.m3u8",
+        "name": "Girasol TV",
+        "region": "XX"
+    },
+    {
         "_id": "66ba1e4446762a000855cd87",
         "name": "Girlfriends",
         "region": "GB"
@@ -4890,6 +5060,11 @@
         "region": "ANY"
     },
     {
+        "_id": "http://190.93.224.42/GLOBAL/index.m3u8",
+        "name": "Global TV",
+        "region": "XX"
+    },
+    {
         "_id": "http://181.78.8.199:8000/play/a09k/index.m3u8",
         "name": "GLOBOVISION",
         "region": "XX"
@@ -4912,6 +5087,11 @@
     {
         "_id": "http://181.78.8.199:8000/play/a0ab/index.m3u8",
         "name": "GOLDEN EDGE",
+        "region": "XX"
+    },
+    {
+        "_id": "http://45.5.118.152:8000/play/a03p/index.m3u8",
+        "name": "Golden Plus",
         "region": "XX"
     },
     {
@@ -4960,6 +5140,11 @@
         "region": "US"
     },
     {
+        "_id": "69c290eeed1b1f1acb446dd8",
+        "name": "Gustav & Linse på udebane",
+        "region": "ANY"
+    },
+    {
         "_id": "69fc903b201df02a8b0f3017",
         "name": "H2O & Friends",
         "region": "IT"
@@ -4975,8 +5160,8 @@
         "region": "US"
     },
     {
-        "_id": "6a43b0ef82392e223f4a3088",
-        "name": "Hämärän rajamailla",
+        "_id": "6618f54baec96800081525ec",
+        "name": "Håndbold Live",
         "region": "ANY"
     },
     {
@@ -4995,7 +5180,7 @@
         "region": "US"
     },
     {
-        "_id": "654a4e29ab05240008a18625",
+        "_id": "654a52254d6d8f00084eacfc",
         "name": "Happy Days",
         "region": "ANY"
     },
@@ -5013,6 +5198,26 @@
         "_id": "68503d3bc692373f0158c43f",
         "name": "Hawaii Five-O",
         "region": "GB"
+    },
+    {
+        "_id": "http://38.65.175.84:8000/play/a0ct/index.m3u8",
+        "name": "HBO 2 Latin America",
+        "region": "XX"
+    },
+    {
+        "_id": "http://45.171.64.30:6060/play/a00i/index.m3u8",
+        "name": "HBO 2 Latin America HD",
+        "region": "XX"
+    },
+    {
+        "_id": "http://45.171.64.30:6060/play/a00k/index.m3u8",
+        "name": "HBO Family Latin America",
+        "region": "XX"
+    },
+    {
+        "_id": "https://streaming.onnethn.com/HBO/playlist.m3u8",
+        "name": "HBO Latin America",
+        "region": "XX"
     },
     {
         "_id": "677fb3691da79bfe4fb1ab37",
@@ -5055,7 +5260,7 @@
         "region": "IT"
     },
     {
-        "_id": "61c1871dac860c0007684974",
+        "_id": "61c194ff6f23a7000780073a",
         "name": "Hell's Kitchen",
         "region": "ANY"
     },
@@ -5063,6 +5268,11 @@
         "_id": "6095ad97351eb0000754c1e6",
         "name": "Hells Kitchen",
         "region": "LA"
+    },
+    {
+        "_id": "61c1d5055d85c00007cd74f7",
+        "name": "Henry Danger",
+        "region": "ANY"
     },
     {
         "_id": "68e38aaf8082ad3760def7bc",
@@ -5075,14 +5285,14 @@
         "region": "LA"
     },
     {
-        "_id": "66c79221b1a34600087e264d",
-        "name": "Hey Arnold!",
-        "region": "LA"
-    },
-    {
         "_id": "66b4e477d512590008ca6849",
         "name": "Hey Arnold!",
         "region": "BR"
+    },
+    {
+        "_id": "66c79221b1a34600087e264d",
+        "name": "Hey Arnold!",
+        "region": "LA"
     },
     {
         "_id": "https://live.obslivestream.com/hielmusic/index.m3u8",
@@ -5100,9 +5310,9 @@
         "region": "ANY"
     },
     {
-        "_id": "5de5758e1a30dc00094fcd6c",
-        "name": "Historia",
-        "region": "LA"
+        "_id": "6aeb69ece2d1f544c5f08906",
+        "name": "Highway to Heaven",
+        "region": "ANY"
     },
     {
         "_id": "5f1ef1a8cec6be00072a7ac9",
@@ -5113,6 +5323,11 @@
         "_id": "61cd7b49543066000713b620",
         "name": "Historia",
         "region": "ES"
+    },
+    {
+        "_id": "5de5758e1a30dc00094fcd6c",
+        "name": "Historia",
+        "region": "LA"
     },
     {
         "_id": "67517f923a61d40008c451f0",
@@ -5200,14 +5415,14 @@
         "region": "US"
     },
     {
-        "_id": "64fb1f6e6625510008c00848",
-        "name": "Homeful",
-        "region": "LA"
-    },
-    {
         "_id": "67603668f433320008760af1",
         "name": "Homeful",
         "region": "BR"
+    },
+    {
+        "_id": "64fb1f6e6625510008c00848",
+        "name": "Homeful",
+        "region": "LA"
     },
     {
         "_id": "5c5c2e9d8002db3c3e0b1c72",
@@ -5245,7 +5460,7 @@
         "region": "ANY"
     },
     {
-        "_id": "69f84f985304e32444f83ed3",
+        "_id": "69f84fca74d248c172bf4887",
         "name": "Horror Classics",
         "region": "ANY"
     },
@@ -5265,7 +5480,7 @@
         "region": "IT"
     },
     {
-        "_id": "671b4efc7d5da50008e9de75",
+        "_id": "671b4e47daad7f000868b840",
         "name": "Horse & Country",
         "region": "ANY"
     },
@@ -5275,12 +5490,12 @@
         "region": "US"
     },
     {
-        "_id": "655caa815812e80008884322",
+        "_id": "655ca968c917a5000830f8f5",
         "name": "Hot Ones",
         "region": "ANY"
     },
     {
-        "_id": "65a803b607e03a0008925118",
+        "_id": "6634b8363d173b0008e31fbb",
         "name": "Hot Ones",
         "region": "ANY"
     },
@@ -5310,9 +5525,14 @@
         "region": "LA"
     },
     {
-        "_id": "6501ad3a98020f0008503dba",
-        "name": "Hundehviskeren",
+        "_id": "61c0974945b45d0007aaa5ac",
+        "name": "Humor",
         "region": "ANY"
+    },
+    {
+        "_id": "65d9167818036500080e8780",
+        "name": "Hunter x Hunter",
+        "region": "BR"
     },
     {
         "_id": "65d916a2f7f0af0008b6540d",
@@ -5320,9 +5540,9 @@
         "region": "LA"
     },
     {
-        "_id": "65d9167818036500080e8780",
-        "name": "Hunter x Hunter",
-        "region": "BR"
+        "_id": "643ea2a9ae30f40008da12df",
+        "name": "Huvila & Huussi",
+        "region": "ANY"
     },
     {
         "_id": "6ad7a23d0f04c58afc0110ad",
@@ -5380,24 +5600,9 @@
         "region": "ANY"
     },
     {
-        "_id": "61c0b9aab7facb0007913908",
-        "name": "iCarly",
-        "region": "ANY"
-    },
-    {
         "_id": "6450209d939a5900084dba1d",
         "name": "iCarly TV",
         "region": "US"
-    },
-    {
-        "_id": "5f8ecc7aa44d9c00081fca29",
-        "name": "iCarly TV",
-        "region": "ANY"
-    },
-    {
-        "_id": "62154548a2be360007cb02f0",
-        "name": "Ice Pilots",
-        "region": "LA"
     },
     {
         "_id": "61b9edc4a4ca6100070bb407",
@@ -5410,9 +5615,9 @@
         "region": "XX"
     },
     {
-        "_id": "62cdaef300a4b3000739b1bf",
+        "_id": "62154548a2be360007cb02f0",
         "name": "Ice Pilots",
-        "region": "ANY"
+        "region": "LA"
     },
     {
         "_id": "62cd9fee6187a70007784cdd",
@@ -5470,9 +5675,19 @@
         "region": "LA"
     },
     {
+        "_id": "https://imagenuniversaltv.net:3771/live/iutvlive.m3u8",
+        "name": "Imagen Universal TV",
+        "region": "XX"
+    },
+    {
         "_id": "68adc697116b783a33f99e6c",
         "name": "Impacto",
         "region": "ES"
+    },
+    {
+        "_id": "639b54404cfdf7000729b3c1",
+        "name": "INA 70",
+        "region": "ANY"
     },
     {
         "_id": "612375086abc84000738fc03",
@@ -5485,14 +5700,14 @@
         "region": "ES"
     },
     {
+        "_id": "https://s2.tvdatta.com:3753/hybrid/play.m3u8",
+        "name": "Infinita TV",
+        "region": "XX"
+    },
+    {
         "_id": "60807fd5db701400078219c2",
         "name": "Ink Master",
         "region": "US"
-    },
-    {
-        "_id": "655f2d713944b60008bc7e90",
-        "name": "Ink Master",
-        "region": "ANY"
     },
     {
         "_id": "5f8ed3892ed7bb000741a1d2",
@@ -5525,9 +5740,9 @@
         "region": "XX"
     },
     {
-        "_id": "691ed77b1308fa77bb2d5562",
-        "name": "Inter 24/7",
-        "region": "ANY"
+        "_id": "https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8",
+        "name": "interTV",
+        "region": "XX"
     },
     {
         "_id": "67c63b90a20c0399a381b816",
@@ -5535,14 +5750,14 @@
         "region": "US"
     },
     {
-        "_id": "66b26665d512590008c507b7",
-        "name": "Inuyasha",
-        "region": "LA"
-    },
-    {
         "_id": "66b26681d2d50d00083abe8b",
         "name": "Inuyasha",
         "region": "BR"
+    },
+    {
+        "_id": "66b26665d512590008c507b7",
+        "name": "Inuyasha",
+        "region": "LA"
     },
     {
         "_id": "654a35ce346f420008d5c36e",
@@ -5595,6 +5810,11 @@
         "region": "GB"
     },
     {
+        "_id": "6915e0828643dc1657b640a9",
+        "name": "IS esittää: Sain sen videolle",
+        "region": "ANY"
+    },
+    {
         "_id": "6a4fda4538f47f0af402bdb0",
         "name": "It's Anime",
         "region": "US"
@@ -5603,11 +5823,6 @@
         "_id": "http://181.78.8.199:8000/play/a0cs/index.m3u8",
         "name": "IVC",
         "region": "XX"
-    },
-    {
-        "_id": "660d6b3caec9680008f8debe",
-        "name": "Jade Fever",
-        "region": "ANY"
     },
     {
         "_id": "660d6ade0cd4630008f4a127",
@@ -5622,16 +5837,6 @@
     {
         "_id": "654a515f986ad20008a4593b",
         "name": "JAG",
-        "region": "ANY"
-    },
-    {
-        "_id": "654a4ab92c1d330008657ae5",
-        "name": "JAG",
-        "region": "ANY"
-    },
-    {
-        "_id": "62e7babea3e6270007f5564a",
-        "name": "Jakt är Jakt",
         "region": "ANY"
     },
     {
@@ -5665,8 +5870,23 @@
         "region": "ANY"
     },
     {
+        "_id": "64424b21e1979c0008379681",
+        "name": "Jersey Shore",
+        "region": "ANY"
+    },
+    {
+        "_id": "6442508e5a0cd500083edd3c",
+        "name": "Jersey Shore",
+        "region": "ANY"
+    },
+    {
         "_id": "6728c831c7626f0008b28127",
         "name": "Jersey Shore Family Vacation",
+        "region": "ANY"
+    },
+    {
+        "_id": "655ca7aa635c3c000855d655",
+        "name": "John Wayne",
         "region": "ANY"
     },
     {
@@ -5675,14 +5895,14 @@
         "region": "ANY"
     },
     {
-        "_id": "66c790f780a0af0008583aa4",
-        "name": "JoJo’s Bizarre Adventure",
-        "region": "LA"
-    },
-    {
         "_id": "66c7982f6838ee00085f0d24",
         "name": "JoJo’s Bizarre Adventure",
         "region": "BR"
+    },
+    {
+        "_id": "66c790f780a0af0008583aa4",
+        "name": "JoJo’s Bizarre Adventure",
+        "region": "LA"
     },
     {
         "_id": "69162ad79505d0f3b1ebf07d",
@@ -5730,9 +5950,9 @@
         "region": "ANY"
     },
     {
-        "_id": "5dcde2ac4bc6c500094ab45b",
-        "name": "Junior",
-        "region": "LA"
+        "_id": "634695dc6d2a8e0007d739af",
+        "name": "Julmys",
+        "region": "ANY"
     },
     {
         "_id": "5f12141b146d760007934ea7",
@@ -5743,6 +5963,11 @@
         "_id": "5f1aa9bcd8160700076d45d1",
         "name": "Junior",
         "region": "ES"
+    },
+    {
+        "_id": "5dcde2ac4bc6c500094ab45b",
+        "name": "Junior",
+        "region": "LA"
     },
     {
         "_id": "https://distributionsjustepourrire-justforlaughsgags-1-es.samsung.wurl.tv/playlist.m3u8",
@@ -5760,6 +5985,16 @@
         "region": "ANY"
     },
     {
+        "_id": "60afa1508284e60007163c08",
+        "name": "Juste pour Rire GAGS",
+        "region": "ANY"
+    },
+    {
+        "_id": "http://190.93.224.42/JUSTICIA-TV/index.m3u8",
+        "name": "Justicia TV",
+        "region": "XX"
+    },
+    {
         "_id": "6475bfec536e0c0008858e9f",
         "name": "K-Drama",
         "region": "ES"
@@ -5767,6 +6002,11 @@
     {
         "_id": "https://jmp2.uk/stvp-ES3900001QG",
         "name": "K-POP by CJ ENM",
+        "region": "XX"
+    },
+    {
+        "_id": "https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8",
+        "name": "Kalu TV",
         "region": "XX"
     },
     {
@@ -5785,18 +6025,23 @@
         "region": "XX"
     },
     {
+        "_id": "https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8",
+        "name": "KandelaTV",
+        "region": "XX"
+    },
+    {
         "_id": "60fb040d4795a6000762fe8f",
         "name": "Kartoon Channel!",
         "region": "US"
     },
     {
-        "_id": "67a23e59c070cf0008416afe",
-        "name": "Kellarin Kunkku: appiukon parhaat",
+        "_id": "691c5c34e32eb094b825077a",
+        "name": "Kaverille ei jätetä",
         "region": "ANY"
     },
     {
-        "_id": "67a23eb59a300a00086f3b16",
-        "name": "Kellarin kunkku: tien päällä",
+        "_id": "67a23e59c070cf0008416afe",
+        "name": "Kellarin Kunkku: appiukon parhaat",
         "region": "ANY"
     },
     {
@@ -5815,14 +6060,14 @@
         "region": "ANY"
     },
     {
+        "_id": "65cba798d77d450008d056e5",
+        "name": "Key & Peele",
+        "region": "ANY"
+    },
+    {
         "_id": "633ee9ba83c08f00076b60a6",
         "name": "KFOOD",
         "region": "BR"
-    },
-    {
-        "_id": "5dd6dae8ce788b0009eaf77b",
-        "name": "Kids",
-        "region": "LA"
     },
     {
         "_id": "5ad8d54be738977e2c310940",
@@ -5838,6 +6083,11 @@
         "_id": "5f1aab1d29b39600073e243f",
         "name": "Kids",
         "region": "ES"
+    },
+    {
+        "_id": "5dd6dae8ce788b0009eaf77b",
+        "name": "Kids",
+        "region": "LA"
     },
     {
         "_id": "67f4f99729b03f18cb36647e",
@@ -5860,6 +6110,11 @@
         "region": "US"
     },
     {
+        "_id": "632b619c8d2a6c0007ff534e",
+        "name": "KIRO Seattle",
+        "region": "US"
+    },
+    {
         "_id": "6964b8f64b352fda70edd4c2",
         "name": "Klassiske dramaserier fra Viafree",
         "region": "ANY"
@@ -5867,11 +6122,6 @@
     {
         "_id": "65a63ff00d9ab400080b101c",
         "name": "Klovn",
-        "region": "ANY"
-    },
-    {
-        "_id": "642e990dae30f40008ba5bec",
-        "name": "Komedia",
         "region": "ANY"
     },
     {
@@ -5885,23 +6135,18 @@
         "region": "XX"
     },
     {
-        "_id": "63dbe7ed51f5d000083e9499",
-        "name": "Kultfilm",
+        "_id": "66337de656fc840008ff7a65",
+        "name": "Kult Comedies",
         "region": "ANY"
     },
     {
-        "_id": "67ed0c86f7c5d70b90889a51",
-        "name": "KultKrimi: Die Rettungsflieger",
+        "_id": "67ebbdced2832b463faa1e79",
+        "name": "KultKrimi: Küstenwache",
         "region": "ANY"
     },
     {
-        "_id": "68590366010ddd78ef837d29",
-        "name": "KultKrimi: Ein Fall für zwei",
-        "region": "ANY"
-    },
-    {
-        "_id": "657c0954dfed030008d82ea1",
-        "name": "Kvart i Bold",
+        "_id": "654a530df9cc82000868cac3",
+        "name": "Kunnian miehet",
         "region": "ANY"
     },
     {
@@ -5925,6 +6170,11 @@
         "region": "XX"
     },
     {
+        "_id": "685a999bd33909bdd7d2fb1e",
+        "name": "La maison France 5",
+        "region": "ANY"
+    },
+    {
         "_id": "6aa960fa5532ad57085cf7e4",
         "name": "La Niñera",
         "region": "LA"
@@ -5935,14 +6185,19 @@
         "region": "US"
     },
     {
+        "_id": "https://streamunoapp.com:3983/live/larutatvlive.m3u8",
+        "name": "La Ruta TV",
+        "region": "XX"
+    },
+    {
         "_id": "63211ba9cad976000794f988",
         "name": "La Selección",
         "region": "LA"
     },
     {
-        "_id": "63dd5d7a4e83e700088fbca8",
-        "name": "Las Tortugas Ninja",
-        "region": "LA"
+        "_id": "https://streamtv.laraenredes.com:3020/hybrid/play.m3u8",
+        "name": "Lara en Redes",
+        "region": "XX"
     },
     {
         "_id": "61373f1a12dd9f00077dcd6f",
@@ -5950,14 +6205,44 @@
         "region": "ES"
     },
     {
+        "_id": "63dd5d7a4e83e700088fbca8",
+        "name": "Las Tortugas Ninja",
+        "region": "LA"
+    },
+    {
         "_id": "https://xumo-xumoent-ch833-p47sj.fast.nbcuni.com/live/master.m3u8",
         "name": "Lassie TV",
         "region": "XX"
     },
     {
+        "_id": "5e6255be4809210008d4d05e",
+        "name": "LATAM AD Test 2 - ROLA (Torneos) Libertadores",
+        "region": "ANY"
+    },
+    {
         "_id": "5f3566e1a27d8600077f3ef4",
         "name": "LATAM AD Test 4 - Auxiliar Libertadores",
         "region": "ANY"
+    },
+    {
+        "_id": "5f356ca39b4cfd00075771c1",
+        "name": "LATAM AD Test 6 - VMA ENG",
+        "region": "ANY"
+    },
+    {
+        "_id": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion",
+        "name": "Latele",
+        "region": "XX"
+    },
+    {
+        "_id": "http://190.93.224.42/LATINA/index.m3u8",
+        "name": "Latina",
+        "region": "XX"
+    },
+    {
+        "_id": "http://45.171.108.253:8888/LATINA/index.m3u8",
+        "name": "Latina Clasicos",
+        "region": "XX"
     },
     {
         "_id": "68758038552299d2b08162e3",
@@ -5968,6 +6253,11 @@
         "_id": "60a2837f8154ab0007c4dcdf",
         "name": "Le sorelle McLeod",
         "region": "IT"
+    },
+    {
+        "_id": "62e91b5ca909cb0008114ae4",
+        "name": "Leave it to Bryan",
+        "region": "ANY"
     },
     {
         "_id": "64808a8c536e0c0008a276d1",
@@ -5983,6 +6273,11 @@
         "_id": "6964d2179ba4ac18051a18ce",
         "name": "Léo Mattéï: Brigada de protección",
         "region": "ES"
+    },
+    {
+        "_id": "68b16d2282862c1f067dc763",
+        "name": "Les Schtroumpfs",
+        "region": "ANY"
     },
     {
         "_id": "6267352efcf21c0007c76642",
@@ -6007,6 +6302,26 @@
     {
         "_id": "http://181.78.8.199:8000/play/a0ai/index.m3u8",
         "name": "LIFETIME INTERNO",
+        "region": "XX"
+    },
+    {
+        "_id": "http://138.121.15.230:9002/LIFETIME/index.m3u8",
+        "name": "Lifetime Latin America",
+        "region": "XX"
+    },
+    {
+        "_id": "https://streaming.onnethn.com/LIFETIME/index.m3u8",
+        "name": "Lifetime Latin America Mexico",
+        "region": "XX"
+    },
+    {
+        "_id": "http://k4.usastreams.com/limontv1/limontv1/playlist.m3u8",
+        "name": "Limon TV",
+        "region": "XX"
+    },
+    {
+        "_id": "https://soportedvb.click:3017/live/linierostvlive.m3u8",
+        "name": "Linieros TV",
         "region": "XX"
     },
     {
@@ -6075,24 +6390,24 @@
         "region": "IT"
     },
     {
-        "_id": "5e67d41b93312100076f3fca",
-        "name": "Los archivos del FBI",
-        "region": "LA"
-    },
-    {
         "_id": "5f1acbed25948a0007ffbe65",
         "name": "Los archivos del FBI",
         "region": "ES"
     },
     {
-        "_id": "6764203df433320008836bc6",
-        "name": "Los Asesinatos de Midsomer",
+        "_id": "5e67d41b93312100076f3fca",
+        "name": "Los archivos del FBI",
         "region": "LA"
     },
     {
         "_id": "5f1aca8310a30e00074fab92",
         "name": "Los Asesinatos de Midsomer",
         "region": "ES"
+    },
+    {
+        "_id": "6764203df433320008836bc6",
+        "name": "Los Asesinatos de Midsomer",
+        "region": "LA"
     },
     {
         "_id": "680ba8c3a48b3ead0db701cc",
@@ -6130,24 +6445,24 @@
         "region": "ES"
     },
     {
-        "_id": "6322099c822bbc00074857db",
-        "name": "Los Padrinos Mágicos",
-        "region": "LA"
-    },
-    {
         "_id": "6304f626d1a0ac00083a05c5",
         "name": "Los padrinos mágicos",
         "region": "ES"
     },
     {
-        "_id": "68a3a97fd8f7693ae3f8575f",
-        "name": "Los Pitufos",
+        "_id": "6322099c822bbc00074857db",
+        "name": "Los Padrinos Mágicos",
         "region": "LA"
     },
     {
         "_id": "68d27949793c71d988ca624c",
         "name": "Los Pitufos",
         "region": "ES"
+    },
+    {
+        "_id": "68a3a97fd8f7693ae3f8575f",
+        "name": "Los Pitufos",
+        "region": "LA"
     },
     {
         "_id": "5d51ddf0369acdb278dfb05e",
@@ -6165,6 +6480,11 @@
         "region": "IT"
     },
     {
+        "_id": "654a517ff91d250008ac2d4a",
+        "name": "Love Boat",
+        "region": "ANY"
+    },
+    {
         "_id": "654a4fe9056b9700088804a0",
         "name": "Love Boat",
         "region": "ANY"
@@ -6172,11 +6492,6 @@
     {
         "_id": "654a4cc3f91d250008ac11f6",
         "name": "Love Boat",
-        "region": "ANY"
-    },
-    {
-        "_id": "61c19bfb3bf4940007804d32",
-        "name": "Love Island Danmark",
         "region": "ANY"
     },
     {
@@ -6200,13 +6515,8 @@
         "region": "XX"
     },
     {
-        "_id": "61c1e060197fe600073c1ffb",
-        "name": "Luksusfellen",
-        "region": "ANY"
-    },
-    {
-        "_id": "61c1e0f1d6d97900076ea16f",
-        "name": "Luksusfellen Sverige",
+        "_id": "61c19b7785706b00072d421a",
+        "name": "Luksusfælden",
         "region": "ANY"
     },
     {
@@ -6220,11 +6530,6 @@
         "region": "ANY"
     },
     {
-        "_id": "63eb95baa99571000898a078",
-        "name": "MacGyver",
-        "region": "LA"
-    },
-    {
         "_id": "68503d585965a2fd49fc2f0b",
         "name": "MacGyver",
         "region": "GB"
@@ -6235,7 +6540,12 @@
         "region": "BR"
     },
     {
-        "_id": "654a59742c1d33000865a797",
+        "_id": "63eb95baa99571000898a078",
+        "name": "MacGyver",
+        "region": "LA"
+    },
+    {
+        "_id": "6245ccd0c6cdb800074632e4",
         "name": "MacGyver",
         "region": "ANY"
     },
@@ -6260,11 +6570,6 @@
         "region": "BR"
     },
     {
-        "_id": "6825eeeeb19ce6d4a34ebb2a",
-        "name": "Man with a Plan",
-        "region": "ANY"
-    },
-    {
         "_id": "6825efbb9eed174f7ffbe5b0",
         "name": "Man with a Plan",
         "region": "ANY"
@@ -6285,14 +6590,14 @@
         "region": "US"
     },
     {
-        "_id": "64805544f77b61000828ec65",
-        "name": "MasterChef",
-        "region": "AU"
-    },
-    {
         "_id": "6077045b6031bd00078de127",
         "name": "MasterChef",
         "region": "BR"
+    },
+    {
+        "_id": "64805544f77b61000828ec65",
+        "name": "MasterChef",
+        "region": "AU"
     },
     {
         "_id": "69fcaa88e022927e1c94c533",
@@ -6310,6 +6615,11 @@
         "region": "LA"
     },
     {
+        "_id": "62bed8cc511d4b00070eaecb",
+        "name": "Masterchef Jul",
+        "region": "ANY"
+    },
+    {
         "_id": "5e3ddbd27091820009f86dd9",
         "name": "MasterChef México",
         "region": "LA"
@@ -6325,6 +6635,16 @@
         "region": "US"
     },
     {
+        "_id": "66290ca45e23700008fd0b89",
+        "name": "Matlock",
+        "region": "ANY"
+    },
+    {
+        "_id": "66290a779e68c20008a18cf3",
+        "name": "Matlock",
+        "region": "ANY"
+    },
+    {
         "_id": "686cfe983ffa5e0c91cdb5df",
         "name": "Mattel Junior",
         "region": "IT"
@@ -6335,11 +6655,6 @@
         "region": "ES"
     },
     {
-        "_id": "686e74b0e48af72bc266e798",
-        "name": "Mattel Junior",
-        "region": "ANY"
-    },
-    {
         "_id": "https://jmp2.uk/stvp-USAJ3000007MT",
         "name": "Maverick Black Cinema",
         "region": "XX"
@@ -6348,6 +6663,11 @@
         "_id": "62fb6a4feb32e8000708f4d0",
         "name": "Max & Ruby",
         "region": "ANY"
+    },
+    {
+        "_id": "http://181.119.97.124:8080/play/a00w/index.m3u8",
+        "name": "Maxivision Canal 8",
+        "region": "XX"
     },
     {
         "_id": "6852811933a52de120f8b89d",
@@ -6365,9 +6685,24 @@
         "region": "XX"
     },
     {
+        "_id": "686e74c777ed3360cb6908bf",
+        "name": "Mayday: Catastrophe Aérienne",
+        "region": "ANY"
+    },
+    {
         "_id": "690cb9140d121b44ad925ac9",
         "name": "Mayday: Disastro Aereo",
         "region": "IT"
+    },
+    {
+        "_id": "http://168.196.127.137:6001/play/a070/index.m3u8",
+        "name": "MC",
+        "region": "XX"
+    },
+    {
+        "_id": "66c6fcfc6838ee00085beb1a",
+        "name": "McLeods Töchter",
+        "region": "ANY"
     },
     {
         "_id": "63e3b33e8795f300087e6a46",
@@ -6385,19 +6720,14 @@
         "region": "AU"
     },
     {
-        "_id": "6aa7f3a7af45eb18db141eee",
-        "name": "Medium",
-        "region": "LA"
-    },
-    {
         "_id": "6578808014fbe400086e21bc",
         "name": "Medium",
         "region": "ES"
     },
     {
-        "_id": "68f0f602a362b63a8df4efb4",
+        "_id": "6aa7f3a7af45eb18db141eee",
         "name": "Medium",
-        "region": "ANY"
+        "region": "LA"
     },
     {
         "_id": "691b453846ca5e6d1665f03b",
@@ -6405,8 +6735,23 @@
         "region": "GB"
     },
     {
+        "_id": "http://tr.live.clarovtrcdn.vtrplay.com/megahdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD",
+        "name": "Mega",
+        "region": "XX"
+    },
+    {
         "_id": "https://cnn.hostlagarto.com/megacinetv/tracks-v1a1/mono.m3u8",
         "name": "Mega Cine TV",
+        "region": "XX"
+    },
+    {
+        "_id": "http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8",
+        "name": "Mega Ficcion",
+        "region": "XX"
+    },
+    {
+        "_id": "http://15.204.196.147:22880/MEGANOTICIA-MEGAMEDIA-EE.UU-PROVEEDOR/video.m3u8",
+        "name": "Meganoticias Ahora",
         "region": "XX"
     },
     {
@@ -6415,19 +6760,14 @@
         "region": "ES"
     },
     {
+        "_id": "62a0ae0e4e47a30007fe21bb",
+        "name": "Melrose Place",
+        "region": "ANY"
+    },
+    {
         "_id": "67d4548f798df95b8e5e6d5d",
         "name": "Melrose Place VIDAA TEST",
         "region": "GB"
-    },
-    {
-        "_id": "671f5848030a2c0008d9741e",
-        "name": "Mentori",
-        "region": "ANY"
-    },
-    {
-        "_id": "6864e8f264d94c1425fb4563",
-        "name": "Merhaba Türkische Serien",
-        "region": "ANY"
     },
     {
         "_id": "683457aebbc703dfd45a89eb",
@@ -6435,9 +6775,19 @@
         "region": "ES"
     },
     {
+        "_id": "63048147b09fd60007847a08",
+        "name": "Merry Christmas from Viafree",
+        "region": "ANY"
+    },
+    {
         "_id": "686cd8bb9d079f48dbbdfecb",
         "name": "Metal Rocks",
         "region": "ES"
+    },
+    {
+        "_id": "https://s.emisoras.tv:8081/metrotv/index.m3u8",
+        "name": "Metro TV",
+        "region": "XX"
     },
     {
         "_id": "https://5ca3e84a76d30.streamlock.net:443/mexiquense/videomexiquense/playlist.m3u8?PlaylistM3UCL",
@@ -6465,6 +6815,11 @@
         "region": "LA"
     },
     {
+        "_id": "699763787cfe0ffadadd106f",
+        "name": "Mi Gorda Bella",
+        "region": "ANY"
+    },
+    {
         "_id": "https://59ec5453559f0.streamlock.net/Latino/smil:VIVALIVE/playlist.m3u8",
         "name": "Miami TV Latino",
         "region": "XX"
@@ -6475,11 +6830,6 @@
         "region": "XX"
     },
     {
-        "_id": "https://5f1af61612fb5.streamlock.net/canal6mich2/videocanal6mich2/chunklist_w119129650.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Ni8xNy8yMDIzIDE6MjA6MzUgUE0maGFzaF92YWx1ZT1pLyttRnh1STUrS1gwNFdWZnFnbGRnPT0mdmFsaWRtaW51dGVzPTEwJmlkPQ%3D%3D",
-        "name": "MIC: Canal 6",
-        "region": "XX"
-    },
-    {
         "_id": "https://5ca3e84a76d30.streamlock.net/cbtv/videocbtv/chunklist_w233916547.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Ni8xNy8yMDIzIDE6MTY6MTYgUE0maGFzaF92YWx1ZT1TRG9tVW16WXcxdldkdkQ5N3VwdjlnPT0mdmFsaWRtaW51dGVzPTEwJmlkPQ%3D%3D",
         "name": "MIC: CBTV Michoacan",
         "region": "XX"
@@ -6487,6 +6837,11 @@
     {
         "_id": "https://5ca3e84a76d30.streamlock.net/canal6mich/videocanal6mich/playlist.m3u8",
         "name": "MIC: Media Group Radio",
+        "region": "XX"
+    },
+    {
+        "_id": "https://streaming.telecablecentral.com.do/live/MicroHD/playlist.m3u8",
+        "name": "Microvision 10",
         "region": "XX"
     },
     {
@@ -6515,6 +6870,11 @@
         "region": "LA"
     },
     {
+        "_id": "https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8",
+        "name": "Misiones Cuatro",
+        "region": "XX"
+    },
+    {
         "_id": "5f77977bd924d80007eee60c",
         "name": "Mission Impossible",
         "region": "US"
@@ -6530,24 +6890,19 @@
         "region": "IT"
     },
     {
-        "_id": "639b4eb4da3fda0008036f6e",
-        "name": "Mission Impossible",
-        "region": "ANY"
-    },
-    {
         "_id": "65e23f340d4561000821540d",
         "name": "Mister Rogers' Neighborhood",
         "region": "US"
     },
     {
-        "_id": "5dcde2f53449c50009b2b4dc",
-        "name": "Misterios",
-        "region": "LA"
-    },
-    {
         "_id": "5fac52f142044f00078e2a51",
         "name": "Mistérios",
         "region": "BR"
+    },
+    {
+        "_id": "5dcde2f53449c50009b2b4dc",
+        "name": "Misterios",
+        "region": "LA"
     },
     {
         "_id": "5f230e416b68ff00075b0139",
@@ -6580,17 +6935,12 @@
         "region": "GB"
     },
     {
-        "_id": "643814ef479f6400086ff043",
-        "name": "Mit plastikmareridt",
-        "region": "ANY"
-    },
-    {
         "_id": "5e66968a70f34c0007d050be",
         "name": "MLB",
         "region": "US"
     },
     {
-        "_id": "6578878132c1b300089aa005",
+        "_id": "6578812b12d5ee000884c5c6",
         "name": "Modern Marvels",
         "region": "ANY"
     },
@@ -6650,11 +7000,6 @@
         "region": "XX"
     },
     {
-        "_id": "68ac533ff7d7f0a9b9d21eff",
-        "name": "Moottorit",
-        "region": "ANY"
-    },
-    {
         "_id": "63eba189c111bc0008ff59c5",
         "name": "Moranguinho",
         "region": "BR"
@@ -6685,6 +7030,11 @@
         "region": "US"
     },
     {
+        "_id": "642ad2127ef83900085f8910",
+        "name": "Mork vom Ork",
+        "region": "ANY"
+    },
+    {
         "_id": "6081648340382e0007f73d45",
         "name": "Most Haunted",
         "region": "GB"
@@ -6710,7 +7060,7 @@
         "region": "ES"
     },
     {
-        "_id": "68ac52b05190a45dc990ee39",
+        "_id": "68ac51dede4a734954b5a67a",
         "name": "Motor",
         "region": "ANY"
     },
@@ -6723,11 +7073,6 @@
         "_id": "5f3d26ac23a7c800073f128a",
         "name": "Motor+",
         "region": "GB"
-    },
-    {
-        "_id": "615c1e5ce3039400070a0547",
-        "name": "MOVIEDOME",
-        "region": "ANY"
     },
     {
         "_id": "5ad8d3a31b95267e225e4e09",
@@ -6745,14 +7090,14 @@
         "region": "US"
     },
     {
-        "_id": "6a4436f8e7884b99f287c7b9",
-        "name": "MovieSphere by Lionsgate",
-        "region": "LA"
-    },
-    {
         "_id": "6a281c0302b6c1c00a1fe570",
         "name": "MovieSphere by Lionsgate",
         "region": "BR"
+    },
+    {
+        "_id": "6a4436f8e7884b99f287c7b9",
+        "name": "MovieSphere by Lionsgate",
+        "region": "LA"
     },
     {
         "_id": "6a4399d27d65ad4fa68a8806",
@@ -6800,9 +7145,9 @@
         "region": "US"
     },
     {
-        "_id": "6047fabfce6e8e00070bcc9f",
+        "_id": "6047fbdbbb776a0007e7f2ff",
         "name": "MTV Biggest Pop",
-        "region": "LA"
+        "region": "BR"
     },
     {
         "_id": "65410176770cf1000866bf31",
@@ -6810,14 +7155,14 @@
         "region": "ANY"
     },
     {
-        "_id": "625461ef01f27a0007976ad1",
+        "_id": "626c2a3502d84a0007cec817",
         "name": "MTV Catfish",
-        "region": "LA"
+        "region": "BR"
     },
     {
-        "_id": "66a11a21a79dea0008aa90ca",
-        "name": "MTV Classic",
-        "region": "LA"
+        "_id": "64c11d0f060e830008ed3eee",
+        "name": "MTV Caught in the Act",
+        "region": "ANY"
     },
     {
         "_id": "66a01dcb8561260008b0a41d",
@@ -6825,9 +7170,9 @@
         "region": "BR"
     },
     {
-        "_id": "5f92b56a367e170007cd43f4",
-        "name": "MTV CLASSICS",
-        "region": "ANY"
+        "_id": "66a11a21a79dea0008aa90ca",
+        "name": "MTV Classic",
+        "region": "LA"
     },
     {
         "_id": "61a528267e1b8b0007357920",
@@ -6845,14 +7190,19 @@
         "region": "ES"
     },
     {
-        "_id": "64510d3ad3fdde00080951f2",
-        "name": "MTV Drag",
-        "region": "LA"
+        "_id": "64f8a0c230ab3300084369b8",
+        "name": "MTV Dating",
+        "region": "ANY"
     },
     {
         "_id": "645111f1d8436e00081bb2bd",
         "name": "MTV Drag",
         "region": "BR"
+    },
+    {
+        "_id": "64510d3ad3fdde00080951f2",
+        "name": "MTV Drag",
+        "region": "LA"
     },
     {
         "_id": "5f98537a5a4341000733aefe",
@@ -6880,19 +7230,14 @@
         "region": "LA"
     },
     {
-        "_id": "6851b909954170e0128bc71d",
+        "_id": "6851bb3426beced4f2f67ee6",
         "name": "MTV Ink Master",
-        "region": "LA"
+        "region": "BR"
     },
     {
         "_id": "600169ec77e6f70008fa9cf0",
         "name": "MTV Ink Master",
         "region": "ES"
-    },
-    {
-        "_id": "68b9b0dbf9cf3d7cb9f56d88",
-        "name": "MTV Jersey Shore",
-        "region": "ANY"
     },
     {
         "_id": "62ac3d7dc23b400008ae5b5a",
@@ -6915,11 +7260,6 @@
         "region": "US"
     },
     {
-        "_id": "5fab088b3279760007d4e4fd",
-        "name": "MTV Pluto TV",
-        "region": "LA"
-    },
-    {
         "_id": "624edee2d6394a0007efcac4",
         "name": "MTV Pluto TV",
         "region": "GB"
@@ -6930,8 +7270,8 @@
         "region": "BR"
     },
     {
-        "_id": "5de91b7ea86ee60009d89e75",
-        "name": "MTV Reality",
+        "_id": "5fab088b3279760007d4e4fd",
+        "name": "MTV Pluto TV",
         "region": "LA"
     },
     {
@@ -6945,8 +7285,23 @@
         "region": "ES"
     },
     {
+        "_id": "5de91b7ea86ee60009d89e75",
+        "name": "MTV Reality",
+        "region": "LA"
+    },
+    {
+        "_id": "64f89fcfd661bb00081ba45c",
+        "name": "MTV Reality",
+        "region": "ANY"
+    },
+    {
         "_id": "6493f52d157176000850b951",
         "name": "MTV Retro",
+        "region": "AU"
+    },
+    {
+        "_id": "648af4e1090e3e000855d1ea",
+        "name": "MTV Ridiculousness",
         "region": "AU"
     },
     {
@@ -6955,19 +7310,14 @@
         "region": "LA"
     },
     {
-        "_id": "648af4e1090e3e000855d1ea",
-        "name": "MTV Ridiculousness",
-        "region": "AU"
+        "_id": "66a01e07d2d50d0008100d6a",
+        "name": "MTV Rocks",
+        "region": "BR"
     },
     {
         "_id": "66a01b52a4ee27000808ea36",
         "name": "MTV Rocks",
         "region": "LA"
-    },
-    {
-        "_id": "66a01e07d2d50d0008100d6a",
-        "name": "MTV Rocks",
-        "region": "BR"
     },
     {
         "_id": "625463563b8ddc0007134aeb",
@@ -6980,9 +7330,9 @@
         "region": "US"
     },
     {
-        "_id": "620fd9f4afb9a80007a9c6d5",
+        "_id": "604f81a49ef73300070e554f",
         "name": "MTV Teen Mom",
-        "region": "LA"
+        "region": "ES"
     },
     {
         "_id": "648055c64f5ba5000885e335",
@@ -6993,6 +7343,16 @@
         "_id": "63eb9495a8b227000841bf64",
         "name": "MTV Vergüenza ajena",
         "region": "ES"
+    },
+    {
+        "_id": "http://168.196.127.137:6001/play/a08n/index.m3u8",
+        "name": "MultiPremier",
+        "region": "XX"
+    },
+    {
+        "_id": "https://video.ipstream.cl:3710/hybrid/play.m3u8",
+        "name": "Mundos Lacustres TV",
+        "region": "XX"
     },
     {
         "_id": "6549337183595c000815ad05",
@@ -7060,9 +7420,19 @@
         "region": "GB"
     },
     {
+        "_id": "https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8",
+        "name": "MyTime Movie Network",
+        "region": "XX"
+    },
+    {
         "_id": "5f7274806621ff00072651ff",
         "name": "Narcos",
         "region": "US"
+    },
+    {
+        "_id": "6abab34190639e3b198384da",
+        "name": "Narcos",
+        "region": "ANY"
     },
     {
         "_id": "5da0c85bd2c9c10009370984",
@@ -7070,24 +7440,24 @@
         "region": "US"
     },
     {
-        "_id": "5ee92e72fb286e0007285fec",
-        "name": "Naruto",
-        "region": "LA"
-    },
-    {
         "_id": "5f6df5a173d7340007c559f7",
         "name": "Naruto",
         "region": "BR"
     },
     {
-        "_id": "64c92fea3c3344000869e8a9",
-        "name": "Naruto Shippuden",
+        "_id": "5ee92e72fb286e0007285fec",
+        "name": "Naruto",
         "region": "LA"
     },
     {
         "_id": "64c92f965580090008084968",
         "name": "Naruto Shippuden",
         "region": "BR"
+    },
+    {
+        "_id": "64c92fea3c3344000869e8a9",
+        "name": "Naruto Shippuden",
+        "region": "LA"
     },
     {
         "_id": "https://ntv2.akamaized.net/hls/live/2013923/NASA-NTV2-HLS/master.m3u8",
@@ -7098,11 +7468,6 @@
         "_id": "6675c742ca74680008566b88",
         "name": "Nash Bridges",
         "region": "US"
-    },
-    {
-        "_id": "666021cccb3ea10008406866",
-        "name": "Nash Bridges",
-        "region": "ANY"
     },
     {
         "_id": "http://181.78.8.199:8000/play/a093/index.m3u8",
@@ -7120,8 +7485,18 @@
         "region": "XX"
     },
     {
+        "_id": "69aff3c83fdda1bffddc54db",
+        "name": "Nathan For You: Real, Uncut & Cringy",
+        "region": "ANY"
+    },
+    {
         "_id": "http://138.121.15.230:9002/NAT-GEO/index.m3u8",
         "name": "National Geographic",
+        "region": "XX"
+    },
+    {
+        "_id": "https://7.innovatestream.pe:19360/nativatv/nativatv.m3u8",
+        "name": "Nativa TV Satipo",
         "region": "XX"
     },
     {
@@ -7130,14 +7505,14 @@
         "region": "IT"
     },
     {
-        "_id": "5dd85eac039bba0009e86d1d",
-        "name": "Naturaleza",
-        "region": "LA"
-    },
-    {
         "_id": "https://jmp2.uk/stvp-ES1600003FF",
         "name": "Naturaleza",
         "region": "XX"
+    },
+    {
+        "_id": "5dd85eac039bba0009e86d1d",
+        "name": "Naturaleza",
+        "region": "LA"
     },
     {
         "_id": "60dd6b1da79e4d0007309455",
@@ -7160,14 +7535,14 @@
         "region": "IT"
     },
     {
-        "_id": "681ba2729624e6275efe0044",
-        "name": "NatureTime",
-        "region": "LA"
-    },
-    {
         "_id": "681ba2ad93d3d19bcab47433",
         "name": "NatureTime",
         "region": "BR"
+    },
+    {
+        "_id": "681ba2729624e6275efe0044",
+        "name": "NatureTime",
+        "region": "LA"
     },
     {
         "_id": "5f1213ba0ecebc00070e170f",
@@ -7245,11 +7620,6 @@
         "region": "ANY"
     },
     {
-        "_id": "63eb947c4e83e70008ab877b",
-        "name": "NCIS",
-        "region": "LA"
-    },
-    {
         "_id": "63eb9fdda995710008991c54",
         "name": "NCIS",
         "region": "BR"
@@ -7260,8 +7630,33 @@
         "region": "ES"
     },
     {
+        "_id": "63eb947c4e83e70008ab877b",
+        "name": "NCIS",
+        "region": "LA"
+    },
+    {
         "_id": "62f4f5de1c100100075665ef",
         "name": "NCIS",
+        "region": "ANY"
+    },
+    {
+        "_id": "6901d952ec12c3c759fdc7cd",
+        "name": "NCIS: Det bedste med Gibbs",
+        "region": "ANY"
+    },
+    {
+        "_id": "6901d8e5a362b63a8ddd386e",
+        "name": "NCIS: Gibbsin parhaat",
+        "region": "ANY"
+    },
+    {
+        "_id": "66fbf4d3d7de140008d41f5b",
+        "name": "NCIS: Los Angeles",
+        "region": "ANY"
+    },
+    {
+        "_id": "69fca82ff6ac24413f5338fa",
+        "name": "NCIS: New Orleans",
         "region": "ANY"
     },
     {
@@ -7355,11 +7750,6 @@
         "region": "AU"
     },
     {
-        "_id": "5ddd7cb2cbb9010009b4fe32",
-        "name": "Nick Jr. Club",
-        "region": "LA"
-    },
-    {
         "_id": "5f121460b73ac6000719fbaf",
         "name": "Nick Jr. Club",
         "region": "BR"
@@ -7368,6 +7758,11 @@
         "_id": "6824ce95f09106f4b18f4114",
         "name": "Nick Jr. Club",
         "region": "BR"
+    },
+    {
+        "_id": "5ddd7cb2cbb9010009b4fe32",
+        "name": "Nick Jr. Club",
+        "region": "LA"
     },
     {
         "_id": "5ca6748a37b88b269472dad9",
@@ -7410,14 +7805,14 @@
         "region": "US"
     },
     {
-        "_id": "620ff0a01f9e8700076c6f9d",
-        "name": "Nickelodeon iCarly",
-        "region": "LA"
-    },
-    {
         "_id": "620ff46e0a576e0007dc2f89",
         "name": "Nickelodeon iCarly",
         "region": "BR"
+    },
+    {
+        "_id": "620ff0a01f9e8700076c6f9d",
+        "name": "Nickelodeon iCarly",
+        "region": "LA"
     },
     {
         "_id": "5ca673e0d0bd6c2689c94ce3",
@@ -7425,14 +7820,14 @@
         "region": "US"
     },
     {
-        "_id": "5fab09a8749b1a00077d35d2",
+        "_id": "60f5fabf0721880007cd50e3",
         "name": "Nickelodeon Teen",
-        "region": "LA"
+        "region": "BR"
     },
     {
-        "_id": "645952687cb4b100084ed52e",
+        "_id": "645951c0e94c38000802d2cb",
         "name": "Nickelodeon Toons",
-        "region": "LA"
+        "region": "BR"
     },
     {
         "_id": "http://181.78.8.199:8000/play/a0a0/index.m3u8",
@@ -7480,8 +7875,8 @@
         "region": "ES"
     },
     {
-        "_id": "6728d33f030a2c0008edf4be",
-        "name": "NonStop Kung Fu",
+        "_id": "62fb9ade112ca70007d8441d",
+        "name": "Nonstop Drama",
         "region": "ANY"
     },
     {
@@ -7500,6 +7895,11 @@
         "region": "ANY"
     },
     {
+        "_id": "http://amaru.dyndns.org:8870/0.m3u8",
+        "name": "Nortevision",
+        "region": "XX"
+    },
+    {
         "_id": "5aec96ec5126c2157123c657",
         "name": "Nosey",
         "region": "US"
@@ -7515,17 +7915,7 @@
         "region": "ANY"
     },
     {
-        "_id": "619e279d45b45d0007a8d839",
-        "name": "Nosey",
-        "region": "ANY"
-    },
-    {
         "_id": "619e1ef4f42ad90007e00a21",
-        "name": "Nosey",
-        "region": "ANY"
-    },
-    {
-        "_id": "62e93d0a80d8d10008a0181e",
         "name": "Nosey",
         "region": "ANY"
     },
@@ -7540,14 +7930,14 @@
         "region": "US"
     },
     {
-        "_id": "5dcde0cc2efd2700090b7ff4",
-        "name": "Novelas",
-        "region": "LA"
-    },
-    {
         "_id": "5f512365abe1f50007d3ff56",
         "name": "Novelas",
         "region": "BR"
+    },
+    {
+        "_id": "5dcde0cc2efd2700090b7ff4",
+        "name": "Novelas",
+        "region": "LA"
     },
     {
         "_id": "6474a7958e3c0a0008b97cae",
@@ -7563,6 +7953,11 @@
         "_id": "6474a86917f5e100089a0c1c",
         "name": "Novelas de Venezuela",
         "region": "LA"
+    },
+    {
+        "_id": "http://138.59.177.78:9999/play/a0gg/index.m3u8",
+        "name": "Novelisima",
+        "region": "XX"
     },
     {
         "_id": "6a281d2bd1e6d3ba6b553c7c",
@@ -7600,6 +7995,21 @@
         "region": "XX"
     },
     {
+        "_id": "https://stream1.bitred.cl/ntn24/index.m3u8",
+        "name": "NTN24",
+        "region": "XX"
+    },
+    {
+        "_id": "https://live.tvcontrolcp.com:1936/tvnitelevision/tvnitelevision/playlist.m3u8",
+        "name": "Nuestra Imagen TV",
+        "region": "XX"
+    },
+    {
+        "_id": "http://170.238.200.199/nuestra-tele/index.m3u8",
+        "name": "Nuestra Tele Internacional",
+        "region": "XX"
+    },
+    {
         "_id": "http://181.78.8.199:8000/play/a0a8/index.m3u8",
         "name": "NUESTRATELE",
         "region": "XX"
@@ -7618,6 +8028,11 @@
         "_id": "67f960c5441853fe50e7afc1",
         "name": "Numbers",
         "region": "BR"
+    },
+    {
+        "_id": "62bebb3a67307900077a7f9d",
+        "name": "Numbers",
+        "region": "ANY"
     },
     {
         "_id": "67f960680072d6b187a0682e",
@@ -7695,11 +8110,6 @@
         "region": "US"
     },
     {
-        "_id": "5ff4b9ccf938f8000779eb99",
-        "name": "One Piece",
-        "region": "LA"
-    },
-    {
         "_id": "69affcad8940750a23a7231a",
         "name": "One Piece",
         "region": "IT"
@@ -7715,9 +8125,9 @@
         "region": "ES"
     },
     {
-        "_id": "https://mediagruptv.stream:8081/opinionsur/index.m3u8",
-        "name": "Opinion Sur Cine | Chile",
-        "region": "XX"
+        "_id": "5ff4b9ccf938f8000779eb99",
+        "name": "One Piece",
+        "region": "LA"
     },
     {
         "_id": "https://cnn.hostlagarto.com/orbittv/tracks-v1a1/mono.m3u8",
@@ -7740,6 +8150,11 @@
         "region": "BR"
     },
     {
+        "_id": "6368e15a51e9560007c592ed",
+        "name": "OUTflix Proud",
+        "region": "ANY"
+    },
+    {
         "_id": "654930a8346f420008d3b0b8",
         "name": "Oxygen True Crime Archives",
         "region": "US"
@@ -7748,11 +8163,6 @@
         "_id": "683f67fde5f82715941c047b",
         "name": "P+ VLL",
         "region": "US"
-    },
-    {
-        "_id": "65649791954b020008d09565",
-        "name": "På Tur",
-        "region": "ANY"
     },
     {
         "_id": "https://jmp2.uk/stvp-USBA300034DB",
@@ -7775,6 +8185,16 @@
         "region": "LA"
     },
     {
+        "_id": "https://streamunoapp.com:3255/live/palmartvlive.m3u8",
+        "name": "Palmar TV",
+        "region": "XX"
+    },
+    {
+        "_id": "http://45.171.108.253:8888/PANAMERICANA/index.m3u8",
+        "name": "Panamericana TV",
+        "region": "XX"
+    },
+    {
         "_id": "http://181.78.8.199:8000/play/a0bt/index.m3u8",
         "name": "Panico",
         "region": "XX"
@@ -7785,12 +8205,7 @@
         "region": "ES"
     },
     {
-        "_id": "629e095e511d4b00070c9f44",
-        "name": "Paradise",
-        "region": "ANY"
-    },
-    {
-        "_id": "61c18e1e0cd4cc00076bc4b3",
+        "_id": "61c1db901346480007b7c345",
         "name": "Paradise Hotel",
         "region": "ANY"
     },
@@ -7865,12 +8280,12 @@
         "region": "GB"
     },
     {
-        "_id": "61c0b6cffb9ae40007d099fe",
-        "name": "Paw Patrol",
+        "_id": "686cfef52704ca31d85c4bf1",
+        "name": "Pastewka",
         "region": "ANY"
     },
     {
-        "_id": "642e99579b32b40009428474",
+        "_id": "61c1d759e4ee8d0007bcdb2c",
         "name": "Paw Patrol",
         "region": "ANY"
     },
@@ -7915,14 +8330,14 @@
         "region": "US"
     },
     {
+        "_id": "678f894ef5c74bff95c20a7f",
+        "name": "Pêche à haut risque",
+        "region": "ANY"
+    },
+    {
         "_id": "67802a22a5d8215f99dcee30",
         "name": "Pegadinhas - Just for Laughs",
         "region": "BR"
-    },
-    {
-        "_id": "671f4f8cdaad7f00086c4371",
-        "name": "Pejs",
-        "region": "ANY"
     },
     {
         "_id": "5e98b0447665f200078caded",
@@ -7958,6 +8373,11 @@
         "_id": "5d14fb6c84dd37df3b4290c5",
         "name": "Peppa Pig",
         "region": "US"
+    },
+    {
+        "_id": "654a52b64d6d8f00084eae44",
+        "name": "Perhe on paras",
+        "region": "ANY"
     },
     {
         "_id": "6197086891ddd4000739941a",
@@ -8010,6 +8430,11 @@
         "region": "LA"
     },
     {
+        "_id": "https://vcp.myplaytv.com/glowtv/glowtv/playlist.m3u8",
+        "name": "Plous TV",
+        "region": "XX"
+    },
+    {
         "_id": "https://vcp.myplaytv.com/glowtv/glowtv/.m3u8",
         "name": "PlousTV",
         "region": "XX"
@@ -8030,11 +8455,6 @@
         "region": "LA"
     },
     {
-        "_id": "67f79fdb3481170e68c0bc38",
-        "name": "PodRadio på Pluto TV",
-        "region": "ANY"
-    },
-    {
         "_id": "6304f530440dc90007f514d3",
         "name": "Poirot & Miss Marple",
         "region": "ES"
@@ -8045,11 +8465,6 @@
         "region": "US"
     },
     {
-        "_id": "6870072ca9d5c45c3e9466f1",
-        "name": "Pokémon",
-        "region": "LA"
-    },
-    {
         "_id": "6683cd71a1d7ad000866ec6a",
         "name": "Pokémon",
         "region": "GB"
@@ -8058,6 +8473,11 @@
         "_id": "687007a8ee4155e89a8f6d67",
         "name": "Pokémon",
         "region": "BR"
+    },
+    {
+        "_id": "6870072ca9d5c45c3e9466f1",
+        "name": "Pokémon",
+        "region": "LA"
     },
     {
         "_id": "69e6be40fde57cd5ba562b29",
@@ -8075,8 +8495,8 @@
         "region": "BR"
     },
     {
-        "_id": "68de776ffae18f8db601d3e7",
-        "name": "Poliisit",
+        "_id": "64be64445dc166000899ce75",
+        "name": "Polizeiserien",
         "region": "ANY"
     },
     {
@@ -8085,14 +8505,14 @@
         "region": "GB"
     },
     {
-        "_id": "677d93afe650a700081e5f18",
-        "name": "Popeye",
-        "region": "LA"
-    },
-    {
         "_id": "677d93f37bffa600080795e7",
         "name": "Popeye",
         "region": "BR"
+    },
+    {
+        "_id": "677d93afe650a700081e5f18",
+        "name": "Popeye",
+        "region": "LA"
     },
     {
         "_id": "https://panel.tvstream.cl:1936/8040/8040/playlist.m3u8",
@@ -8123,6 +8543,11 @@
         "_id": "69fa3faab9c0f0d444e64de3",
         "name": "Pride",
         "region": "US"
+    },
+    {
+        "_id": "https://mc.servidor.stream:19360/8244/8244.m3u8",
+        "name": "Primavera 15",
+        "region": "XX"
     },
     {
         "_id": "65dded9a0d456100081417ae",
@@ -8220,11 +8645,6 @@
         "region": "XX"
     },
     {
-        "_id": "https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8",
-        "name": "Radio Conexion Web TV",
-        "region": "XX"
-    },
-    {
         "_id": "https://acceso.mediosdecostarica.com:3812/hybrid/play.m3u8",
         "name": "Radio SON TV",
         "region": "XX"
@@ -8260,6 +8680,11 @@
         "region": "US"
     },
     {
+        "_id": "638f2983dcd9100008c2374d",
+        "name": "Rawhide - Tausend Meilen Staub",
+        "region": "ANY"
+    },
+    {
         "_id": "https://video1.getstreamhosting.com:1936/8172/8172/playlist.m3u8?PlaylistM3UCL",
         "name": "RCG 1 Saltillo",
         "region": "XX"
@@ -8270,19 +8695,24 @@
         "region": "XX"
     },
     {
+        "_id": "http://181.78.14.26:4000/play/a07m/index.m3u8",
+        "name": "RCN HD2",
+        "region": "XX"
+    },
+    {
         "_id": "http://181.78.8.199:8000/play/a09l/index.m3u8",
         "name": "RCN LOCAL",
+        "region": "XX"
+    },
+    {
+        "_id": "https://rcntv-rcnmas-1-us.plex.wurl.tv/playlist.m3u8",
+        "name": "RCN Mas",
         "region": "XX"
     },
     {
         "_id": "69de4ad924a6d521f8b0a348",
         "name": "RCN Más",
         "region": "LA"
-    },
-    {
-        "_id": "https://rcntv-rcnmas-1-us.plex.wurl.tv/playlist.m3u8",
-        "name": "RCN Mas",
-        "region": "XX"
     },
     {
         "_id": "67d9b0ebc290c9499046e88f",
@@ -8298,6 +8728,11 @@
         "_id": "617b37b361e0fd0008cfd8c5",
         "name": "Reaction",
         "region": "US"
+    },
+    {
+        "_id": "https://streaming.telecablecentral.com.do/ReadyTV/ReadyHD/playlist.m3u8?PlaylistM3UCL",
+        "name": "Ready TV",
+        "region": "XX"
     },
     {
         "_id": "6549316d2c1d330008631496",
@@ -8325,19 +8760,14 @@
         "region": "US"
     },
     {
-        "_id": "5dcde197f6591d0009839e04",
-        "name": "Reality",
-        "region": "LA"
-    },
-    {
         "_id": "5bd8186d53ed2c6334ea0855",
         "name": "Reality",
         "region": "GB"
     },
     {
-        "_id": "67922858b83355184c699699",
+        "_id": "5dcde197f6591d0009839e04",
         "name": "Reality",
-        "region": "ANY"
+        "region": "LA"
     },
     {
         "_id": "65f96cd34e01740008ef1c97",
@@ -8370,11 +8800,6 @@
         "region": "BR"
     },
     {
-        "_id": "67813f893886aa863497733d",
-        "name": "Red Bull TV",
-        "region": "LA"
-    },
-    {
         "_id": "67813f3162bf016db944c9ab",
         "name": "Red Bull TV",
         "region": "BR"
@@ -8383,6 +8808,16 @@
         "_id": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
         "name": "Red Bull TV",
         "region": "XX"
+    },
+    {
+        "_id": "67813f893886aa863497733d",
+        "name": "Red Bull TV",
+        "region": "LA"
+    },
+    {
+        "_id": "5e7cb84a172a0f0007da69e4",
+        "name": "Red Bull TV",
+        "region": "ANY"
     },
     {
         "_id": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8",
@@ -8405,18 +8840,13 @@
         "region": "IT"
     },
     {
-        "_id": "699c19f48a48c63241ca5a1e",
-        "name": "Renegade",
-        "region": "ANY"
-    },
-    {
         "_id": "699c18cbf2ad90a4792fd5b8",
         "name": "Renegade",
         "region": "ANY"
     },
     {
-        "_id": "699c192688133556bd253602",
-        "name": "Renegade",
+        "_id": "65e97880332fec00085a4636",
+        "name": "Reno 911",
         "region": "ANY"
     },
     {
@@ -8435,13 +8865,13 @@
         "region": "BR"
     },
     {
-        "_id": "69a9ae4d3bd16a4ed04240d7",
-        "name": "Retro Action Movies",
-        "region": "ANY"
-    },
-    {
         "_id": "http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8",
         "name": "Retro Music Tv | Checoslovaquia",
+        "region": "XX"
+    },
+    {
+        "_id": "http://181.119.97.124:8080/play/retroplus_3/index.m3u8",
+        "name": "Retro Plus 3",
         "region": "XX"
     },
     {
@@ -8485,6 +8915,11 @@
         "region": "US"
     },
     {
+        "_id": "https://acceso.mediosdecostarica.com:3638/live/360rftvcrlive.m3u8",
+        "name": "RFTV",
+        "region": "XX"
+    },
+    {
         "_id": "6996296087742204bff43147",
         "name": "Ridiculousness",
         "region": "US"
@@ -8510,18 +8945,28 @@
         "region": "ANY"
     },
     {
-        "_id": "69e0fe11217b4abc74b0ee5d",
-        "name": "Riptide",
-        "region": "ANY"
-    },
-    {
         "_id": "682453731295f98347e92da8",
         "name": "River Monsters",
         "region": "GB"
     },
     {
+        "_id": "65367e914f123d000877d021",
+        "name": "River Monsters",
+        "region": "ANY"
+    },
+    {
         "_id": "662a271c06839f0008ccf733",
         "name": "River Monsters",
+        "region": "ANY"
+    },
+    {
+        "_id": "692ec3f475169f09b5c0a8b3",
+        "name": "Robert Prisen",
+        "region": "ANY"
+    },
+    {
+        "_id": "63a42df60cc44a0007dd47f8",
+        "name": "Robinson Ekspeditionen",
         "region": "ANY"
     },
     {
@@ -8535,11 +8980,6 @@
         "region": "US"
     },
     {
-        "_id": "5dc287ce3086a20009f5024c",
-        "name": "Romance",
-        "region": "ANY"
-    },
-    {
         "_id": "6a7cb5b545b3c0d1f72dcca8",
         "name": "Romance de Natal",
         "region": "BR"
@@ -8548,6 +8988,11 @@
         "_id": "5c45f216e909d90674242965",
         "name": "Romance+",
         "region": "GB"
+    },
+    {
+        "_id": "63a1c954d3897300079fcb12",
+        "name": "Romantik",
+        "region": "ANY"
     },
     {
         "_id": "63fe2ec4dff38e000835f786",
@@ -8600,14 +9045,14 @@
         "region": "GB"
     },
     {
-        "_id": "5ea7215005d66d0007e8128a",
-        "name": "Rugrats",
-        "region": "LA"
-    },
-    {
         "_id": "610c09219fc0430007a3fce6",
         "name": "Rugrats",
         "region": "ES"
+    },
+    {
+        "_id": "5ea7215005d66d0007e8128a",
+        "name": "Rugrats",
+        "region": "LA"
     },
     {
         "_id": "66275fd09e68c200089e0335",
@@ -8625,11 +9070,6 @@
         "region": "XX"
     },
     {
-        "_id": "62c5d80dc6de440007e033eb",
-        "name": "Runtime",
-        "region": "LA"
-    },
-    {
         "_id": "62c5d32e2c48f9000715b6e9",
         "name": "Runtime",
         "region": "BR"
@@ -8638,6 +9078,11 @@
         "_id": "6086d3f420fc8500075f8dbf",
         "name": "Runtime",
         "region": "ES"
+    },
+    {
+        "_id": "62c5d80dc6de440007e033eb",
+        "name": "Runtime",
+        "region": "LA"
     },
     {
         "_id": "https://run-ra-es.otteravision.com/run/ra_es/ra_es.m3u8",
@@ -8745,6 +9190,21 @@
         "region": "IT"
     },
     {
+        "_id": "67d983d6a1609bdb523f5f9b",
+        "name": "Sanfte Berührungen",
+        "region": "ANY"
+    },
+    {
+        "_id": "http://tiquiciatv.com:1935/stv/web/playlist.m3u8",
+        "name": "Sarapiqui TV",
+        "region": "XX"
+    },
+    {
+        "_id": "666fe4768768aa0008c31ddf",
+        "name": "Saving Hope",
+        "region": "ANY"
+    },
+    {
         "_id": "609404b0a8ec810007d8de9d",
         "name": "Scherzi e risate",
         "region": "IT"
@@ -8752,11 +9212,6 @@
     {
         "_id": "69b01641a9b840a456a11c18",
         "name": "Schlosshotel Orth",
-        "region": "ANY"
-    },
-    {
-        "_id": "69b968a58323ef2714d1aa36",
-        "name": "Schnell ermittelt",
         "region": "ANY"
     },
     {
@@ -8768,11 +9223,6 @@
         "_id": "5b4fc274694c027be6ed3eea",
         "name": "Sci-Fi",
         "region": "US"
-    },
-    {
-        "_id": "5f2817d3d7573a00080f9175",
-        "name": "Sci-Fi",
-        "region": "LA"
     },
     {
         "_id": "5dc02a44a9518600094273ac",
@@ -8790,12 +9240,12 @@
         "region": "ES"
     },
     {
-        "_id": "60ed498c4248a400077c0b9d",
+        "_id": "5f2817d3d7573a00080f9175",
         "name": "Sci-Fi",
-        "region": "ANY"
+        "region": "LA"
     },
     {
-        "_id": "61f9598588f86000078ee7d6",
+        "_id": "60ed498c4248a400077c0b9d",
         "name": "Sci-Fi",
         "region": "ANY"
     },
@@ -8820,7 +9270,17 @@
         "region": "GB"
     },
     {
+        "_id": "66c6fb43489bab0008b6f7cd",
+        "name": "Scorpion",
+        "region": "ANY"
+    },
+    {
         "_id": "63a1c959d9dd51000825d659",
+        "name": "Scorpion",
+        "region": "ANY"
+    },
+    {
+        "_id": "63a1caefc8d285000799e8af",
         "name": "Scorpion",
         "region": "ANY"
     },
@@ -8835,6 +9295,11 @@
         "region": "GB"
     },
     {
+        "_id": "688735087b2cf33d01a2d411",
+        "name": "Sea Patrol",
+        "region": "ANY"
+    },
+    {
         "_id": "64e33abb9c1e3900083eaf1e",
         "name": "Seasonal Movies",
         "region": "AU"
@@ -8843,6 +9308,11 @@
         "_id": "6ac5067030fb504db0658842",
         "name": "See It Now Studios True Crime",
         "region": "US"
+    },
+    {
+        "_id": "https://soportedvb.click:3494/live/senaldigitaltvlive.m3u8",
+        "name": "Senal Digital TV",
+        "region": "XX"
     },
     {
         "_id": "676e7b4a4bd636000819c6a7",
@@ -9145,14 +9615,14 @@
         "region": "XX"
     },
     {
-        "_id": "63a084934734f30007457b2c",
-        "name": "Smithsonian Channel Pluto TV",
-        "region": "LA"
-    },
-    {
         "_id": "6298bd10d88ef000073f16b7",
         "name": "Smithsonian Channel Pluto TV",
         "region": "BR"
+    },
+    {
+        "_id": "63a084934734f30007457b2c",
+        "name": "Smithsonian Channel Pluto TV",
+        "region": "LA"
     },
     {
         "_id": "5f21ea08007a49000762d349",
@@ -9161,11 +9631,6 @@
     },
     {
         "_id": "61fb9907b1b78d000717ed9f",
-        "name": "Smithsonian Channel Selects",
-        "region": "ANY"
-    },
-    {
-        "_id": "642e9a8bae30f40008ba61e2",
         "name": "Smithsonian Channel Selects",
         "region": "ANY"
     },
@@ -9180,7 +9645,7 @@
         "region": "IT"
     },
     {
-        "_id": "68ac55fe3efb41cd979a6877",
+        "_id": "66fd35e44ca31f0008060b77",
         "name": "Snooker 900",
         "region": "ANY"
     },
@@ -9190,8 +9655,8 @@
         "region": "BR"
     },
     {
-        "_id": "6a6a02ff1b1c90d8bf955701",
-        "name": "Soda",
+        "_id": "6ad9dde3e6621e77d3ec9527",
+        "name": "Sobreviví",
         "region": "ANY"
     },
     {
@@ -9265,11 +9730,6 @@
         "region": "GB"
     },
     {
-        "_id": "64a670f4bc3ab4000831b94e",
-        "name": "South Park",
-        "region": "AU"
-    },
-    {
         "_id": "62bc1f502b70e3000706298e",
         "name": "South Park",
         "region": "IT"
@@ -9280,9 +9740,19 @@
         "region": "ES"
     },
     {
+        "_id": "64a670f4bc3ab4000831b94e",
+        "name": "South Park",
+        "region": "AU"
+    },
+    {
         "_id": "65df4bb6332fec000845e088",
         "name": "South Park 2",
         "region": "AU"
+    },
+    {
+        "_id": "660bff5724e1d000085b7c07",
+        "name": "South Park Armageddon",
+        "region": "ANY"
     },
     {
         "_id": "63d7a8e5a9957100086bfc23",
@@ -9306,6 +9776,16 @@
     },
     {
         "_id": "65d881b1332fec000833a122",
+        "name": "South Park: Cartman Collection",
+        "region": "ANY"
+    },
+    {
+        "_id": "65d87fa0f7f0af0008b2358b",
+        "name": "South Park: Cartman Collection",
+        "region": "ANY"
+    },
+    {
+        "_id": "65d87a058145cb0008265c2e",
         "name": "South Park: Cartman Collection",
         "region": "ANY"
     },
@@ -9350,17 +9830,17 @@
         "region": "LA"
     },
     {
+        "_id": "664f0ecc41af640008e37b43",
+        "name": "South Park: Into the Stars",
+        "region": "ANY"
+    },
+    {
         "_id": "664f0eaa8ce31100088036bd",
         "name": "South Park: Into the Stars",
         "region": "ANY"
     },
     {
         "_id": "65d880cea25d5e0008315b0a",
-        "name": "South Park: Kenny Collection",
-        "region": "ANY"
-    },
-    {
-        "_id": "65d87f53ec9fda0008a5b810",
         "name": "South Park: Kenny Collection",
         "region": "ANY"
     },
@@ -9375,6 +9855,21 @@
         "region": "ANY"
     },
     {
+        "_id": "65d882394e01740008a36768",
+        "name": "South Park: Kyle Collection",
+        "region": "ANY"
+    },
+    {
+        "_id": "65d88004ec9fda0008a5b8b3",
+        "name": "South Park: Kyle Collection",
+        "region": "ANY"
+    },
+    {
+        "_id": "663115d923e24f000843b49c",
+        "name": "South Park: Welcome to Canada!",
+        "region": "ANY"
+    },
+    {
         "_id": "https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8",
         "name": "Soy Plancha TV CR",
         "region": "XX"
@@ -9383,6 +9878,11 @@
         "_id": "5dbc2f98777f2e0009934ae7",
         "name": "Space",
         "region": "GB"
+    },
+    {
+        "_id": "http://45.171.64.30:6060/play/a04n/index.m3u8",
+        "name": "Space",
+        "region": "XX"
     },
     {
         "_id": "69b1489b5828e7c242d83064",
@@ -9415,19 +9915,14 @@
         "region": "US"
     },
     {
-        "_id": "63a1a0a20847960007542b15",
-        "name": "Spin City",
-        "region": "ANY"
-    },
-    {
-        "_id": "63e3b25bc111bc0008ef4b94",
-        "name": "Spin City",
-        "region": "ANY"
-    },
-    {
         "_id": "6093f9281db477000759fce0",
         "name": "SpongeBob",
         "region": "IT"
+    },
+    {
+        "_id": "5d00e8adaab96b5635b2a005",
+        "name": "SpongeBob Schwammkopf",
+        "region": "ANY"
     },
     {
         "_id": "65bcf669ec452d00088e6459",
@@ -9438,6 +9933,11 @@
         "_id": "608030eff4b6f70007e1684c",
         "name": "Sport",
         "region": "IT"
+    },
+    {
+        "_id": "6357f33cb51d2d00077927c6",
+        "name": "Sport",
+        "region": "ANY"
     },
     {
         "_id": "5d7677fa2ec536ce1d587eeb",
@@ -9470,9 +9970,19 @@
         "region": "US"
     },
     {
+        "_id": "http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8",
+        "name": "Star Channel",
+        "region": "XX"
+    },
+    {
         "_id": "5efbd39f8c4ce900075d7698",
         "name": "Star Trek",
         "region": "US"
+    },
+    {
+        "_id": "5f99ac4fded33000078f29ab",
+        "name": "Star Trek",
+        "region": "BR"
     },
     {
         "_id": "5ec5761aabe4690007f6e047",
@@ -9480,9 +9990,9 @@
         "region": "LA"
     },
     {
-        "_id": "5f99ac4fded33000078f29ab",
+        "_id": "6152ee71bf99590007893a11",
         "name": "Star Trek",
-        "region": "BR"
+        "region": "ANY"
     },
     {
         "_id": "61c18c7610d254000727eeb0",
@@ -9495,23 +10005,13 @@
         "region": "ANY"
     },
     {
-        "_id": "61c1979dfa307000070bbe4d",
-        "name": "Star Trek",
-        "region": "ANY"
-    },
-    {
         "_id": "6049295e7dcef800073c2499",
         "name": "Star Trek en español",
         "region": "US"
     },
     {
-        "_id": "6400c281dff38e00083f59da",
+        "_id": "6400c228498393000878a9b7",
         "name": "Star Trek Movies",
-        "region": "ANY"
-    },
-    {
-        "_id": "69492467ae33e24d916e56cf",
-        "name": "Star Trek: Animation",
         "region": "ANY"
     },
     {
@@ -9535,19 +10035,9 @@
         "region": "ANY"
     },
     {
-        "_id": "6a43d781500fdfdb6975e97c",
-        "name": "Star Trek: Discovery",
-        "region": "ANY"
-    },
-    {
         "_id": "695c32671ca20bb8ca7fd8f7",
         "name": "Star Trek: Enterprise",
         "region": "US"
-    },
-    {
-        "_id": "6a427428fa7175aa6984df25",
-        "name": "Star Trek: Enterprise",
-        "region": "ANY"
     },
     {
         "_id": "6a427cd153ad8a71107749cc",
@@ -9555,18 +10045,13 @@
         "region": "ANY"
     },
     {
+        "_id": "689221db83c26b27fdabe995",
+        "name": "Star Trek: Fanfavoritter",
+        "region": "ANY"
+    },
+    {
         "_id": "6892216f34111ea8d9789b2d",
         "name": "Star Trek: fanien suosikit",
-        "region": "ANY"
-    },
-    {
-        "_id": "6a427c9b539f6cfa9ccaa4e8",
-        "name": "Star Trek: Fansens favoriter",
-        "region": "ANY"
-    },
-    {
-        "_id": "6a4276e88060635bbcf01714",
-        "name": "Star Trek: The Animated Series",
         "region": "ANY"
     },
     {
@@ -9615,11 +10100,6 @@
         "region": "ANY"
     },
     {
-        "_id": "693adecd09b38429bd5e651a",
-        "name": "Star Trek: The Original Series",
-        "region": "ANY"
-    },
-    {
         "_id": "634dacf51d90320007fcd5fa",
         "name": "Star Trek: Voyager",
         "region": "US"
@@ -9640,7 +10120,7 @@
         "region": "ANY"
     },
     {
-        "_id": "6a427247cdc5ae2dd1174b50",
+        "_id": "6a4b84a439c0e50c685e882c",
         "name": "Star Trek: Voyager",
         "region": "ANY"
     },
@@ -9657,6 +10137,11 @@
     {
         "_id": "693bf37b75432d022c85ef01",
         "name": "Stargate",
+        "region": "ANY"
+    },
+    {
+        "_id": "663a176ecb3ea10008edacf9",
+        "name": "Stimulierende Dokus",
         "region": "ANY"
     },
     {
@@ -9725,6 +10210,11 @@
         "region": "IT"
     },
     {
+        "_id": "http://187.102.210.46/universo/index.m3u8",
+        "name": "Studio Universal Latin America Brazil",
+        "region": "XX"
+    },
+    {
         "_id": "http://181.78.8.199:8000/play/a0cf/index.m3u8",
         "name": "Studiouniversal",
         "region": "XX"
@@ -9733,6 +10223,16 @@
         "_id": "66d9a98961dbf00008efb5fc",
         "name": "Sulle tracce del crimine",
         "region": "IT"
+    },
+    {
+        "_id": "http://168.196.127.137:6001/play/a06p/index.m3u8",
+        "name": "Sun Channel",
+        "region": "XX"
+    },
+    {
+        "_id": "http://191.102.39.254:5000/live/5up3r5/playlist.m3u8",
+        "name": "Super Cable",
+        "region": "XX"
     },
     {
         "_id": "63988c2750108d00072e2686",
@@ -9790,8 +10290,8 @@
         "region": "XX"
     },
     {
-        "_id": "6054a9f4bc8a5f000771504c",
-        "name": "Takeshi's Castle",
+        "_id": "671b4a7a529ac9000818cd55",
+        "name": "Takkatuli",
         "region": "ANY"
     },
     {
@@ -9805,17 +10305,7 @@
         "region": "ANY"
     },
     {
-        "_id": "63c95451d3485c0007734f55",
-        "name": "Tareq Taylor's Nordic Cookery",
-        "region": "ANY"
-    },
-    {
         "_id": "63c96203636b7e0007d35090",
-        "name": "Tareq Taylor's Nordic Cookery",
-        "region": "ANY"
-    },
-    {
-        "_id": "661d21a9c8311c0008d94121",
         "name": "Tareq Taylor's Nordic Cookery",
         "region": "ANY"
     },
@@ -9830,14 +10320,14 @@
         "region": "BR"
     },
     {
-        "_id": "5f998c1fc54853000797bacd",
-        "name": "Tastemade Food",
-        "region": "LA"
-    },
-    {
         "_id": "5fd1419a3b4f4b000773ba85",
         "name": "Tastemade Food",
         "region": "BR"
+    },
+    {
+        "_id": "5f998c1fc54853000797bacd",
+        "name": "Tastemade Food",
+        "region": "LA"
     },
     {
         "_id": "68b88712e777774982269ce9",
@@ -9872,6 +10362,16 @@
     {
         "_id": "http://181.78.8.199:8000/play/a0du/index.m3u8",
         "name": "TCM",
+        "region": "XX"
+    },
+    {
+        "_id": "http://45.171.64.30:6060/play/a014/index.m3u8",
+        "name": "TCM Latin America South",
+        "region": "XX"
+    },
+    {
+        "_id": "https://cloudvideo.servers10.com:8081/8230/index.m3u8",
+        "name": "TDtv",
         "region": "XX"
     },
     {
@@ -9915,6 +10415,21 @@
         "region": "ANY"
     },
     {
+        "_id": "http://45.171.108.253:8888/TELEANTILLAS/index.m3u8",
+        "name": "Tele Antillas",
+        "region": "XX"
+    },
+    {
+        "_id": "http://tv.teleunotv.cr:1935/TVUNO/TVUNO/playlist.m3u8",
+        "name": "Tele Uno",
+        "region": "XX"
+    },
+    {
+        "_id": "http://tv.teleunotv.cr:1935/TVUNO/TVUNO/chunklist_w327295551.m3u8",
+        "name": "TELE UNO HD",
+        "region": "XX"
+    },
+    {
         "_id": "https://5ca3e84a76d30.streamlock.net/teleyucatan/videoteleyucatan/playlist.m3u8",
         "name": "Tele Yucatan",
         "region": "XX"
@@ -9930,9 +10445,29 @@
         "region": "XX"
     },
     {
+        "_id": "https://live.obslivestream.com/telecolormux/tracks-v1a1/mono.m3u8",
+        "name": "Telecolor",
+        "region": "XX"
+    },
+    {
+        "_id": "https://live.obslivestream.com/telecolormux/index.m3u8",
+        "name": "Telecolor Yurimaguas",
+        "region": "XX"
+    },
+    {
+        "_id": "65251c3a9c7aeb00083741c9",
+        "name": "Téléfilms de Noël by Pluto TV",
+        "region": "ANY"
+    },
+    {
         "_id": "63d2c140c111bc0008cb890b",
         "name": "TeleFórmula",
         "region": "LA"
+    },
+    {
+        "_id": "https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8",
+        "name": "Telefuturo",
+        "region": "XX"
     },
     {
         "_id": "http://181.78.8.199:8000/play/a0g7/index.m3u8",
@@ -9972,7 +10507,7 @@
     {
         "_id": "65791199dfed030008d031d3",
         "name": "Telemundo Noticias Noreste",
-        "region": "US"
+        "region": "ANY"
     },
     {
         "_id": "657910d9b228b700084620c1",
@@ -10020,6 +10555,11 @@
         "region": "ES"
     },
     {
+        "_id": "http://138.121.15.230:9002/TELEPACIFICO/index.m3u8",
+        "name": "Telepacifico",
+        "region": "XX"
+    },
+    {
         "_id": "https://k20.usastreams.com:8081/telered/index.m3u8",
         "name": "Telered | Costa Rica",
         "region": "XX"
@@ -10050,8 +10590,18 @@
         "region": "GB"
     },
     {
+        "_id": "http://tv.teleunotv.cr:1935/TVUNO/TVUNO/chunklist_w1960667504.m3u8",
+        "name": "Teleuno | HD | San Ramón",
+        "region": "XX"
+    },
+    {
         "_id": "http://181.78.8.199:8000/play/a09j/index.m3u8",
         "name": "TELEVEN",
+        "region": "XX"
+    },
+    {
+        "_id": "https://soportedvb.click:3413/live/televerlive.m3u8",
+        "name": "Telever",
         "region": "XX"
     },
     {
@@ -10080,14 +10630,19 @@
         "region": "BR"
     },
     {
+        "_id": "6a2aa7a75d996facea208f2d",
+        "name": "Temptation Island",
+        "region": "ANY"
+    },
+    {
+        "_id": "6ac3600dde3a888e5ac2a5fe",
+        "name": "Temptation Island USA",
+        "region": "ANY"
+    },
+    {
         "_id": "6627621d56fc840008e47c90",
         "name": "Tennis Channel",
         "region": "GB"
-    },
-    {
-        "_id": "6a43ab7bfd93e35b5dadb67e",
-        "name": "Tennis Channel",
-        "region": "ANY"
     },
     {
         "_id": "https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist/amg01935-amg01935c1-amgplt0165/playlist.m3u8?ads_amagi_channel_id=985&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakuten.tv&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB17&ads_content_genre=sports&ads_content_livestream=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_gam_correlator=&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=&ads_inv_partner_domain=rakuten.tv&ads_ip=149.102.236.246&ads_market=es&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_prodq=1&ads_rating=0&ads_rtv_content_id=7182&ads_rtv_content_language=en&ads_rtvid=271859&ads_streaming_id=ff9732d3-41a4-46aa-8d23-37501144dae0&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor",
@@ -10145,7 +10700,7 @@
         "region": "GB"
     },
     {
-        "_id": "6a7d831bf2eaa892476fa292",
+        "_id": "6a7d806bff94431f8b3112c3",
         "name": "That's 90s00s",
         "region": "ANY"
     },
@@ -10160,12 +10715,7 @@
         "region": "GB"
     },
     {
-        "_id": "69afecd4686531d5faac86e2",
-        "name": "The 4400",
-        "region": "ANY"
-    },
-    {
-        "_id": "69afec3af59c873b7b874520",
+        "_id": "69afeca6ac36b147e7ef33a7",
         "name": "The 4400",
         "region": "ANY"
     },
@@ -10195,6 +10745,11 @@
         "region": "IT"
     },
     {
+        "_id": "6565fefdc917a50008485cc6",
+        "name": "The Beverly Hillbillies",
+        "region": "ANY"
+    },
+    {
         "_id": "677fb08f5b68381e2dbfd5af",
         "name": "The Bionic Woman",
         "region": "GB"
@@ -10203,16 +10758,6 @@
         "_id": "5f36d726234ce10007784f2a",
         "name": "The Bob Ross Channel",
         "region": "US"
-    },
-    {
-        "_id": "6a329b878aa69b1cc8c5d1b6",
-        "name": "The Bob Ross Channel",
-        "region": "ANY"
-    },
-    {
-        "_id": "6a329beb8036fe474a3f3e42",
-        "name": "The Bob Ross Channel",
-        "region": "ANY"
     },
     {
         "_id": "68e40b54cba140ddfe5fb3b5",
@@ -10230,7 +10775,12 @@
         "region": "AU"
     },
     {
-        "_id": "65c0973311ced7000808d255",
+        "_id": "65c0978360eb870008bc9d5b",
+        "name": "The Daily Show",
+        "region": "ANY"
+    },
+    {
+        "_id": "65c096d23ba51e0008305a75",
         "name": "The Daily Show",
         "region": "ANY"
     },
@@ -10243,11 +10793,6 @@
         "_id": "5d486acc34ceb37d3c458a64",
         "name": "The First",
         "region": "US"
-    },
-    {
-        "_id": "6ad9003ec7dcaeb9825ded70",
-        "name": "The First 48",
-        "region": "ANY"
     },
     {
         "_id": "6a5e2f0b7ac97ec200c8ab02",
@@ -10275,12 +10820,27 @@
         "region": "ANY"
     },
     {
+        "_id": "66166ce7aec96800080f6bd3",
+        "name": "The Graham Norton Show",
+        "region": "ANY"
+    },
+    {
         "_id": "66fabb00d8eb45000862415c",
         "name": "The Great Christmas Light Fight presented by Places & Spaces",
         "region": "ANY"
     },
     {
         "_id": "61c08d7c73bdb800070eef0a",
+        "name": "The Hills",
+        "region": "ANY"
+    },
+    {
+        "_id": "61c1d56f28e94c0007827bdb",
+        "name": "The Hills",
+        "region": "ANY"
+    },
+    {
+        "_id": "61c09039ebd75200072587f9",
         "name": "The Hills",
         "region": "ANY"
     },
@@ -10315,6 +10875,11 @@
         "region": "LA"
     },
     {
+        "_id": "693ae51f75432d022c7ff628",
+        "name": "The L Word",
+        "region": "ANY"
+    },
+    {
         "_id": "693ae48864476d678e9b6235",
         "name": "The L Word",
         "region": "ANY"
@@ -10322,11 +10887,6 @@
     {
         "_id": "68d2759a59fd82da3226492d",
         "name": "The L Word – Wenn Frauen lieben",
-        "region": "ANY"
-    },
-    {
-        "_id": "6989b64839dd847194cadcd7",
-        "name": "The Librarians",
         "region": "ANY"
     },
     {
@@ -10343,16 +10903,6 @@
         "_id": "67c62ac2095aea2ec805eb34",
         "name": "The Martha Stewart Channel",
         "region": "US"
-    },
-    {
-        "_id": "69afef233bd16a4ed07108e9",
-        "name": "The Millers",
-        "region": "ANY"
-    },
-    {
-        "_id": "69afeefa0a7f2095e768401c",
-        "name": "The Millers",
-        "region": "ANY"
     },
     {
         "_id": "6aa9606aaf45eb18db1928c4",
@@ -10385,14 +10935,19 @@
         "region": "US"
     },
     {
+        "_id": "5e393d5c696b3b0009775c8b",
+        "name": "The New Detectives",
+        "region": "GB"
+    },
+    {
         "_id": "5ea71d48af1d0b0007d837f4",
         "name": "The New Detectives",
         "region": "LA"
     },
     {
-        "_id": "5e393d5c696b3b0009775c8b",
+        "_id": "6181511c1e13690007b143c2",
         "name": "The New Detectives",
-        "region": "GB"
+        "region": "ANY"
     },
     {
         "_id": "618147d2a814250007b42916",
@@ -10403,11 +10958,6 @@
         "_id": "66f2ba358131f10008c427bc",
         "name": "The Only Way is Essex",
         "region": "AU"
-    },
-    {
-        "_id": "68ad90673efb41cd97c95825",
-        "name": "The Outer Limits",
-        "region": "ANY"
     },
     {
         "_id": "5bb1ad55268cae539bcedb08",
@@ -10465,19 +11015,29 @@
         "region": "US"
     },
     {
+        "_id": "6512d6c92ce8e40008bd5c81",
+        "name": "The Twilight Zone",
+        "region": "ANY"
+    },
+    {
+        "_id": "6512d3a0bdcb19000799cc82",
+        "name": "The Twilight Zone",
+        "region": "ANY"
+    },
+    {
         "_id": "6512ec9f3a0d700008db4f0c",
         "name": "The Twilight Zone",
         "region": "ANY"
     },
     {
-        "_id": "678aa0b3680721c77c5035dd",
-        "name": "The Walking Dead by AMC",
-        "region": "LA"
-    },
-    {
         "_id": "678aa104680721c77c506746",
         "name": "The Walking Dead by AMC",
         "region": "BR"
+    },
+    {
+        "_id": "678aa0b3680721c77c5035dd",
+        "name": "The Walking Dead by AMC",
+        "region": "LA"
     },
     {
         "_id": "5e82bb378601b80007b4bd78",
@@ -10498,11 +11058,6 @@
         "_id": "664e640a0120f40008be4582",
         "name": "The Wild Wild West",
         "region": "US"
-    },
-    {
-        "_id": "6964bca2a6c400fd418854a2",
-        "name": "The Wild Wild West",
-        "region": "ANY"
     },
     {
         "_id": "6913e381b6bf26bb6e798c13",
@@ -10560,6 +11115,16 @@
         "region": "LA"
     },
     {
+        "_id": "69256bd7db5cc2f81d8a1a08",
+        "name": "Til julefrokost hos r8Dio",
+        "region": "ANY"
+    },
+    {
+        "_id": "61c1a05ef30f5d0007e562f3",
+        "name": "Til Middag Hos",
+        "region": "ANY"
+    },
+    {
         "_id": "679a973a97782f0008ff4bb6",
         "name": "Times Brasil | CNBC",
         "region": "BR"
@@ -10575,9 +11140,29 @@
         "region": "XX"
     },
     {
+        "_id": "http://38.134.250.110:8000/play/a00n/index.m3u8",
+        "name": "TLC Latin America",
+        "region": "XX"
+    },
+    {
         "_id": "59b722526996084038c01e1b",
         "name": "TNA Wrestling",
         "region": "US"
+    },
+    {
+        "_id": "http://152.231.29.139:8000/play/a0dc/index.m3u8",
+        "name": "TNT",
+        "region": "XX"
+    },
+    {
+        "_id": "http://45.171.64.30:6060/play/a03i/index.m3u8",
+        "name": "TNT Latin America",
+        "region": "XX"
+    },
+    {
+        "_id": "http://181.78.211.244:8005/play/a09g/index.m3u8",
+        "name": "TNT Latin America Colombia",
+        "region": "XX"
     },
     {
         "_id": "http://181.78.8.199:8000/play/a0bq/index.m3u8",
@@ -10587,6 +11172,11 @@
     {
         "_id": "http://181.78.8.199:8000/play/a09h/index.m3u8",
         "name": "TNT Novelas HD",
+        "region": "XX"
+    },
+    {
+        "_id": "http://152.231.29.139:8000/play/a02f/index.m3u8",
+        "name": "TNT Series HD",
         "region": "XX"
     },
     {
@@ -10615,14 +11205,24 @@
         "region": "BR"
     },
     {
-        "_id": "5ff608e60e2996000768c366",
-        "name": "Tokusato",
-        "region": "LA"
+        "_id": "https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8",
+        "name": "Todo Novelas",
+        "region": "XX"
+    },
+    {
+        "_id": "68f0f81ea25ba0aab3e66aba",
+        "name": "Tohtori tuli kaupunkiin",
+        "region": "ANY"
     },
     {
         "_id": "5ff609de50ab210008025c1b",
         "name": "Tokusato",
         "region": "BR"
+    },
+    {
+        "_id": "5ff608e60e2996000768c366",
+        "name": "Tokusato",
+        "region": "LA"
     },
     {
         "_id": "68757effdf333e336be1e49f",
@@ -10637,6 +11237,11 @@
     {
         "_id": "http://api.toonamiaftermath.com:3000/pst/playlist.m3u8",
         "name": "Toonami Aftermath West",
+        "region": "XX"
+    },
+    {
+        "_id": "http://38.134.250.110:8000/play/a01t/index.m3u8",
+        "name": "Tooncast",
         "region": "XX"
     },
     {
@@ -10680,6 +11285,11 @@
         "region": "US"
     },
     {
+        "_id": "https://tvdatta.com:3084/live/toptvaguaytialive.m3u8",
+        "name": "Top TV",
+        "region": "XX"
+    },
+    {
         "_id": "69fca82395df3283d2b60ef9",
         "name": "Topa ou Não Topa EUA",
         "region": "BR"
@@ -10693,11 +11303,6 @@
         "_id": "5dae084727c8af0009fe40a4",
         "name": "Tosh.0",
         "region": "US"
-    },
-    {
-        "_id": "65e977c48b24c8000805b9ef",
-        "name": "Tosh.0",
-        "region": "ANY"
     },
     {
         "_id": "65e977042873090008b48be9",
@@ -10715,17 +11320,7 @@
         "region": "GB"
     },
     {
-        "_id": "61c1da718a80a4000704013e",
-        "name": "Totally Turtles",
-        "region": "ANY"
-    },
-    {
         "_id": "61c185e36faf920007f04b6e",
-        "name": "Totally Turtles",
-        "region": "ANY"
-    },
-    {
-        "_id": "61c0bbd95df1da0007bed5a0",
         "name": "Totally Turtles",
         "region": "ANY"
     },
@@ -10800,6 +11395,11 @@
         "region": "ES"
     },
     {
+        "_id": "62e9289f8d467f0007fbc701",
+        "name": "True Crime",
+        "region": "ANY"
+    },
+    {
         "_id": "61c0b438244e50000758083b",
         "name": "True Crime",
         "region": "ANY"
@@ -10807,6 +11407,11 @@
     {
         "_id": "61c1e51354d923000731bf78",
         "name": "True Crime",
+        "region": "ANY"
+    },
+    {
+        "_id": "645cb7857cb4b1000859c57c",
+        "name": "True crime från Viaplay",
         "region": "ANY"
     },
     {
@@ -10833,6 +11438,11 @@
         "_id": "5f997e44949bc70007a6941e",
         "name": "Turma da Mônica",
         "region": "BR"
+    },
+    {
+        "_id": "https://s2.tvdatta.com:3687/hybrid/play.m3u8",
+        "name": "TV Bella Asuncion",
+        "region": "XX"
     },
     {
         "_id": "https://5f1af61612fb5.streamlock.net/tv4/tv4.smil/.m3u8",
@@ -10895,6 +11505,16 @@
         "region": "XX"
     },
     {
+        "_id": "http://190.93.224.42/TV-PERU/index.m3u8",
+        "name": "TV Peru",
+        "region": "XX"
+    },
+    {
+        "_id": "https://k20.usastreams.com:8081/tvperuanisima/index.m3u8",
+        "name": "TV Peruanisima",
+        "region": "XX"
+    },
+    {
         "_id": "https://jireh-10-hls-video-cl-movistar.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/tvmas/livestream0/chunks.m3u8?dpssid=b2105023887169ce9bd2c6a2e&sid=ba5t1l1xb297314216469ce9c570f1e1&ndvc=0",
         "name": "TV+ HD",
         "region": "XX"
@@ -10930,6 +11550,11 @@
         "region": "XX"
     },
     {
+        "_id": "https://imagenuniversaltv.net:3741/live/tvslive.m3u8",
+        "name": "TVS",
+        "region": "XX"
+    },
+    {
         "_id": "http://45.170.130.224:8000/play/a020/index.m3u8",
         "name": "TyC Sports USA",
         "region": "XX"
@@ -10948,11 +11573,6 @@
         "_id": "677d9adfa9a51b0008497fa0",
         "name": "UFC",
         "region": "US"
-    },
-    {
-        "_id": "67a52cd4ec91870008a62164",
-        "name": "UFC",
-        "region": "LA"
     },
     {
         "_id": "66ed3e9d5e4a6e0008b346e0",
@@ -10975,9 +11595,19 @@
         "region": "XX"
     },
     {
+        "_id": "67a52cd4ec91870008a62164",
+        "name": "UFC",
+        "region": "LA"
+    },
+    {
         "_id": "656542ae4261ca00082154a8",
         "name": "Ultimate Builds",
         "region": "US"
+    },
+    {
+        "_id": "6a8eaea2fad3326545c281f1",
+        "name": "Ultimate Hype",
+        "region": "ANY"
     },
     {
         "_id": "https://5e50264bd6766.streamlock.net/telemetrika2/smil:telemetrika2.smil/playlist.m3u8",
@@ -10995,12 +11625,17 @@
         "region": "ANY"
     },
     {
+        "_id": "6304f2e2eb10450007298023",
+        "name": "Un Village Français",
+        "region": "ANY"
+    },
+    {
         "_id": "65df4c25ec9fda0008b74432",
         "name": "Undercover Boss",
         "region": "AU"
     },
     {
-        "_id": "67f3fb1cdea1c5e0d588ac1b",
+        "_id": "67f3fc1707d2ba4121bd34a8",
         "name": "Ungdomsserier",
         "region": "ANY"
     },
@@ -11008,6 +11643,11 @@
         "_id": "61bb2814ac085a00074309a6",
         "name": "Unidad de investigación",
         "region": "ES"
+    },
+    {
+        "_id": "https://vcp6.myplaytv.com/unitv/unitv/playlist.m3u8",
+        "name": "UniTV",
+        "region": "XX"
     },
     {
         "_id": "http://181.78.8.199:8000/play/a09t/index.m3u8",
@@ -11035,6 +11675,16 @@
         "region": "US"
     },
     {
+        "_id": "http://138.121.15.230:9002/UNIVERSAL-CHANNEL/index.m3u8",
+        "name": "Universal TV Latin America",
+        "region": "XX"
+    },
+    {
+        "_id": "http://38.134.250.110:8000/play/a006/index.m3u8",
+        "name": "Universal TV Latin America Colombia",
+        "region": "XX"
+    },
+    {
         "_id": "http://181.78.8.199:8000/play/a0e2/index.m3u8",
         "name": "UNIVISION",
         "region": "XX"
@@ -11042,6 +11692,11 @@
     {
         "_id": "http://138.121.15.230:9002/UNIVISION/index.m3u8",
         "name": "Univision Latin America",
+        "region": "XX"
+    },
+    {
+        "_id": "http://provedores.unsion.tv:8081/srt/1/playlist.m3u8",
+        "name": "Unsion TV",
         "region": "XX"
     },
     {
@@ -11056,6 +11711,11 @@
     },
     {
         "_id": "61814f38ac1f2100075c8894",
+        "name": "Unsolved Mysteries",
+        "region": "ANY"
+    },
+    {
+        "_id": "61813fbfa19d830007b456c2",
         "name": "Unsolved Mysteries",
         "region": "ANY"
     },
@@ -11090,6 +11750,16 @@
         "region": "XX"
     },
     {
+        "_id": "69e100b7805a68fcc951e433",
+        "name": "Urbex",
+        "region": "ANY"
+    },
+    {
+        "_id": "69e100365db0e5b74f6c0e0c",
+        "name": "Urbex",
+        "region": "ANY"
+    },
+    {
         "_id": "69e100f4a8ef5d7f336366f1",
         "name": "Urbex",
         "region": "ANY"
@@ -11100,9 +11770,24 @@
         "region": "ANY"
     },
     {
+        "_id": "http://138.121.15.230:9002/USA/index.m3u8",
+        "name": "USA Network Latin America",
+        "region": "XX"
+    },
+    {
         "_id": "https://v2.tustreaming.cl/utv/index.m3u8",
         "name": "UTV",
         "region": "XX"
+    },
+    {
+        "_id": "https://streaming.telecablecentral.com.do/Vallevision/ValleHD/playlist.m3u8",
+        "name": "Vallevision Canal 10",
+        "region": "XX"
+    },
+    {
+        "_id": "677d3ad04bd63600082f7c54",
+        "name": "Världskrigen",
+        "region": "ANY"
     },
     {
         "_id": "5f28009b150b2500077766b8",
@@ -11205,6 +11890,11 @@
         "region": "US"
     },
     {
+        "_id": "https://live.obslivestream.com/viaaltomayomux/index.m3u8",
+        "name": "Vía Altomayo",
+        "region": "XX"
+    },
+    {
         "_id": "62bebc3459624e00078209c3",
         "name": "Viafree Movies",
         "region": "ANY"
@@ -11235,14 +11925,14 @@
         "region": "ANY"
     },
     {
-        "_id": "5df265697ec3510009df1ef0",
-        "name": "Vida Real",
-        "region": "LA"
-    },
-    {
         "_id": "5f32d4d9ec194100070c7449",
         "name": "Vida Real",
         "region": "BR"
+    },
+    {
+        "_id": "5df265697ec3510009df1ef0",
+        "name": "Vida Real",
+        "region": "LA"
     },
     {
         "_id": "673249afc7626f0008c7205d",
@@ -11260,14 +11950,29 @@
         "region": "XX"
     },
     {
+        "_id": "https://soportedvb.click:3891/live/visionndvlive.m3u8",
+        "name": "Vision NDV",
+        "region": "XX"
+    },
+    {
         "_id": "https://cloudvideo.servers10.com:8081/8016/index.m3u8",
         "name": "Visión Televisión",
+        "region": "XX"
+    },
+    {
+        "_id": "https://live.obslivestream.com/vivatv/index.m3u8",
+        "name": "Viva TV Yurimaguas",
         "region": "XX"
     },
     {
         "_id": "639751f81a36b400072b8f5a",
         "name": "Vive Kanal D Drama",
         "region": "LA"
+    },
+    {
+        "_id": "http://45.163.139.42:8000/play/a03d/index.m3u8",
+        "name": "VM Latino",
+        "region": "XX"
     },
     {
         "_id": "https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8",
@@ -11290,17 +11995,7 @@
         "region": "ANY"
     },
     {
-        "_id": "60afa749ac7f3200078adb40",
-        "name": "Walker Texas Ranger",
-        "region": "ANY"
-    },
-    {
-        "_id": "642e990ac91e10000884de93",
-        "name": "Walker Texas Ranger",
-        "region": "ANY"
-    },
-    {
-        "_id": "62a0ae8b2241f500073e0925",
+        "_id": "62a0b114a1c8650007e93688",
         "name": "Walker Texas Ranger",
         "region": "ANY"
     },
@@ -11320,6 +12015,11 @@
         "region": "US"
     },
     {
+        "_id": "http://38.134.250.110:8000/play/a029/index.m3u8",
+        "name": "Warner Channel Colombia",
+        "region": "XX"
+    },
+    {
         "_id": "https://jmp2.uk/stvp-ESBC170000388",
         "name": "WaterBear",
         "region": "XX"
@@ -11335,6 +12035,11 @@
         "region": "XX"
     },
     {
+        "_id": "5bdce04659ee03633e758130",
+        "name": "WeatherNation",
+        "region": "US"
+    },
+    {
         "_id": "https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8",
         "name": "WeatherNation",
         "region": "XX"
@@ -11345,14 +12050,9 @@
         "region": "CA"
     },
     {
-        "_id": "628bedd5b45e1c00070572da",
-        "name": "WeatherNation Phoenix",
+        "_id": "61ea25686fd777000739a272",
+        "name": "WeatherNation Washington D.C.",
         "region": "ANY"
-    },
-    {
-        "_id": "628c274a02000400070a3ae4",
-        "name": "WeatherNation Raleigh-Durham",
-        "region": "US"
     },
     {
         "_id": "62e7fb67478a5b0007e6c50c",
@@ -11382,7 +12082,7 @@
     {
         "_id": "632b6233822bbc000748fd81",
         "name": "WFTV Orlando",
-        "region": "US"
+        "region": "CA"
     },
     {
         "_id": "6ad7a97aa9b3de1ec8f609ad",
@@ -11410,11 +12110,6 @@
         "region": "IT"
     },
     {
-        "_id": "6728c561daad7f000881ac83",
-        "name": "Wicked Tuna",
-        "region": "ANY"
-    },
-    {
         "_id": "5d48678d34ceb37d3c458a55",
         "name": "Wild 'N Out",
         "region": "US"
@@ -11425,7 +12120,7 @@
         "region": "GB"
     },
     {
-        "_id": "68c01785b3900870ec7480e4",
+        "_id": "68c01732b3900870ec74766f",
         "name": "Wild West",
         "region": "ANY"
     },
@@ -11435,8 +12130,23 @@
         "region": "ANY"
     },
     {
+        "_id": "http://190.93.224.42/WILLAX/index.m3u8",
+        "name": "Willax TV",
+        "region": "XX"
+    },
+    {
         "_id": "http://181.78.8.199:8000/play/a0hz/index.m3u8",
         "name": "WIN SPORT MAS  LOCAL",
+        "region": "XX"
+    },
+    {
+        "_id": "http://138.121.15.230:9002/WIN-SPORT/index.m3u8",
+        "name": "Win Sports",
+        "region": "XX"
+    },
+    {
+        "_id": "http://181.78.12.119:16123/play/ch19/index.m3u8",
+        "name": "Win+ Futbol",
         "region": "XX"
     },
     {
@@ -11495,7 +12205,7 @@
         "region": "US"
     },
     {
-        "_id": "66cf17adabec540008ab5c42",
+        "_id": "6440f73ee94c380008ccddc8",
         "name": "World of Love Island",
         "region": "ANY"
     },
@@ -11540,11 +12250,6 @@
         "region": "ANY"
     },
     {
-        "_id": "617805a67267650007573ffd",
-        "name": "World Poker Tour",
-        "region": "ANY"
-    },
-    {
         "_id": "6319ee0cf78bb10007ee5e6b",
         "name": "World War TV",
         "region": "GB"
@@ -11557,12 +12262,7 @@
     {
         "_id": "632b642933a6280007aaf265",
         "name": "WSB Atlanta",
-        "region": "US"
-    },
-    {
-        "_id": "632b648c08cd050007d94114",
-        "name": "WSOC Charlotte",
-        "region": "CA"
+        "region": "ANY"
     },
     {
         "_id": "https://jmp2.uk/stvp-USBC1000017D8",
@@ -11625,14 +12325,14 @@
         "region": "ANY"
     },
     {
-        "_id": "5fceaab478f2af00080ff51f",
-        "name": "Yu-Gi-Oh",
-        "region": "LA"
-    },
-    {
         "_id": "63988a50be012600070f5db3",
         "name": "Yu-Gi-Oh",
         "region": "BR"
+    },
+    {
+        "_id": "5fceaab478f2af00080ff51f",
+        "name": "Yu-Gi-Oh",
+        "region": "LA"
     },
     {
         "_id": "5f4ec10ed9636f00089b8c89",
@@ -11650,19 +12350,14 @@
         "region": "ES"
     },
     {
-        "_id": "642d4493aa2d690008f0a03f",
-        "name": "Yu-Gi-Oh!",
-        "region": "ANY"
+        "_id": "66b3af48d2d50d00083d6936",
+        "name": "Z Nation",
+        "region": "BR"
     },
     {
         "_id": "66b3af1c3a4ad200081c7d03",
         "name": "Z Nation",
         "region": "LA"
-    },
-    {
-        "_id": "66b3af48d2d50d00083d6936",
-        "name": "Z Nation",
-        "region": "BR"
     },
     {
         "_id": "https://cloud.fastchannel.es/mic/manifiest/hls/zaztv/zaztv.m3u8",
