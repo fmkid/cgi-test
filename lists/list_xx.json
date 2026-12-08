@@ -415,6 +415,11 @@
         "ep_id": "mic_cbtv_michoacan"
     },
     {
+        "_id": "https://5f1af61612fb5.streamlock.net/canal6mich2/videocanal6mich2/chunklist_w119129650.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Ni8xNy8yMDIzIDE6MjA6MzUgUE0maGFzaF92YWx1ZT1pLyttRnh1STUrS1gwNFdWZnFnbGRnPT0mdmFsaWRtaW51dGVzPTEwJmlkPQ%3D%3D",
+        "name": "MIC: Canal 6",
+        "ep_id": "mic_canal_6"
+    },
+    {
         "_id": "https://5ca3e84a76d30.streamlock.net/canal6mich/videocanal6mich/playlist.m3u8",
         "name": "MIC: Media Group Radio",
         "ep_id": "mic_media_group_radio"
@@ -458,11 +463,6 @@
         "_id": "https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8",
         "name": "Antena TV",
         "ep_id": "antena_tv"
-    },
-    {
-        "_id": "https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8",
-        "name": "Canal 10 Durango",
-        "ep_id": "canal_10_durango"
     },
     {
         "_id": "https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8",
@@ -645,6 +645,11 @@
         "ep_id": "fanpop_tv_chile"
     },
     {
+        "_id": "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=W3bEnerG33k2026",
+        "name": "Fanpop TV op2 | Chile",
+        "ep_id": "fanpop_tv_op2_chile"
+    },
+    {
         "_id": "http://animezonetv.com/hls/stream.m3u8",
         "name": "Anime Zone TV | Republica Dominicana",
         "ep_id": "anime_zone_tv_republica_dominicana"
@@ -783,6 +788,11 @@
         "_id": "https://lightning-now90s-samsungnz.amagi.tv/playlist720p.m3u8",
         "name": "Now Rock",
         "ep_id": "now_rock"
+    },
+    {
+        "_id": "https://mediagruptv.stream:8081/opinionsur/index.m3u8",
+        "name": "Opinion Sur Cine | Chile",
+        "ep_id": "opinion_sur_cine_chile"
     },
     {
         "_id": "https://cnn.hostlagarto.com/orbittv/tracks-v1a1/mono.m3u8",
@@ -1330,11 +1340,6 @@
         "ep_id": "canal_13_la_rioja"
     },
     {
-        "_id": "https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8",
-        "name": "Canal 21 TV",
-        "ep_id": "canal_21_tv"
-    },
-    {
         "_id": "https://live-01-07-ciudad.vodgc.net/live-01-07-ciudad.vodgc.net/index.m3u8",
         "name": "Ciudad Magazine",
         "ep_id": "ciudad_magazine"
@@ -1395,6 +1400,11 @@
         "ep_id": "kpop_mix"
     },
     {
+        "_id": "https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8",
+        "name": "Radio Conexion Web TV",
+        "ep_id": "radio_conexion_web_tv"
+    },
+    {
         "_id": "https://cloud.tvomix.com/URBANMIX/index.m3u8",
         "name": "Urban Mix",
         "ep_id": "urban_mix"
@@ -1418,11 +1428,6 @@
         "_id": "https://5ff3d9babae13.streamlock.net/8028/8028/playlist.m3u8",
         "name": "Pichilemu TV",
         "ep_id": "pichilemu_tv"
-    },
-    {
-        "_id": "https://5ff3d9babae13.streamlock.net/8000/8000/playlist.m3u8",
-        "name": "SoloBáilalo",
-        "ep_id": "solobailalo"
     },
     {
         "_id": "https://tls-cl.cdnz.cl/televida/live/playlist.m3u8",
@@ -2015,7 +2020,7 @@
         "ep_id": "televisa_de_3_canales"
     },
     {
-        "_id": "http://181.78.8.199:8000/play/a0ch/index.m3u8",
+        "_id": "http://181.78.8.199:8000/play/a0a3/index.m3u8",
         "name": "TLC",
         "ep_id": "tlc"
     },
@@ -2138,11 +2143,6 @@
         "_id": "https://jireh-10-hls-video-cl-movistar.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/tvmas/livestream0/chunks.m3u8?dpssid=b2105023887169ce9bd2c6a2e&sid=ba5t1l1xb297314216469ce9c570f1e1&ndvc=0",
         "name": "TV+ HD",
         "ep_id": "tv_hd"
-    },
-    {
-        "_id": "http://23.237.104.106:8080/USA_BUZZR/index.m3u8",
-        "name": "Buzzr",
-        "ep_id": "buzzr"
     },
     {
         "_id": "https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/retro/index.m3u8",
@@ -2283,11 +2283,6 @@
         "_id": "http://45.171.64.30:6060/play/a03i/index.m3u8",
         "name": "TNT Latin America",
         "ep_id": "tnt_latin_america"
-    },
-    {
-        "_id": "http://38.134.250.110:8000/play/a00n/index.m3u8",
-        "name": "TLC Latin America",
-        "ep_id": "tlc_latin_america"
     },
     {
         "_id": "http://168.196.127.137:6001/play/a08n/index.m3u8",
@@ -2450,6 +2445,11 @@
         "ep_id": "tele_uno"
     },
     {
+        "_id": "https://video.compuwebecuador.com:3067/live/tvcolorlive.m3u8",
+        "name": "TV Color Canal 36",
+        "ep_id": "tv_color_canal_36"
+    },
+    {
         "_id": "https://streamtv.laraenredes.com:3020/hybrid/play.m3u8",
         "name": "Lara en Redes",
         "ep_id": "lara_en_redes"
@@ -2590,11 +2590,6 @@
         "ep_id": "ready_tv"
     },
     {
-        "_id": "https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/chunks.m3u8",
-        "name": "CANAL 21 POSADAS",
-        "ep_id": "canal_21_posadas"
-    },
-    {
         "_id": "https://s2.tvdatta.com:3687/hybrid/play.m3u8",
         "name": "TV Bella Asuncion",
         "ep_id": "tv_bella_asuncion"
@@ -2603,11 +2598,6 @@
         "_id": "http://38.19.41.46:8081/DEPELICULA/index.m3u8",
         "name": "De Pelicula Latin America",
         "ep_id": "de_pelicula_latin_america"
-    },
-    {
-        "_id": "https://canalda.rgradio.net:3084/live/canaldalive.m3u8",
-        "name": "Canalda 26 HD",
-        "ep_id": "canalda_26_hd"
     },
     {
         "_id": "https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8",
@@ -2948,6 +2938,11 @@
         "_id": "http://138.121.15.230:9002/TELEPACIFICO/index.m3u8",
         "name": "Telepacifico",
         "ep_id": "telepacifico"
+    },
+    {
+        "_id": "http://45.170.130.224:8000/play/a04y/index.m3u8?hls",
+        "name": "Unicanal",
+        "ep_id": "unicanal"
     },
     {
         "_id": "http://45.163.139.42:8000/play/a03d/index.m3u8",
