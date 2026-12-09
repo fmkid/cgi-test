@@ -260,11 +260,6 @@
         "ep_id": "radio_88_stereo_cr"
     },
     {
-        "_id": "https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8",
-        "name": "VM Latino CR",
-        "ep_id": "vm_latino_cr"
-    },
-    {
         "_id": "https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8",
         "name": "Soy Plancha TV CR",
         "ep_id": "soy_plancha_tv_cr"
@@ -678,11 +673,6 @@
         "_id": "https://vdo.tecnoservix.stream:3838/live/canal15dtplive.m3u8",
         "name": "Canal 15 DTP  | Honduras",
         "ep_id": "canal_15_dtp_honduras"
-    },
-    {
-        "_id": "https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8",
-        "name": "Canal 6 Digital | Argentina",
-        "ep_id": "canal_6_digital_argentina"
     },
     {
         "_id": "https://v2.tustreaming.cl/chilechannel/index.m3u8",
@@ -1378,11 +1368,6 @@
         "_id": "https://w2.manasat.com/tvmana-ar/smil:tvmana-ar.smil/playlist.m3u8",
         "name": "TV Maná Argentina",
         "ep_id": "tv_mana_argentina"
-    },
-    {
-        "_id": "https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8",
-        "name": "24/7 Canal de Noticias",
-        "ep_id": "247_canal_de_noticias"
     },
     {
         "_id": "http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8",
@@ -2145,6 +2130,11 @@
         "ep_id": "tv_hd"
     },
     {
+        "_id": "http://23.237.104.106:8080/USA_BUZZR/index.m3u8",
+        "name": "Buzzr",
+        "ep_id": "buzzr"
+    },
+    {
         "_id": "https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/retro/index.m3u8",
         "name": "Retro TV",
         "ep_id": "retro_tv"
@@ -2475,11 +2465,6 @@
         "ep_id": "rftv"
     },
     {
-        "_id": "https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8",
-        "name": "Canal 8 C&C Producciones",
-        "ep_id": "canal_8_cc_producciones"
-    },
-    {
         "_id": "https://stream.canaldelsol.com/sol26/live_1080.m3u8",
         "name": "Canal del Sol",
         "ep_id": "canal_del_sol"
@@ -2600,6 +2585,11 @@
         "ep_id": "de_pelicula_latin_america"
     },
     {
+        "_id": "https://canalda.rgradio.net:3084/live/canaldalive.m3u8",
+        "name": "Canalda 26 HD",
+        "ep_id": "canalda_26_hd"
+    },
+    {
         "_id": "https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8",
         "name": "ENT Family",
         "ep_id": "ent_family"
@@ -2648,11 +2638,6 @@
         "_id": "https://streamtv2.elitecomunicacion.cloud:3628/live/arabitv2025live.m3u8",
         "name": "Arabi TV",
         "ep_id": "arabi_tv"
-    },
-    {
-        "_id": "https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8",
-        "name": "Del Rey TV",
-        "ep_id": "del_rey_tv"
     },
     {
         "_id": "http://45.171.108.253:8888/LATINA/index.m3u8",
@@ -2753,11 +2738,6 @@
         "_id": "https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8",
         "name": "interTV",
         "ep_id": "intertv"
-    },
-    {
-        "_id": "https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8",
-        "name": "KandelaTV",
-        "ep_id": "kandelatv"
     },
     {
         "_id": "https://s.emisoras.tv:8081/metrotv/index.m3u8",
@@ -2938,11 +2918,6 @@
         "_id": "http://138.121.15.230:9002/TELEPACIFICO/index.m3u8",
         "name": "Telepacifico",
         "ep_id": "telepacifico"
-    },
-    {
-        "_id": "http://45.170.130.224:8000/play/a04y/index.m3u8?hls",
-        "name": "Unicanal",
-        "ep_id": "unicanal"
     },
     {
         "_id": "http://45.163.139.42:8000/play/a03d/index.m3u8",
