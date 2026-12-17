@@ -1885,6 +1885,11 @@
         "ep_id": "ole_22"
     },
     {
+        "_id": "http://181.78.8.199:8000/play/a06u/index.m3u8",
+        "name": "Paramount HD",
+        "ep_id": "paramount_hd"
+    },
+    {
         "_id": "http://181.78.8.199:8000/play/a0az/index.m3u8",
         "name": "RCN ENVIO SEÑAL",
         "ep_id": "rcn_envio_senal"
@@ -1985,7 +1990,7 @@
         "ep_id": "televisa_de_3_canales"
     },
     {
-        "_id": "http://181.78.8.199:8000/play/a0ch/index.m3u8",
+        "_id": "http://181.78.8.199:8000/play/a0a3/index.m3u8",
         "name": "TLC",
         "ep_id": "tlc"
     },
@@ -2078,6 +2083,11 @@
         "_id": "http://181.78.8.199:8000/play/a0cr/index.m3u8",
         "name": "lifetime",
         "ep_id": "lifetime"
+    },
+    {
+        "_id": "http://181.78.8.199:8000/play/a0c8/index.m3u8",
+        "name": "paramount",
+        "ep_id": "paramount"
     },
     {
         "_id": "http://181.78.8.199:8000/play/a0c9/index.m3u8",
@@ -2185,11 +2195,6 @@
         "ep_id": "newsmax_tv"
     },
     {
-        "_id": "https://live.gideo.video/americateve2/master.m3u8",
-        "name": "America TeVe",
-        "ep_id": "america_teve"
-    },
-    {
         "_id": "https://hls.botflix.tv/tv/index.m3u8",
         "name": "Botflix TV",
         "ep_id": "botflix_tv"
@@ -2250,11 +2255,6 @@
         "ep_id": "tnt_latin_america"
     },
     {
-        "_id": "http://38.134.250.110:8000/play/a00n/index.m3u8",
-        "name": "TLC Latin America",
-        "ep_id": "tlc_latin_america"
-    },
-    {
         "_id": "http://168.196.127.137:6001/play/a08n/index.m3u8",
         "name": "MultiPremier",
         "ep_id": "multipremier"
@@ -2280,6 +2280,11 @@
         "ep_id": "axn_latin_america_south"
     },
     {
+        "_id": "http://152.231.29.139:8000/play/a0bc/index.m3u8",
+        "name": "Cinemax",
+        "ep_id": "cinemax"
+    },
+    {
         "_id": "http://138.121.15.230:9002/LIFETIME/index.m3u8",
         "name": "Lifetime Latin America",
         "ep_id": "lifetime_latin_america"
@@ -2290,9 +2295,19 @@
         "ep_id": "universal_tv_latin_america"
     },
     {
+        "_id": "http://152.231.29.139:8000/play/a02f/index.m3u8",
+        "name": "TNT Series HD",
+        "ep_id": "tnt_series_hd"
+    },
+    {
         "_id": "http://138.121.15.230:9002/CINECANAL/index.m3u8",
         "name": "Cinecanal Pacific",
         "ep_id": "cinecanal_pacific"
+    },
+    {
+        "_id": "http://152.231.29.139:8000/play/a0dc/index.m3u8",
+        "name": "TNT",
+        "ep_id": "tnt"
     },
     {
         "_id": "http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8",
@@ -2340,11 +2355,6 @@
         "ep_id": "discovery_channel_latin_america"
     },
     {
-        "_id": "https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8",
-        "name": "Telefuturo",
-        "ep_id": "telefuturo"
-    },
-    {
         "_id": "https://stream1.bitred.cl/ntn24/index.m3u8",
         "name": "NTN24",
         "ep_id": "ntn24"
@@ -2390,6 +2400,11 @@
         "ep_id": "mundos_lacustres_tv"
     },
     {
+        "_id": "http://181.119.97.124:8080/play/retroplus_3/index.m3u8",
+        "name": "Retro Plus 3",
+        "ep_id": "retro_plus_3"
+    },
+    {
         "_id": "http://tv.teleunotv.cr:1935/TVUNO/TVUNO/playlist.m3u8",
         "name": "Tele Uno",
         "ep_id": "tele_uno"
@@ -2418,6 +2433,11 @@
         "_id": "https://acceso.mediosdecostarica.com:3638/live/360rftvcrlive.m3u8",
         "name": "RFTV",
         "ep_id": "rftv"
+    },
+    {
+        "_id": "https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8",
+        "name": "Canal 8 C&C Producciones",
+        "ep_id": "canal_8_cc_producciones"
     },
     {
         "_id": "https://stream.canaldelsol.com/sol26/live_1080.m3u8",
@@ -2695,6 +2715,11 @@
         "ep_id": "ftv"
     },
     {
+        "_id": "https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8",
+        "name": "interTV",
+        "ep_id": "intertv"
+    },
+    {
         "_id": "https://s.emisoras.tv:8081/metrotv/index.m3u8",
         "name": "Metro TV",
         "ep_id": "metro_tv"
@@ -2843,11 +2868,6 @@
         "_id": "http://45.171.64.30:6060/play/a007/index.m3u8",
         "name": "Discovery Science Latin America",
         "ep_id": "discovery_science_latin_america"
-    },
-    {
-        "_id": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion",
-        "name": "Latele",
-        "ep_id": "latele"
     },
     {
         "_id": "http://181.119.97.124:8080/play/a00w/index.m3u8",
