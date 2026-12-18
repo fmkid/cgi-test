@@ -300,11 +300,6 @@
         "ep_id": "trace_urban"
     },
     {
-        "_id": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8",
-        "name": "Deluxe Dance Germany",
-        "ep_id": "deluxe_dance_germany"
-    },
-    {
         "_id": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8",
         "name": "Deluxe Music Germany",
         "ep_id": "deluxe_music_germany"
@@ -450,11 +445,6 @@
         "ep_id": "ver_tvmas_veracruz"
     },
     {
-        "_id": "https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8",
-        "name": "Antena TV",
-        "ep_id": "antena_tv"
-    },
-    {
         "_id": "https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8",
         "name": "Canal 22 Nacional",
         "ep_id": "canal_22_nacional"
@@ -548,11 +538,6 @@
         "_id": "https://5d0d1d7a6be9e.streamlock.net/sicom/canal2/playlist.m3u8",
         "name": "SET Televisión Canal 26.2",
         "ep_id": "set_television_canal_262"
-    },
-    {
-        "_id": "https://5f2c1b0d880e5.streamlock.net/zacatecas/videozacatecas/playlist.m3u8",
-        "name": "SIZART Canal 24",
-        "ep_id": "sizart_canal_24"
     },
     {
         "_id": "https://5ca3e84a76d30.streamlock.net/teleyucatan/videoteleyucatan/playlist.m3u8",
@@ -1360,24 +1345,9 @@
         "ep_id": "canal_9_resistencia"
     },
     {
-        "_id": "https://cloud.tvomix.com/CUMBIAMIX/index.m3u8",
-        "name": "Cumbia Mix",
-        "ep_id": "cumbia_mix"
-    },
-    {
-        "_id": "https://cloud.tvomix.com/KPOPMIX/index.m3u8",
-        "name": "Kpop Mix",
-        "ep_id": "kpop_mix"
-    },
-    {
         "_id": "https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8",
         "name": "Radio Conexion Web TV",
         "ep_id": "radio_conexion_web_tv"
-    },
-    {
-        "_id": "https://cloud.tvomix.com/URBANMIX/index.m3u8",
-        "name": "Urban Mix",
-        "ep_id": "urban_mix"
     },
     {
         "_id": "http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD",
@@ -2195,6 +2165,11 @@
         "ep_id": "newsmax_tv"
     },
     {
+        "_id": "https://live.gideo.video/americateve2/master.m3u8",
+        "name": "America TeVe",
+        "ep_id": "america_teve"
+    },
+    {
         "_id": "https://hls.botflix.tv/tv/index.m3u8",
         "name": "Botflix TV",
         "ep_id": "botflix_tv"
@@ -2353,6 +2328,11 @@
         "_id": "http://45.171.64.30:6060/play/a032/index.m3u8",
         "name": "Discovery Channel Latin America",
         "ep_id": "discovery_channel_latin_america"
+    },
+    {
+        "_id": "https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8",
+        "name": "Telefuturo",
+        "ep_id": "telefuturo"
     },
     {
         "_id": "https://stream1.bitred.cl/ntn24/index.m3u8",
@@ -2660,11 +2640,6 @@
         "ep_id": "todo_novelas"
     },
     {
-        "_id": "https://k20.usastreams.com:8081/tvperuanisima/index.m3u8",
-        "name": "TV Peruanisima",
-        "ep_id": "tv_peruanisima"
-    },
-    {
         "_id": "https://soportedvb.click:3891/live/visionndvlive.m3u8",
         "name": "Vision NDV",
         "ep_id": "vision_ndv"
@@ -2868,6 +2843,11 @@
         "_id": "http://45.171.64.30:6060/play/a007/index.m3u8",
         "name": "Discovery Science Latin America",
         "ep_id": "discovery_science_latin_america"
+    },
+    {
+        "_id": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion",
+        "name": "Latele",
+        "ep_id": "latele"
     },
     {
         "_id": "http://181.119.97.124:8080/play/a00w/index.m3u8",
