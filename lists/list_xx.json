@@ -40,11 +40,6 @@
         "ep_id": "conecta_tv"
     },
     {
-        "_id": "https://pistream.ddns.net/hls/stream.m3u8?PlaylistM3UCL",
-        "name": "GikTVMX",
-        "ep_id": "giktvmx"
-    },
-    {
         "_id": "https://5ca3e84a76d30.streamlock.net:443/mexiquense/videomexiquense/playlist.m3u8?PlaylistM3UCL",
         "name": "Mexiquense TV",
         "ep_id": "mexiquense_tv"
@@ -335,11 +330,6 @@
         "ep_id": "pac12"
     },
     {
-        "_id": "https://ov-mvg-mv-es.ottera.tv/mvg/mv_es/mv_es.m3u8",
-        "name": "Motor Vision",
-        "ep_id": "motor_vision"
-    },
-    {
         "_id": "https://1199970269.rsc.cdn77.org/FTF/FTF_SCTE.m3u8",
         "name": "FTF Sports",
         "ep_id": "ftf_sports"
@@ -445,6 +435,16 @@
         "ep_id": "ver_tvmas_veracruz"
     },
     {
+        "_id": "https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8",
+        "name": "Antena TV",
+        "ep_id": "antena_tv"
+    },
+    {
+        "_id": "https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8",
+        "name": "Canal 10 Durango",
+        "ep_id": "canal_10_durango"
+    },
+    {
         "_id": "https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8",
         "name": "Canal 22 Nacional",
         "ep_id": "canal_22_nacional"
@@ -540,6 +540,11 @@
         "ep_id": "set_television_canal_262"
     },
     {
+        "_id": "https://5f2c1b0d880e5.streamlock.net/zacatecas/videozacatecas/playlist.m3u8",
+        "name": "SIZART Canal 24",
+        "ep_id": "sizart_canal_24"
+    },
+    {
         "_id": "https://5ca3e84a76d30.streamlock.net/teleyucatan/videoteleyucatan/playlist.m3u8",
         "name": "Tele Yucatan",
         "ep_id": "tele_yucatan"
@@ -610,11 +615,6 @@
         "ep_id": "energeek_radio_tv_chile"
     },
     {
-        "_id": "https://cl-2.backend.energeek.cl/bkp/egradio/mobile/index.m3u8?token=W3bEnerG33k2026",
-        "name": "Energeek Radio TV op2 | Chile",
-        "ep_id": "energeek_radio_tv_op2_chile"
-    },
-    {
         "_id": "https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=W3bEnerG33k2026",
         "name": "Fanpop TV | Chile",
         "ep_id": "fanpop_tv_chile"
@@ -623,16 +623,6 @@
         "_id": "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=W3bEnerG33k2026",
         "name": "Fanpop TV op2 | Chile",
         "ep_id": "fanpop_tv_op2_chile"
-    },
-    {
-        "_id": "http://animezonetv.com/hls/stream.m3u8",
-        "name": "Anime Zone TV | Republica Dominicana",
-        "ep_id": "anime_zone_tv_republica_dominicana"
-    },
-    {
-        "_id": "http://animezonetv.net/hls/stream.m3u8",
-        "name": "Anime Zone TV op2 | Republica Dominicana",
-        "ep_id": "anime_zone_tv_op2_republica_dominicana"
     },
     {
         "_id": "https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8",
@@ -738,11 +728,6 @@
         "_id": "https://d1243acc59954ef9bdd02bd9d13025cb.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/LG-br_NewKPop/playlist.m3u8",
         "name": "Kpop Tv Play | Brasil",
         "ep_id": "kpop_tv_play_brasil"
-    },
-    {
-        "_id": "http://146.19.49.197:81/live/loco.m3u8",
-        "name": "Locomotion  | Republica Dominicana",
-        "ep_id": "locomotion_republica_dominicana"
     },
     {
         "_id": "https://tv.streamcasthd.com:3031/live/neoxtvlive.m3u8",
@@ -1305,11 +1290,6 @@
         "ep_id": "cosmos_tv"
     },
     {
-        "_id": "http://www.coninfo.net:1935/tvlink/live/playlist.m3u8",
-        "name": "NG Federal",
-        "ep_id": "ng_federal"
-    },
-    {
         "_id": "https://live2.tensila.com/1-1-1.power-tv/hls/master.m3u8",
         "name": "PowerHD",
         "ep_id": "powerhd"
@@ -1335,19 +1315,29 @@
         "ep_id": "tv_mana_argentina"
     },
     {
-        "_id": "https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8",
-        "name": "24/7 Canal de Noticias",
-        "ep_id": "247_canal_de_noticias"
-    },
-    {
         "_id": "http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8",
         "name": "Canal 9 Resistencia",
         "ep_id": "canal_9_resistencia"
     },
     {
+        "_id": "https://cloud.tvomix.com/CUMBIAMIX/index.m3u8",
+        "name": "Cumbia Mix",
+        "ep_id": "cumbia_mix"
+    },
+    {
+        "_id": "https://cloud.tvomix.com/KPOPMIX/index.m3u8",
+        "name": "Kpop Mix",
+        "ep_id": "kpop_mix"
+    },
+    {
         "_id": "https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8",
         "name": "Radio Conexion Web TV",
         "ep_id": "radio_conexion_web_tv"
+    },
+    {
+        "_id": "https://cloud.tvomix.com/URBANMIX/index.m3u8",
+        "name": "Urban Mix",
+        "ep_id": "urban_mix"
     },
     {
         "_id": "http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD",
@@ -1960,7 +1950,7 @@
         "ep_id": "televisa_de_3_canales"
     },
     {
-        "_id": "http://181.78.8.199:8000/play/a0a3/index.m3u8",
+        "_id": "http://181.78.8.199:8000/play/a0ch/index.m3u8",
         "name": "TLC",
         "ep_id": "tlc"
     },
@@ -2200,11 +2190,6 @@
         "ep_id": "lifetime_latin_america_mexico"
     },
     {
-        "_id": "http://38.65.175.84:8000/play/a0ct/index.m3u8",
-        "name": "HBO 2 Latin America",
-        "ep_id": "hbo_2_latin_america"
-    },
-    {
         "_id": "http://45.171.64.30:6060/play/a04n/index.m3u8",
         "name": "Space",
         "ep_id": "space"
@@ -2228,6 +2213,11 @@
         "_id": "http://45.171.64.30:6060/play/a03i/index.m3u8",
         "name": "TNT Latin America",
         "ep_id": "tnt_latin_america"
+    },
+    {
+        "_id": "http://38.134.250.110:8000/play/a00n/index.m3u8",
+        "name": "TLC Latin America",
+        "ep_id": "tlc_latin_america"
     },
     {
         "_id": "http://168.196.127.137:6001/play/a08n/index.m3u8",
@@ -2290,11 +2280,6 @@
         "ep_id": "star_channel"
     },
     {
-        "_id": "http://187.102.210.46/universo/index.m3u8",
-        "name": "Studio Universal Latin America Brazil",
-        "ep_id": "studio_universal_latin_america_brazil"
-    },
-    {
         "_id": "http://138.121.15.230:9002/DEPELICULA/index.m3u8",
         "name": "De Pelicula US",
         "ep_id": "de_pelicula_us"
@@ -2310,11 +2295,6 @@
         "ep_id": "cinemax_latin_america"
     },
     {
-        "_id": "http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8",
-        "name": "Mega Ficcion",
-        "ep_id": "mega_ficcion"
-    },
-    {
         "_id": "http://181.224.200.5:2277/play/a0bj/index.m3u8",
         "name": "Discovery Theater Latin America",
         "ep_id": "discovery_theater_latin_america"
@@ -2328,11 +2308,6 @@
         "_id": "http://45.171.64.30:6060/play/a032/index.m3u8",
         "name": "Discovery Channel Latin America",
         "ep_id": "discovery_channel_latin_america"
-    },
-    {
-        "_id": "https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8",
-        "name": "Telefuturo",
-        "ep_id": "telefuturo"
     },
     {
         "_id": "https://stream1.bitred.cl/ntn24/index.m3u8",
@@ -2480,11 +2455,6 @@
         "ep_id": "emocion_tv"
     },
     {
-        "_id": "http://38.65.175.84:8000/play/a093/index.m3u8",
-        "name": "Cinemax Latin America HD",
-        "ep_id": "cinemax_latin_america_hd"
-    },
-    {
         "_id": "https://imagenuniversaltv.net:3771/live/iutvlive.m3u8",
         "name": "Imagen Universal TV",
         "ep_id": "imagen_universal_tv"
@@ -2543,11 +2513,6 @@
         "_id": "http://38.19.41.46:8081/DEPELICULA/index.m3u8",
         "name": "De Pelicula Latin America",
         "ep_id": "de_pelicula_latin_america"
-    },
-    {
-        "_id": "https://canalda.rgradio.net:3084/live/canaldalive.m3u8",
-        "name": "Canalda 26 HD",
-        "ep_id": "canalda_26_hd"
     },
     {
         "_id": "https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8",
@@ -2610,11 +2575,6 @@
         "ep_id": "linieros_tv"
     },
     {
-        "_id": "http://15.204.196.147:22880/MEGANOTICIA-MEGAMEDIA-EE.UU-PROVEEDOR/video.m3u8",
-        "name": "Meganoticias Ahora",
-        "ep_id": "meganoticias_ahora"
-    },
-    {
         "_id": "https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8",
         "name": "Misiones Cuatro",
         "ep_id": "misiones_cuatro"
@@ -2640,6 +2600,11 @@
         "ep_id": "todo_novelas"
     },
     {
+        "_id": "https://k20.usastreams.com:8081/tvperuanisima/index.m3u8",
+        "name": "TV Peruanisima",
+        "ep_id": "tv_peruanisima"
+    },
+    {
         "_id": "https://soportedvb.click:3891/live/visionndvlive.m3u8",
         "name": "Vision NDV",
         "ep_id": "vision_ndv"
@@ -2660,19 +2625,9 @@
         "ep_id": "win_sports"
     },
     {
-        "_id": "http://181.78.14.26:4000/play/a00d/index.m3u8",
-        "name": "Caracol HD2",
-        "ep_id": "caracol_hd2"
-    },
-    {
         "_id": "http://138.121.15.230:9002/CITY-TV/index.m3u8",
         "name": "Citytv Bogota",
         "ep_id": "citytv_bogota"
-    },
-    {
-        "_id": "http://181.78.14.26:4000/play/a07m/index.m3u8",
-        "name": "RCN HD2",
-        "ep_id": "rcn_hd2"
     },
     {
         "_id": "https://live.obslivestream.com/vivatv/index.m3u8",
@@ -2718,11 +2673,6 @@
         "_id": "https://live.amelbatv.co:81/anctvlive/index.m3u8",
         "name": "ANC Television",
         "ep_id": "anc_television"
-    },
-    {
-        "_id": "https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8",
-        "name": "Kalu TV",
-        "ep_id": "kalu_tv"
     },
     {
         "_id": "http://181.78.197.59:8000/play/a07n/index.m3u8",
@@ -2825,11 +2775,6 @@
         "ep_id": "fashion_finds"
     },
     {
-        "_id": "https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8",
-        "name": "Gaviota TV",
-        "ep_id": "gaviota_tv"
-    },
-    {
         "_id": "https://cdn2.invivo.bg/Codefashion_5500/index.m3u8",
         "name": "Code Fashion TV",
         "ep_id": "code_fashion_tv"
@@ -2843,11 +2788,6 @@
         "_id": "http://45.171.64.30:6060/play/a007/index.m3u8",
         "name": "Discovery Science Latin America",
         "ep_id": "discovery_science_latin_america"
-    },
-    {
-        "_id": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion",
-        "name": "Latele",
-        "ep_id": "latele"
     },
     {
         "_id": "http://181.119.97.124:8080/play/a00w/index.m3u8",
