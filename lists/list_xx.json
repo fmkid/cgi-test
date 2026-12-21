@@ -25,6 +25,11 @@
         "ep_id": "rcn_mas"
     },
     {
+        "_id": "https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8?PlaylistM3UCL",
+        "name": "ADN 40",
+        "ep_id": "adn_40"
+    },
+    {
         "_id": "https://5e50264bd6766.streamlock.net/mexiquense2/videomexiquense2/playlist.m3u8?PlaylistM3UCL",
         "name": "AMX Noticias",
         "ep_id": "amx_noticias"
@@ -525,11 +530,6 @@
         "ep_id": "presumiendo_mexico"
     },
     {
-        "_id": "https://5e50264bd6766.streamlock.net/radtvguerrero/videoradtvguerrero/playlist.m3u8",
-        "name": "RTG",
-        "ep_id": "rtg"
-    },
-    {
         "_id": "https://5d0d1d7a6be9e.streamlock.net/sicom/canal1/playlist.m3u8",
         "name": "SET Televisión Canal 26.1",
         "ep_id": "set_television_canal_261"
@@ -615,9 +615,29 @@
         "ep_id": "energeek_radio_tv_chile"
     },
     {
+        "_id": "https://cl-2.backend.energeek.cl/bkp/egradio/mobile/index.m3u8?token=W3bEnerG33k2026",
+        "name": "Energeek Radio TV op2 | Chile",
+        "ep_id": "energeek_radio_tv_op2_chile"
+    },
+    {
         "_id": "https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=W3bEnerG33k2026",
         "name": "Fanpop TV | Chile",
         "ep_id": "fanpop_tv_chile"
+    },
+    {
+        "_id": "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=W3bEnerG33k2026",
+        "name": "Fanpop TV op2 | Chile",
+        "ep_id": "fanpop_tv_op2_chile"
+    },
+    {
+        "_id": "http://animezonetv.com/hls/stream.m3u8",
+        "name": "Anime Zone TV | Republica Dominicana",
+        "ep_id": "anime_zone_tv_republica_dominicana"
+    },
+    {
+        "_id": "http://animezonetv.net/hls/stream.m3u8",
+        "name": "Anime Zone TV op2 | Republica Dominicana",
+        "ep_id": "anime_zone_tv_op2_republica_dominicana"
     },
     {
         "_id": "https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8",
@@ -648,6 +668,11 @@
         "_id": "https://v2.tustreaming.cl/chilechannel/index.m3u8",
         "name": "Chile Channel | Chile",
         "ep_id": "chile_channel_chile"
+    },
+    {
+        "_id": "https://v2.tustreaming.cl/clicktv/playlist.m3u8",
+        "name": "Click TV | Chile",
+        "ep_id": "click_tv_chile"
     },
     {
         "_id": "http://tv.ticosmedia.com:1935/COLOSAL/COLOSAL/playlist.m3u8",
@@ -683,6 +708,11 @@
         "_id": "https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8",
         "name": "Extrema TV Kids",
         "ep_id": "extrema_tv_kids"
+    },
+    {
+        "_id": "https://s2.tvdatta.com:3307/live/fmtvmatrizlive.m3u8",
+        "name": "Frecuencia Musical Tv op2 | USA",
+        "ep_id": "frecuencia_musical_tv_op2_usa"
     },
     {
         "_id": "http://stream.fs1.tv:8080/hls/webstream.m3u8",
@@ -1280,9 +1310,19 @@
         "ep_id": "powerhd"
     },
     {
+        "_id": "https://media.neuquen.gov.ar/rtn/television/playlist.m3u8",
+        "name": "Radio TV Neuquén",
+        "ep_id": "radio_tv_neuquen"
+    },
+    {
         "_id": "http://204.199.3.2/.m3u8",
         "name": "Radiocanal San Francisco",
         "ep_id": "radiocanal_san_francisco"
+    },
+    {
+        "_id": "https://media.neuquen.gov.ar/rtn/television/media.m3u8",
+        "name": "RTN",
+        "ep_id": "rtn"
     },
     {
         "_id": "https://w2.manasat.com/tvmana-ar/smil:tvmana-ar.smil/playlist.m3u8",
@@ -1328,6 +1368,11 @@
         "_id": "http://45.170.130.224:8000/play/a020/index.m3u8",
         "name": "TyC Sports USA",
         "ep_id": "tyc_sports_usa"
+    },
+    {
+        "_id": "https://v2.tustreaming.cl/atacamanoticias/index.m3u8",
+        "name": "Atacama Noticias",
+        "ep_id": "atacama_noticias"
     },
     {
         "_id": "https://5ff3d9babae13.streamlock.net/8028/8028/playlist.m3u8",
@@ -2650,6 +2695,11 @@
         "ep_id": "intertv"
     },
     {
+        "_id": "https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8",
+        "name": "KandelaTV",
+        "ep_id": "kandelatv"
+    },
+    {
         "_id": "https://s.emisoras.tv:8081/metrotv/index.m3u8",
         "name": "Metro TV",
         "ep_id": "metro_tv"
@@ -2800,11 +2850,6 @@
         "ep_id": "telepacifico"
     },
     {
-        "_id": "http://45.170.130.224:8000/play/a04y/index.m3u8?hls",
-        "name": "Unicanal",
-        "ep_id": "unicanal"
-    },
-    {
         "_id": "http://45.163.139.42:8000/play/a03d/index.m3u8",
         "name": "VM Latino",
         "ep_id": "vm_latino"
@@ -2813,6 +2858,11 @@
         "_id": "http://190.93.224.42/WILLAX/index.m3u8",
         "name": "Willax TV",
         "ep_id": "willax_tv"
+    },
+    {
+        "_id": "https://s2.tvdatta.com:3753/hybrid/play.m3u8",
+        "name": "Infinita TV",
+        "ep_id": "infinita_tv"
     },
     {
         "_id": "https://live.obslivestream.com/telecolormux/tracks-v1a1/mono.m3u8",
