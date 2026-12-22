@@ -250,21 +250,6 @@
         "ep_id": "radio_88_stereo_cr"
     },
     {
-        "_id": "https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8",
-        "name": "VM Latino CR",
-        "ep_id": "vm_latino_cr"
-    },
-    {
-        "_id": "https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8",
-        "name": "Soy Plancha TV CR",
-        "ep_id": "soy_plancha_tv_cr"
-    },
-    {
-        "_id": "https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8",
-        "name": "Vintage Music CR",
-        "ep_id": "vintage_music_cr"
-    },
-    {
         "_id": "https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8",
         "name": "Urbano TV CR",
         "ep_id": "urbano_tv_cr"
@@ -370,6 +355,11 @@
         "ep_id": "mexiquense_tv_op2"
     },
     {
+        "_id": "http://streamingcws10.com:1935/telemetrika/videotelemetrika/playlist.m3u8",
+        "name": "AGU: Presumiendo Mexico",
+        "ep_id": "agu_presumiendo_mexico"
+    },
+    {
         "_id": "http://streamingcws10.com:1935/telemetrika3/videotelemetrika3/.m3u8",
         "name": "AGU: Canal 26",
         "ep_id": "agu_canal_26"
@@ -445,11 +435,6 @@
         "ep_id": "antena_tv"
     },
     {
-        "_id": "https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8",
-        "name": "Canal 10 Durango",
-        "ep_id": "canal_10_durango"
-    },
-    {
         "_id": "https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8",
         "name": "Canal 22 Nacional",
         "ep_id": "canal_22_nacional"
@@ -468,11 +453,6 @@
         "_id": "https://5e50264bd6766.streamlock.net/canal44/videocanal44/playlist.m3u8",
         "name": "Canal 44 Ciudad Juárez",
         "ep_id": "canal_44_ciudad_juarez"
-    },
-    {
-        "_id": "https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8",
-        "name": "Canal 5 TV Cozumel",
-        "ep_id": "canal_5_tv_cozumel"
     },
     {
         "_id": "https://60417ddeaf0d9.streamlock.net/srtc/smil:srtc.smil/playlist.m3u8",
@@ -528,6 +508,11 @@
         "_id": "https://60417ddeaf0d9.streamlock.net/telemetrika/smil:telemetrika.smil/playlist.m3u8",
         "name": "Presumiendo México",
         "ep_id": "presumiendo_mexico"
+    },
+    {
+        "_id": "https://5e50264bd6766.streamlock.net/radtvguerrero/videoradtvguerrero/playlist.m3u8",
+        "name": "RTG",
+        "ep_id": "rtg"
     },
     {
         "_id": "https://5d0d1d7a6be9e.streamlock.net/sicom/canal1/playlist.m3u8",
@@ -1305,24 +1290,19 @@
         "ep_id": "cosmos_tv"
     },
     {
+        "_id": "http://www.coninfo.net:1935/tvlink/live/playlist.m3u8",
+        "name": "NG Federal",
+        "ep_id": "ng_federal"
+    },
+    {
         "_id": "https://live2.tensila.com/1-1-1.power-tv/hls/master.m3u8",
         "name": "PowerHD",
         "ep_id": "powerhd"
     },
     {
-        "_id": "https://media.neuquen.gov.ar/rtn/television/playlist.m3u8",
-        "name": "Radio TV Neuquén",
-        "ep_id": "radio_tv_neuquen"
-    },
-    {
         "_id": "http://204.199.3.2/.m3u8",
         "name": "Radiocanal San Francisco",
         "ep_id": "radiocanal_san_francisco"
-    },
-    {
-        "_id": "https://media.neuquen.gov.ar/rtn/television/media.m3u8",
-        "name": "RTN",
-        "ep_id": "rtn"
     },
     {
         "_id": "https://w2.manasat.com/tvmana-ar/smil:tvmana-ar.smil/playlist.m3u8",
@@ -2265,11 +2245,6 @@
         "ep_id": "panamericana_tv"
     },
     {
-        "_id": "http://181.78.12.119:16123/play/ch46/index.m3u8",
-        "name": "AXN Latin America South",
-        "ep_id": "axn_latin_america_south"
-    },
-    {
         "_id": "http://152.231.29.139:8000/play/a0bc/index.m3u8",
         "name": "Cinemax",
         "ep_id": "cinemax"
@@ -2405,6 +2380,11 @@
         "ep_id": "dw_espanol"
     },
     {
+        "_id": "https://vdopanel.jlahozconsulting.com:3869/hybrid/play.m3u8",
+        "name": "Del Pueblo TV",
+        "ep_id": "del_pueblo_tv"
+    },
+    {
         "_id": "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
         "name": "Antena SUR",
         "ep_id": "antena_sur"
@@ -2433,11 +2413,6 @@
         "_id": "http://170.238.200.199/nuestra-tele/index.m3u8",
         "name": "Nuestra Tele Internacional",
         "ep_id": "nuestra_tele_internacional"
-    },
-    {
-        "_id": "http://181.78.12.119:16123/play/ch19/index.m3u8",
-        "name": "Win+ Futbol",
-        "ep_id": "win_futbol"
     },
     {
         "_id": "http://38.134.250.110:8000/play/a01t/index.m3u8",
@@ -2543,11 +2518,6 @@
         "_id": "http://38.19.41.46:8081/DEPELICULA/index.m3u8",
         "name": "De Pelicula Latin America",
         "ep_id": "de_pelicula_latin_america"
-    },
-    {
-        "_id": "https://canalda.rgradio.net:3084/live/canaldalive.m3u8",
-        "name": "Canalda 26 HD",
-        "ep_id": "canalda_26_hd"
     },
     {
         "_id": "https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8",
@@ -2660,11 +2630,6 @@
         "ep_id": "win_sports"
     },
     {
-        "_id": "http://181.78.14.26:4000/play/a00d/index.m3u8",
-        "name": "Caracol HD2",
-        "ep_id": "caracol_hd2"
-    },
-    {
         "_id": "http://138.121.15.230:9002/CITY-TV/index.m3u8",
         "name": "Citytv Bogota",
         "ep_id": "citytv_bogota"
@@ -2748,6 +2713,11 @@
         "_id": "http://190.93.224.42/ATV-SUR/index.m3u8",
         "name": "ATV Sur",
         "ep_id": "atv_sur"
+    },
+    {
+        "_id": "https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/playlist.m3u8",
+        "name": "Avivamiento TV",
+        "ep_id": "avivamiento_tv"
     },
     {
         "_id": "http://187.245.231.226:8000/play/a0uz/index.m3u8",
@@ -2848,6 +2818,11 @@
         "_id": "http://138.121.15.230:9002/TELEPACIFICO/index.m3u8",
         "name": "Telepacifico",
         "ep_id": "telepacifico"
+    },
+    {
+        "_id": "http://45.170.130.224:8000/play/a04y/index.m3u8?hls",
+        "name": "Unicanal",
+        "ep_id": "unicanal"
     },
     {
         "_id": "http://45.163.139.42:8000/play/a03d/index.m3u8",
