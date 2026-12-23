@@ -250,6 +250,21 @@
         "ep_id": "radio_88_stereo_cr"
     },
     {
+        "_id": "https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8",
+        "name": "VM Latino CR",
+        "ep_id": "vm_latino_cr"
+    },
+    {
+        "_id": "https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8",
+        "name": "Soy Plancha TV CR",
+        "ep_id": "soy_plancha_tv_cr"
+    },
+    {
+        "_id": "https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8",
+        "name": "Vintage Music CR",
+        "ep_id": "vintage_music_cr"
+    },
+    {
         "_id": "https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8",
         "name": "Urbano TV CR",
         "ep_id": "urbano_tv_cr"
@@ -288,11 +303,6 @@
         "_id": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8",
         "name": "Deluxe Dance Germany",
         "ep_id": "deluxe_dance_germany"
-    },
-    {
-        "_id": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8",
-        "name": "Deluxe Music Germany",
-        "ep_id": "deluxe_music_germany"
     },
     {
         "_id": "https://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8",
@@ -455,6 +465,11 @@
         "ep_id": "canal_44_ciudad_juarez"
     },
     {
+        "_id": "https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8",
+        "name": "Canal 5 TV Cozumel",
+        "ep_id": "canal_5_tv_cozumel"
+    },
+    {
         "_id": "https://60417ddeaf0d9.streamlock.net/srtc/smil:srtc.smil/playlist.m3u8",
         "name": "Canal Parlamento del Congreso de Jalisco",
         "ep_id": "canal_parlamento_del_congreso_de_jalisco"
@@ -523,11 +538,6 @@
         "_id": "https://5d0d1d7a6be9e.streamlock.net/sicom/canal2/playlist.m3u8",
         "name": "SET Televisión Canal 26.2",
         "ep_id": "set_television_canal_262"
-    },
-    {
-        "_id": "https://5f2c1b0d880e5.streamlock.net/zacatecas/videozacatecas/playlist.m3u8",
-        "name": "SIZART Canal 24",
-        "ep_id": "sizart_canal_24"
     },
     {
         "_id": "https://5ca3e84a76d30.streamlock.net/teleyucatan/videoteleyucatan/playlist.m3u8",
@@ -653,11 +663,6 @@
         "_id": "https://v2.tustreaming.cl/chilechannel/index.m3u8",
         "name": "Chile Channel | Chile",
         "ep_id": "chile_channel_chile"
-    },
-    {
-        "_id": "https://v2.tustreaming.cl/clicktv/playlist.m3u8",
-        "name": "Click TV | Chile",
-        "ep_id": "click_tv_chile"
     },
     {
         "_id": "http://tv.ticosmedia.com:1935/COLOSAL/COLOSAL/playlist.m3u8",
@@ -1290,19 +1295,24 @@
         "ep_id": "cosmos_tv"
     },
     {
-        "_id": "http://www.coninfo.net:1935/tvlink/live/playlist.m3u8",
-        "name": "NG Federal",
-        "ep_id": "ng_federal"
-    },
-    {
         "_id": "https://live2.tensila.com/1-1-1.power-tv/hls/master.m3u8",
         "name": "PowerHD",
         "ep_id": "powerhd"
     },
     {
+        "_id": "https://media.neuquen.gov.ar/rtn/television/playlist.m3u8",
+        "name": "Radio TV Neuquén",
+        "ep_id": "radio_tv_neuquen"
+    },
+    {
         "_id": "http://204.199.3.2/.m3u8",
         "name": "Radiocanal San Francisco",
         "ep_id": "radiocanal_san_francisco"
+    },
+    {
+        "_id": "https://media.neuquen.gov.ar/rtn/television/media.m3u8",
+        "name": "RTN",
+        "ep_id": "rtn"
     },
     {
         "_id": "https://w2.manasat.com/tvmana-ar/smil:tvmana-ar.smil/playlist.m3u8",
@@ -2520,6 +2530,11 @@
         "ep_id": "de_pelicula_latin_america"
     },
     {
+        "_id": "https://canalda.rgradio.net:3084/live/canaldalive.m3u8",
+        "name": "Canalda 26 HD",
+        "ep_id": "canalda_26_hd"
+    },
+    {
         "_id": "https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8",
         "name": "ENT Family",
         "ep_id": "ent_family"
@@ -2630,14 +2645,14 @@
         "ep_id": "win_sports"
     },
     {
+        "_id": "http://181.78.14.26:4000/play/a00d/index.m3u8",
+        "name": "Caracol HD2",
+        "ep_id": "caracol_hd2"
+    },
+    {
         "_id": "http://138.121.15.230:9002/CITY-TV/index.m3u8",
         "name": "Citytv Bogota",
         "ep_id": "citytv_bogota"
-    },
-    {
-        "_id": "http://181.78.14.26:4000/play/a07m/index.m3u8",
-        "name": "RCN HD2",
-        "ep_id": "rcn_hd2"
     },
     {
         "_id": "https://live.obslivestream.com/vivatv/index.m3u8",
@@ -2658,11 +2673,6 @@
         "_id": "https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8",
         "name": "interTV",
         "ep_id": "intertv"
-    },
-    {
-        "_id": "https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8",
-        "name": "KandelaTV",
-        "ep_id": "kandelatv"
     },
     {
         "_id": "https://s.emisoras.tv:8081/metrotv/index.m3u8",
@@ -2690,6 +2700,11 @@
         "ep_id": "anc_television"
     },
     {
+        "_id": "https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8",
+        "name": "Kalu TV",
+        "ep_id": "kalu_tv"
+    },
+    {
         "_id": "https://s.emisoras.tv:8081/dtv/index.m3u8",
         "name": "Canal DTV",
         "ep_id": "canal_dtv"
@@ -2713,11 +2728,6 @@
         "_id": "http://190.93.224.42/ATV-SUR/index.m3u8",
         "name": "ATV Sur",
         "ep_id": "atv_sur"
-    },
-    {
-        "_id": "https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/playlist.m3u8",
-        "name": "Avivamiento TV",
-        "ep_id": "avivamiento_tv"
     },
     {
         "_id": "http://187.245.231.226:8000/play/a0uz/index.m3u8",
