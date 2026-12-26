@@ -450,6 +450,11 @@
         "ep_id": "antena_tv"
     },
     {
+        "_id": "https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8",
+        "name": "Canal 10 Durango",
+        "ep_id": "canal_10_durango"
+    },
+    {
         "_id": "https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8",
         "name": "Canal 22 Nacional",
         "ep_id": "canal_22_nacional"
@@ -545,11 +550,6 @@
         "ep_id": "set_television_canal_262"
     },
     {
-        "_id": "https://5ca3e84a76d30.streamlock.net/teleyucatan/videoteleyucatan/playlist.m3u8",
-        "name": "Tele Yucatan",
-        "ep_id": "tele_yucatan"
-    },
-    {
         "_id": "https://5f1af61612fb5.streamlock.net/tv4/tv4.smil/.m3u8",
         "name": "TV Cuatro 4.1",
         "ep_id": "tv_cuatro_41"
@@ -613,11 +613,6 @@
         "_id": "https://cl-2.backend.energeek.cl/bkp/egradioweb/index.m3u8?token=W3bEnerG33k2026",
         "name": "Energeek Radio TV | Chile",
         "ep_id": "energeek_radio_tv_chile"
-    },
-    {
-        "_id": "https://cl-2.backend.energeek.cl/bkp/egradio/mobile/index.m3u8?token=W3bEnerG33k2026",
-        "name": "Energeek Radio TV op2 | Chile",
-        "ep_id": "energeek_radio_tv_op2_chile"
     },
     {
         "_id": "https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=W3bEnerG33k2026",
@@ -710,6 +705,11 @@
         "ep_id": "extrema_tv_kids"
     },
     {
+        "_id": "https://s2.tvdatta.com:3307/hybrid/play.m3u8",
+        "name": "Frecuencia Musical Tv | USA",
+        "ep_id": "frecuencia_musical_tv_usa"
+    },
+    {
         "_id": "https://s2.tvdatta.com:3307/live/fmtvmatrizlive.m3u8",
         "name": "Frecuencia Musical Tv op2 | USA",
         "ep_id": "frecuencia_musical_tv_op2_usa"
@@ -768,11 +768,6 @@
         "_id": "https://mediagruptv.stream:8081/opinionsur/index.m3u8",
         "name": "Opinion Sur Cine | Chile",
         "ep_id": "opinion_sur_cine_chile"
-    },
-    {
-        "_id": "https://cnn.hostlagarto.com/orbittv/tracks-v1a1/mono.m3u8",
-        "name": "Orbit TV op2 | Republica Dominicana",
-        "ep_id": "orbit_tv_op2_republica_dominicana"
     },
     {
         "_id": "https://cdn.global.elektamedia.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8",
@@ -2350,6 +2345,11 @@
         "ep_id": "cine_western"
     },
     {
+        "_id": "http://181.78.211.244:8005/play/a09u/index.m3u8",
+        "name": "Cablenoticias",
+        "ep_id": "cablenoticias"
+    },
+    {
         "_id": "http://45.171.108.253:8888/ATV/index.m3u8",
         "name": "ATV+",
         "ep_id": "atv"
@@ -2630,11 +2630,6 @@
         "ep_id": "win_sports"
     },
     {
-        "_id": "http://181.78.14.26:4000/play/a00d/index.m3u8",
-        "name": "Caracol HD2",
-        "ep_id": "caracol_hd2"
-    },
-    {
         "_id": "http://138.121.15.230:9002/CITY-TV/index.m3u8",
         "name": "Citytv Bogota",
         "ep_id": "citytv_bogota"
@@ -2723,6 +2718,11 @@
         "_id": "http://190.93.224.42/ATV-SUR/index.m3u8",
         "name": "ATV Sur",
         "ep_id": "atv_sur"
+    },
+    {
+        "_id": "https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/playlist.m3u8",
+        "name": "Avivamiento TV",
+        "ep_id": "avivamiento_tv"
     },
     {
         "_id": "http://187.245.231.226:8000/play/a0uz/index.m3u8",
@@ -2835,6 +2835,11 @@
         "ep_id": "vm_latino"
     },
     {
+        "_id": "http://190.93.224.42/WILLAX/index.m3u8",
+        "name": "Willax TV",
+        "ep_id": "willax_tv"
+    },
+    {
         "_id": "https://s2.tvdatta.com:3753/hybrid/play.m3u8",
         "name": "Infinita TV",
         "ep_id": "infinita_tv"
@@ -2858,6 +2863,11 @@
         "_id": "https://vcp6.myplaytv.com/unitv/unitv/playlist.m3u8",
         "name": "UniTV",
         "ep_id": "unitv"
+    },
+    {
+        "_id": "https://soportedvb.click:3442/live/entunotvlive.m3u8",
+        "name": "Entuno TV",
+        "ep_id": "entuno_tv"
     },
     {
         "_id": "https://vdopanel.jlahozconsulting.com:3706/hybrid/play.m3u8",
