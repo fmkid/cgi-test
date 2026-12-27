@@ -100,11 +100,6 @@
         "ep_id": "kanal_d"
     },
     {
-        "_id": "https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8",
-        "name": "Caras TV",
-        "ep_id": "caras_tv"
-    },
-    {
         "_id": "https://2-fss-2.streamhoster.com/pl_138/amlst:201284-1347630/playlist.m3u8",
         "name": "Boricua TV",
         "ep_id": "boricua_tv"
@@ -445,11 +440,6 @@
         "ep_id": "ver_tvmas_veracruz"
     },
     {
-        "_id": "https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8",
-        "name": "Antena TV",
-        "ep_id": "antena_tv"
-    },
-    {
         "_id": "https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8",
         "name": "Canal 10 Durango",
         "ep_id": "canal_10_durango"
@@ -550,6 +540,11 @@
         "ep_id": "set_television_canal_262"
     },
     {
+        "_id": "https://5ca3e84a76d30.streamlock.net/teleyucatan/videoteleyucatan/playlist.m3u8",
+        "name": "Tele Yucatan",
+        "ep_id": "tele_yucatan"
+    },
+    {
         "_id": "https://5f1af61612fb5.streamlock.net/tv4/tv4.smil/.m3u8",
         "name": "TV Cuatro 4.1",
         "ep_id": "tv_cuatro_41"
@@ -615,6 +610,11 @@
         "ep_id": "energeek_radio_tv_chile"
     },
     {
+        "_id": "https://cl-2.backend.energeek.cl/bkp/egradio/mobile/index.m3u8?token=W3bEnerG33k2026",
+        "name": "Energeek Radio TV op2 | Chile",
+        "ep_id": "energeek_radio_tv_op2_chile"
+    },
+    {
         "_id": "https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=W3bEnerG33k2026",
         "name": "Fanpop TV | Chile",
         "ep_id": "fanpop_tv_chile"
@@ -623,16 +623,6 @@
         "_id": "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=W3bEnerG33k2026",
         "name": "Fanpop TV op2 | Chile",
         "ep_id": "fanpop_tv_op2_chile"
-    },
-    {
-        "_id": "http://animezonetv.com/hls/stream.m3u8",
-        "name": "Anime Zone TV | Republica Dominicana",
-        "ep_id": "anime_zone_tv_republica_dominicana"
-    },
-    {
-        "_id": "http://animezonetv.net/hls/stream.m3u8",
-        "name": "Anime Zone TV op2 | Republica Dominicana",
-        "ep_id": "anime_zone_tv_op2_republica_dominicana"
     },
     {
         "_id": "https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8",
@@ -740,11 +730,6 @@
         "ep_id": "kpop_tv_play_brasil"
     },
     {
-        "_id": "http://146.19.49.197:81/live/loco.m3u8",
-        "name": "Locomotion  | Republica Dominicana",
-        "ep_id": "locomotion_republica_dominicana"
-    },
-    {
         "_id": "https://tv.streamcasthd.com:3031/live/neoxtvlive.m3u8",
         "name": "Neox | Argentina",
         "ep_id": "neox_argentina"
@@ -768,6 +753,11 @@
         "_id": "https://mediagruptv.stream:8081/opinionsur/index.m3u8",
         "name": "Opinion Sur Cine | Chile",
         "ep_id": "opinion_sur_cine_chile"
+    },
+    {
+        "_id": "https://cnn.hostlagarto.com/orbittv/tracks-v1a1/mono.m3u8",
+        "name": "Orbit TV op2 | Republica Dominicana",
+        "ep_id": "orbit_tv_op2_republica_dominicana"
     },
     {
         "_id": "https://cdn.global.elektamedia.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8",
@@ -2290,11 +2280,6 @@
         "ep_id": "star_channel"
     },
     {
-        "_id": "http://187.102.210.46/universo/index.m3u8",
-        "name": "Studio Universal Latin America Brazil",
-        "ep_id": "studio_universal_latin_america_brazil"
-    },
-    {
         "_id": "http://138.121.15.230:9002/DEPELICULA/index.m3u8",
         "name": "De Pelicula US",
         "ep_id": "de_pelicula_us"
@@ -2540,11 +2525,6 @@
         "ep_id": "avi_rewind"
     },
     {
-        "_id": "https://v2.tustreaming.cl/canallocalcl/index.m3u8",
-        "name": "Canal Local",
-        "ep_id": "canal_local"
-    },
-    {
         "_id": "https://imagenuniversaltv.net:3741/live/tvslive.m3u8",
         "name": "TVS",
         "ep_id": "tvs"
@@ -2630,6 +2610,11 @@
         "ep_id": "win_sports"
     },
     {
+        "_id": "http://181.78.14.26:4000/play/a00d/index.m3u8",
+        "name": "Caracol HD2",
+        "ep_id": "caracol_hd2"
+    },
+    {
         "_id": "http://138.121.15.230:9002/CITY-TV/index.m3u8",
         "name": "Citytv Bogota",
         "ep_id": "citytv_bogota"
@@ -2688,11 +2673,6 @@
         "_id": "https://live.amelbatv.co:81/anctvlive/index.m3u8",
         "name": "ANC Television",
         "ep_id": "anc_television"
-    },
-    {
-        "_id": "https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8",
-        "name": "Kalu TV",
-        "ep_id": "kalu_tv"
     },
     {
         "_id": "https://s.emisoras.tv:8081/dtv/index.m3u8",
