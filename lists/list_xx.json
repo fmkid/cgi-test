@@ -250,6 +250,11 @@
         "ep_id": "radio_88_stereo_cr"
     },
     {
+        "_id": "https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8",
+        "name": "Vintage Music CR",
+        "ep_id": "vintage_music_cr"
+    },
+    {
         "_id": "https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8",
         "name": "Urbano TV CR",
         "ep_id": "urbano_tv_cr"
@@ -353,11 +358,6 @@
         "_id": "https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/chunklist_w376735839.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OS8xMS8yMDIyIDQ6MDg6MTEgQU0maGFzaF92YWx1ZT1ySG13SHNrSE5yTWx5RWJYcTQvZkhRPT0mdmFsaWRtaW51dGVzPTUmaWQ9",
         "name": "Mexiquense TV op2",
         "ep_id": "mexiquense_tv_op2"
-    },
-    {
-        "_id": "http://streamingcws10.com:1935/telemetrika/videotelemetrika/playlist.m3u8",
-        "name": "AGU: Presumiendo Mexico",
-        "ep_id": "agu_presumiendo_mexico"
     },
     {
         "_id": "http://streamingcws10.com:1935/telemetrika3/videotelemetrika3/.m3u8",
@@ -525,6 +525,11 @@
         "ep_id": "set_television_canal_262"
     },
     {
+        "_id": "https://5f2c1b0d880e5.streamlock.net/zacatecas/videozacatecas/playlist.m3u8",
+        "name": "SIZART Canal 24",
+        "ep_id": "sizart_canal_24"
+    },
+    {
         "_id": "https://5ca3e84a76d30.streamlock.net/teleyucatan/videoteleyucatan/playlist.m3u8",
         "name": "Tele Yucatan",
         "ep_id": "tele_yucatan"
@@ -605,9 +610,14 @@
         "ep_id": "fanpop_tv_chile"
     },
     {
-        "_id": "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=W3bEnerG33k2026",
-        "name": "Fanpop TV op2 | Chile",
-        "ep_id": "fanpop_tv_op2_chile"
+        "_id": "http://animezonetv.com/hls/stream.m3u8",
+        "name": "Anime Zone TV | Republica Dominicana",
+        "ep_id": "anime_zone_tv_republica_dominicana"
+    },
+    {
+        "_id": "http://animezonetv.net/hls/stream.m3u8",
+        "name": "Anime Zone TV op2 | Republica Dominicana",
+        "ep_id": "anime_zone_tv_op2_republica_dominicana"
     },
     {
         "_id": "https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8",
@@ -718,11 +728,6 @@
         "_id": "http://146.19.49.197:81/live/loco.m3u8",
         "name": "Locomotion  | Republica Dominicana",
         "ep_id": "locomotion_republica_dominicana"
-    },
-    {
-        "_id": "https://tv.streamcasthd.com:3031/live/neoxtvlive.m3u8",
-        "name": "Neox | Argentina",
-        "ep_id": "neox_argentina"
     },
     {
         "_id": "https://lightning-now70s-samsungnz.amagi.tv/playlist720p.m3u8",
@@ -890,41 +895,6 @@
         "ep_id": "dry_bar_comedy"
     },
     {
-        "_id": "https://jmp2.uk/stvp-USBA3800001E0",
-        "name": "Cine Romantico",
-        "ep_id": "cine_romantico"
-    },
-    {
-        "_id": "https://jmp2.uk/stvp-USAJ3000013FJ",
-        "name": "NEW KPOP",
-        "ep_id": "new_kpop"
-    },
-    {
-        "_id": "https://jmp2.uk/stvp-ES26000068D",
-        "name": "Estilo y Vida – Rakuten TV",
-        "ep_id": "estilo_y_vida_rakuten_tv"
-    },
-    {
-        "_id": "https://jmp2.uk/stvp-ESBD3000002GP",
-        "name": "Canal Sur Andalucía",
-        "ep_id": "canal_sur_andalucia"
-    },
-    {
-        "_id": "https://jmp2.uk/stvp-ES300004C9",
-        "name": "Sony One Shark Tank",
-        "ep_id": "sony_one_shark_tank"
-    },
-    {
-        "_id": "https://jmp2.uk/stvp-ES3800002V5",
-        "name": "Dhar Mann TV",
-        "ep_id": "dhar_mann_tv"
-    },
-    {
-        "_id": "https://jmp2.uk/stvp-ES26000025M",
-        "name": "¡Hola! Play",
-        "ep_id": "hola_play"
-    },
-    {
         "_id": "https://zylo-cinefriki-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-zylo-cinefriki-rakuten/CDN/master.m3u8?ads_amagi_channel_id=851&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakuten.tv&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=movies%2Cmystery&ads_content_livestream=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_gam_correlator=&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=&ads_inv_partner_domain=rakuten.tv&ads_ip=149.102.236.246&ads_market=es&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_prodq=1&ads_rating=12&ads_rtv_content_id=5016&ads_rtv_content_language=es&ads_rtvid=271859&ads_streaming_id=e8c3d02f-94ac-4531-8c36-592a93d96b68&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor",
         "name": "Cine Friki",
         "ep_id": "cine_friki"
@@ -1010,6 +980,11 @@
         "ep_id": "canal_4_posadas"
     },
     {
+        "_id": "http://arcast.net:1935/mp/mp/playlist.m3u8",
+        "name": "Canal 13 La Rioja",
+        "ep_id": "canal_13_la_rioja"
+    },
+    {
         "_id": "https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8",
         "name": "Canal 21 TV",
         "ep_id": "canal_21_tv"
@@ -1018,6 +993,11 @@
         "_id": "https://live-01-07-ciudad.vodgc.net/live-01-07-ciudad.vodgc.net/index.m3u8",
         "name": "Ciudad Magazine",
         "ep_id": "ciudad_magazine"
+    },
+    {
+        "_id": "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
+        "name": "Cosmos TV",
+        "ep_id": "cosmos_tv"
     },
     {
         "_id": "http://www.coninfo.net:1935/tvlink/live/playlist.m3u8",
@@ -2095,6 +2075,11 @@
         "ep_id": "atv"
     },
     {
+        "_id": "https://d1si3n1st4nkgb.cloudfront.net/10502/88886011/hls/master.m3u8?ads.xumo_channelId=88886011",
+        "name": "Cine Romantico",
+        "ep_id": "cine_romantico"
+    },
+    {
         "_id": "http://168.196.127.137:6001/play/a070/index.m3u8",
         "name": "MC",
         "ep_id": "mc"
@@ -2178,6 +2163,11 @@
         "_id": "https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8",
         "name": "MyTime Movie Network",
         "ep_id": "mytime_movie_network"
+    },
+    {
+        "_id": "https://streaming.telecablecentral.com.do/live/MicroHD/playlist.m3u8",
+        "name": "Microvision 10",
+        "ep_id": "microvision_10"
     },
     {
         "_id": "http://k4.usastreams.com/limontv1/limontv1/playlist.m3u8",
@@ -2583,6 +2573,11 @@
         "_id": "https://live.obslivestream.com/telecolormux/tracks-v1a1/mono.m3u8",
         "name": "Telecolor",
         "ep_id": "telecolor"
+    },
+    {
+        "_id": "https://streaming.telecablecentral.com.do/Vallevision/ValleHD/playlist.m3u8",
+        "name": "Vallevision Canal 10",
+        "ep_id": "vallevision_canal_10"
     },
     {
         "_id": "https://imagenuniversaltv.net:3439/live/elpitucolive.m3u8",
