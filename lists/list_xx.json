@@ -245,9 +245,24 @@
         "ep_id": "radio_88_stereo_cr"
     },
     {
+        "_id": "https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8",
+        "name": "Soy Plancha TV CR",
+        "ep_id": "soy_plancha_tv_cr"
+    },
+    {
+        "_id": "https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8",
+        "name": "Vintage Music CR",
+        "ep_id": "vintage_music_cr"
+    },
+    {
         "_id": "https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8",
         "name": "Urbano TV CR",
         "ep_id": "urbano_tv_cr"
+    },
+    {
+        "_id": "http://k4.usastreams.com/videotour/videotour/playlist.m3u8",
+        "name": "Video Tour Channel CR",
+        "ep_id": "video_tour_channel_cr"
     },
     {
         "_id": "https://rtmp.info/iqtv/envivo/playlist.m3u8",
@@ -675,11 +690,6 @@
         "ep_id": "el_magic_argentina"
     },
     {
-        "_id": "http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8",
-        "name": "Extrema TV | Costa Rica",
-        "ep_id": "extrema_tv_costa_rica"
-    },
-    {
         "_id": "https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8",
         "name": "Extrema TV Kids",
         "ep_id": "extrema_tv_kids"
@@ -855,6 +865,11 @@
         "ep_id": "wsoc_charlotte"
     },
     {
+        "_id": "https://jmp2.uk/stvp-US700004OA",
+        "name": "WBTV News",
+        "ep_id": "wbtv_news"
+    },
+    {
         "_id": "https://jmp2.uk/stvp-US1400004HN",
         "name": "WCNC",
         "ep_id": "wcnc"
@@ -918,6 +933,16 @@
         "_id": "https://jmp2.uk/stvp-ES3800002V5",
         "name": "Dhar Mann TV",
         "ep_id": "dhar_mann_tv"
+    },
+    {
+        "_id": "https://jmp2.uk/stvp-ES26000025M",
+        "name": "¡Hola! Play",
+        "ep_id": "hola_play"
+    },
+    {
+        "_id": "https://jmp2.uk/stvp-ES4100001XD",
+        "name": "Mark Rober TV",
+        "ep_id": "mark_rober_tv"
     },
     {
         "_id": "https://zylo-cinefriki-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-zylo-cinefriki-rakuten/CDN/master.m3u8?ads_amagi_channel_id=851&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakuten.tv&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=movies%2Cmystery&ads_content_livestream=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_gam_correlator=&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=&ads_inv_partner_domain=rakuten.tv&ads_ip=149.102.236.246&ads_market=es&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_prodq=1&ads_rating=12&ads_rtv_content_id=5016&ads_rtv_content_language=es&ads_rtvid=271859&ads_streaming_id=e8c3d02f-94ac-4531-8c36-592a93d96b68&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor",
@@ -1103,11 +1128,6 @@
         "_id": "https://5ff3d9babae13.streamlock.net/8000/8000/playlist.m3u8",
         "name": "SoloBáilalo",
         "ep_id": "solobailalo"
-    },
-    {
-        "_id": "https://tls-cl.cdnz.cl/televida/live/playlist.m3u8",
-        "name": "Televida",
-        "ep_id": "televida"
     },
     {
         "_id": "http://tv.ulagos.cl/web/live.m3u8",
@@ -1765,6 +1785,11 @@
         "ep_id": "winsport"
     },
     {
+        "_id": "http://181.78.8.199:8000/play/a0dw/index.m3u8",
+        "name": "ZOOM",
+        "ep_id": "zoom"
+    },
+    {
         "_id": "http://181.78.8.199:8000/play/a0bz/index.m3u8",
         "name": "cinecanal",
         "ep_id": "cinecanal"
@@ -2175,6 +2200,11 @@
         "ep_id": "microvision_10"
     },
     {
+        "_id": "http://k4.usastreams.com/limontv1/limontv1/playlist.m3u8",
+        "name": "Limon TV",
+        "ep_id": "limon_tv"
+    },
+    {
         "_id": "http://190.93.224.42/GLOBAL/index.m3u8",
         "name": "Global TV",
         "ep_id": "global_tv"
@@ -2425,6 +2455,11 @@
         "ep_id": "tdtv"
     },
     {
+        "_id": "https://live.amelbatv.co:81/anctvlive/index.m3u8",
+        "name": "ANC Television",
+        "ep_id": "anc_television"
+    },
+    {
         "_id": "https://s.emisoras.tv:8081/dtv/index.m3u8",
         "name": "Canal DTV",
         "ep_id": "canal_dtv"
@@ -2453,11 +2488,6 @@
         "_id": "http://187.245.231.226:8000/play/a0uz/index.m3u8",
         "name": "Azteca 7",
         "ep_id": "azteca_7"
-    },
-    {
-        "_id": "https://627bb251f23c7.streamlock.net:444/ExtremaTV/ExtremaTV/playlist.m3u8",
-        "name": "Extrema TV",
-        "ep_id": "extrema_tv"
     },
     {
         "_id": "https://master.tucableip.com/audiokisstv/index.m3u8",
